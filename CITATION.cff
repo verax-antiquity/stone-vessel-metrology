@@ -10,6 +10,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/verax-antiquity/stone-vessel-metrology"
 version: 1.0.0
+doi: 10.5281/zenodo.25421170
 date-released: 2026-12-19
 keywords: [archaeology, Egypt, predynastic, stone vessels, 3D scanning, metrology]
 references:

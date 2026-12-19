@@ -1,5 +1,10 @@
 # stone-vessel-metrology
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25421170.svg)](https://doi.org/10.5281/zenodo.25421170)
+
+Version 1.0.0 (commit 56a2cce) is archived on Zenodo as [doi:10.5281/zenodo.25421170](https://doi.org/10.5281/zenodo.25421170).
+All records are in the [Verax Antiquity community](https://zenodo.org/communities/verax-antiquity).
+
 Code and results behind three preprints by C. J. Tyrie (Verax Antiquity,
 ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)) on 3D scans of ancient
 Egyptian stone vessels:
