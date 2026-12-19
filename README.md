@@ -1,6 +1,6 @@
 # stone-vessel-metrology
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25421296.svg)](https://doi.org/10.5281/zenodo.25421170)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25421296.svg)](https://doi.org/10.5281/zenodo.25421296)
 
 Every GitHub release is archived on Zenodo. Cite all versions as [doi:10.5281/zenodo.25421296](https://doi.org/10.5281/zenodo.25421296); v1.0.0 is [doi:10.5281/zenodo.25421297](https://doi.org/10.5281/zenodo.25421297).
 All records are in the [Verax Antiquity community](https://zenodo.org/communities/verax-antiquity).
