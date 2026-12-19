@@ -1,0 +1,142 @@
+# What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests
+
+*C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
+
+*Preprint, version 1, December 2026. Part 1 of 3.*
+
+## Abstract
+Public structured-light scans of Egyptian stone vessels (Petrie Museum UCL on Keyence VL-500 and Revopoint
+MetroX; privately owned vases; the npj 2025 set) are being used to argue about manufacturing precision. We
+measure what these scans can resolve:
+- Reference balls come out 2 to 8 µm oval.
+- Large smooth shape features over about 100 µm repeat between independent captures to 10 to 30 µm.
+- Using the native Keyence project files, we show that out-of-round shape is already present in each raw
+  turntable view, so it is not made by stitching.
+- An apparent bent axis is a single-view scanner effect: it is present in raw views, and points in random
+  directions between captures.
+- Several features we first took as real are artefacts: fine "tool marks", chisel-like patches, axis drift,
+  bends and mirror symmetry.
+
+We give practical limits and a test sequence for anyone analysing these data.
+
+## 1. Data
+| Set | Scanner | Objects | Repeats | Native files |
+|---|---|---|---|---|
+| Petrie-0525 | Keyence VL-500 | 20 predynastic jars, reference balls, 32 mm stand | 11 objects captured twice | part 3 (5 objects) |
+| Petrie-1225 | Revopoint MetroX | 10 pieces, 25.4 mm reference ball | none | not used |
+| "UnchartedX" set (private owners; scanned by third parties) | structured light, reportedly GOM ATOS (about 20 µm class) | 5 vases | Vase-5 two processings | no |
+| npj 2025 (Maximus Energy) | not stated | ME1 to ME8 | | no |
+
+> **Naming note.** "UnchartedX" is used here only as a label for the set of scans made public through Ben van Kerkwyk's UnchartedX channel. UnchartedX presented them, but did not scan them. Reported (not confirmed by us): the vases are privately owned, several from Adam Young's collection (Artifact Foundation). The 2023 granite vase was scanned by outside metrology specialists with a GOM ATOS structured-light scanner. We have not confirmed who scanned each vase, or with which scanner.
+
+## 2. Methods
+- Axis fit, centre-line refinement, out-of-round grid (angle × height), Fourier split per slice.
+- Repeat-capture comparison after rotation matching.
+- Perfect synthetic copies with each scan's real gaps and noise, to measure the method's own floor.
+- Reference-ball and stand fits.
+- Native Keyence .vld2 project files: raw depth views, camera model and turntable transforms. Each raw view is
+  registered to the fused mesh at sub-pixel level, and the raw-minus-fused residual is pooled round the object.
+
+## 3. Results
+
+### 3.1 Reference objects
+- Keyence 12 mm balls: oval 3 to 8 µm. The 32 mm stand: 1 to 14 µm.
+- Revopoint 25.4 mm ball: oval 2.4 to 7.4 µm, shape rms 0.8 µm.
+- A size-squared worst case at jar size stays well under 100 µm.
+
+### 3.2 Repeat captures (Keyence)
+- Whole-jar radius agrees to 35 to 97 µm rms.
+- Oval size agrees to about 10 to 30 µm, direction to 1 to 4°.
+- Broad features such as the handle dip agree to 1 to 20 µm.
+- 5 to 10 mm hills and hollows only partly repeat: about half or more doesn't.
+- Fine ripple (6 to 45° periods, 10 to 60 µm) does not repeat. Its roughly 30° period matches the view steps.
+
+### 3.3 Native files: what processing does and doesn't add
+- The native mesh equals the published mesh.
+- Turntable registration misfit (4 to 317 µm per step) does not change the measured oval.
+- Raw views differ from the fused mesh by only 3 to 21 µm in the oval term, against real ovals of 131 to 637 µm.
+- Status flags (interpolated or poor data) are not concentrated in any shape feature.
+
+### 3.4 The bent axis is a scanner effect
+- The centre line wanders 20 to 70 µm on Keyence jars, against a 0 to 46 µm method floor.
+- Repeat captures point the bow in random directions (match +0.16, -0.25, -0.90, +0.22).
+- The raw views carry the same bow as the fused mesh (difference 4 to 38 µm), so stitching didn't make it.
+- **Conclusion:** axis straightness below about 70 µm can't be measured on these scans.
+
+### 3.5 Things that looked real and weren't
+- **Fine "tool marks" and chisel-like patches:** rendering and noise. They don't repeat.
+- **Axis drift of 1 to 4 mm** on UnchartedX vases: a tilted-axis fitting error. Dial gauges on the real vases agree there is no wobble.
+- **Bends:** see 3.4.
+- **Mirror symmetry in a residual map:** came from rotation matching that allowed a flip.
+- **Large ovals on Vase-2 and Vase-3:** axis-fit failures. The values are 18 to 48 µm once the scans are properly framed.
+
+### 3.6 Method checks
+- Fake bores with known offsets of 0.1 to 1 mm are recovered exactly by the wall-thickness method.
+- An outside oval does not leak into the offset.
+- Very large meshes can be shrunk (33 M to 2 M triangles) and stay within 0.5 to 1.6 µm median.
+
+### 3.7 Known-method vessels and scanning spray (`analysis/modref/findings_modref.md`)
+- The best machined vessels measure 6 to 15 µm oval at full jar size (M18, M32, M33, M34, M7). That is an upper
+  limit for scanner error plus machining error on the Keyence, and it agrees with the reference balls.
+- Scanning spray makes little difference: M1 is 41 µm sprayed and 33 µm unsprayed, M2 is 20 µm and 19 to 24 µm,
+  and M2's optical capture is 14 µm.
+
+## 4. Practical limits (summary table)
+| Quantity | Trust above | Notes |
+|---|---|---|
+| Oval, off-centre, handle-locked shape | about 40 µm | repeat to 10 to 30 µm |
+| Local 5 to 10 mm lumps | about 100 µm | half doesn't repeat |
+| Fine marks, ripple | not usable | below 50 µm, view-step artefacts |
+| Axis straightness | not usable below about 70 µm | single-view scanner effect |
+| Bore offset (wall map) | about 0.1 mm | validated on fakes |
+
+## 5. Recommended test sequence
+1. Fit the axis, then check it on a perfect copy with the same gaps.
+2. Require every feature to repeat on a second capture, or at least to stand above the gap-matched copy.
+3. Check against the reference ball scaled to object size.
+4. Where native files exist, test the feature in the raw views.
+5. Treat anything below the limits in section 4 as unmeasured.
+
+## 6. Caveats
+- Only part 3 of the native Keyence files was examined.
+- There are no Revopoint repeat captures.
+- Who scanned each "UnchartedX" vase, and with which scanner, is only known from secondary reports.
+
+Sources: `analysis/findings_scanner_error.md`, `analysis/native/`, `analysis/findings_bends.md`, `analysis/damage/sphere_oval*.txt`,
+`analysis/machine/fake_bore*`, `analysis/machine/dec_check.py`, `analysis/OUR_FINDINGS_SUMMARY.md` (retractions).
+
+## References and data credits
+
+**Data (licence requires attribution):**
+- ScanCivilization (2026). Petrie-0525: 3D scans of ancient Egyptian stone vessels from the Petrie Museum
+  (Keyence VL-500). Zenodo. https://doi.org/10.5281/zenodo.24487860. CC BY 4.0.
+- ScanCivilization (2026). Petrie-1225: 3D scans of ancient Egyptian vessels from the Petrie Museum (Revopoint
+  MetroX). Zenodo. https://doi.org/10.5281/zenodo.24487867. CC BY 4.0.
+- Objects: Petrie Museum of Egyptian and Sudanese Archaeology, UCL. Licence text:
+  https://creativecommons.org/licenses/by/4.0/.
+  Objects identified by UC number. Catalogue: UCL Collections Online, https://collections.ucl.ac.uk/.
+  We cut, re-aligned, simplified (UC7707, UC41211) and measured these meshes; no scan data is redistributed here.
+- "UnchartedX" vase scans (Vase, Vase-1, -2, -3, -5): made public through UnchartedX (Ben van Kerkwyk),
+  https://www.youtube.com/@UnchartedX. Downloaded from the UnchartedX website (since replaced there by watermarked
+  copies). Owners and scanning operators as in the naming note (see the naming note in the master write-up, section 2).
+  **Terms of use still to be confirmed before publication.**
+- ScanCivilization (2026). Maximus Energy: 3D scans of ancient Egyptian stone vessels (ME1 to ME8). Zenodo.
+  https://doi.org/10.5281/zenodo.24487877. CC BY 4.0.
+
+**Publications and reports:**
+- Fomitchev-Zamilov, M. (2025). A metrological method for manufacturing quality assessment and classification of
+  ancient Egyptian stone vessels. *npj Heritage Science*. https://doi.org/10.1038/s40494-025-02196-7
+- Zhang, Z. (2026). Form error scales with size in predynastic Egyptian stone vessels but not in lathe-turned
+  vessels (v2, with preregistered tests). Zenodo. https://doi.org/10.5281/zenodo.24777603; related results
+  https://doi.org/10.5281/zenodo.24437154, https://doi.org/10.5281/zenodo.24774327,
+  https://doi.org/10.5281/zenodo.24855818
+- ArcSci (2025). PV001 analysis report, v01.20. https://arcsci.org/pdf/PV001_v01.20.pdf; catalogue
+  https://arcsci.org/catalogue.html
+- Qvist, M. (2023). Initial geometric analysis of the pre-dynastic vase.
+  https://unsigned.io/log/2023_02_24_Initial_Geometric_Analysis_of_the_Pre_Dynastic_Vase.html
+- McWut-src, AncientAnomalies (GitHub repository). https://github.com/McWut-src/AncientAnomalies
+
+**Software:**
+- trimesh, NumPy, SciPy, shapely, zstandard, fast_simplification.
+- vld2-reader 0.1.0 (ours), https://pypi.org/project/vld2-reader/, for the native Keyence .vld2 files.
+- Analysis code: this repository (`stonevessel` and `analysis/*/` scripts).

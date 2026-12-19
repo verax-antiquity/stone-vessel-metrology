@@ -1,0 +1,56 @@
+42 jars: ME1 ME2 ME3 ME4 ME5 ME6-optical ME7 ME8 RV1-s1 RV2-s1 RV3-s1 UC14996-lo UC15581-lo-30deg UC15585-lo-30deg UC15603-lo-pub UC15604-lo UC15606-lo UC15607-lo-30deg UC15629-hi UC15655-lo UC15658-lo UC15682 UC15719-lo UC18648 UC19201 UC26282 UC41381 UC4354-lo UC4356-hi UC4649-lo UC4978-lo UC5408A-lo UC5607-lo UC6190 UC6192-lo UC6226-lo UC6347 Vase-1 Vase-2 Vase-3 Vase-5 Vase
+
+ratio        n   range        mean % to nearest target  | chance mean %  p(closer by chance)
+H/D         42  0.35-2.04      3.8                    |    4.0        0.32
+zD/H        42  0.28-0.96      6.5                    |    5.4        0.97
+rim/D       42  0.22-1.00      4.2                    |    5.3        0.03
+neck/D      41  0.20-0.96      5.0                    |    6.1        0.06
+foot/D      32  0.21-0.90      5.5                    |    5.8        0.34
+handle_z/H  30  0.11-0.92      7.2                    |   20.2        0.00
+rim/foot    32  0.42-3.01      5.3                    |    7.4        0.09
+
+per jar (value, nearest target, % off):
+  ME1                H/D 0.768~pi/4 2% | zD/H 0.463~1/2 8% | rim/D 0.290~1/3 14% | neck/D 0.238~1/4 5% | foot/D 0.685~2/3 3% | rim/foot 0.424~1/phi^2 10%
+  ME2                H/D 0.761~3/4 1% | zD/H 0.689~1/sqrt2 3% | rim/D 0.730~3/4 3% | neck/D 0.693~1/sqrt2 2% | foot/D 0.573~1/phi 8% | rim/foot 1.275~4/pi 0%
+  ME3                H/D 0.832~pi/4 6% | zD/H 0.528~1/2 5% | rim/D 0.688~1/sqrt2 3% | neck/D 0.658~2/3 1%
+  ME4                H/D 1.156~4/pi 10% | zD/H 0.459~1/2 9% | rim/D 0.784~pi/4 0% | neck/D 0.740~3/4 1% | foot/D 0.901~1 10% | handle_z/H 0.172~1/4 37% | rim/foot 0.870~pi/4 10%
+  ME5                H/D 0.952~1 5% | zD/H 0.444~1/2 12% | rim/D 0.390~1/phi^2 2% | neck/D 0.333~1/3 0% | foot/D 0.555~1/2 10% | rim/foot 0.703~1/sqrt2 1%
+  ME6-optical        H/D 0.883~pi/4 12% | zD/H 0.426~1/phi^2 11% | rim/D 0.530~1/2 6% | neck/D 0.506~1/2 1% | foot/D 0.319~1/3 4% | handle_z/H 0.677~2/3 2% | rim/foot 1.662~phi 3%
+  ME7                H/D 0.556~1/phi 11% | zD/H 0.961~1 4% | rim/D 0.996~1 0% | foot/D 0.331~1/3 1% | rim/foot 3.008~2 41%
+  ME8                H/D 1.066~pi/3 2% | zD/H 0.960~1 4% | rim/D 0.970~1 3% | neck/D 0.930~1 7% | foot/D 0.562~1/phi 10% | handle_z/H 0.615~1/phi 1% | rim/foot 1.726~sqrt3 0%
+  RV1-s1             H/D 2.041~2 2% | zD/H 0.467~1/2 7% | rim/D 0.578~1/phi 7% | neck/D 0.565~1/phi 9% | foot/D 0.896~1 11% | handle_z/H 0.323~1/3 3% | rim/foot 0.645~2/3 3%
+  RV2-s1             H/D 0.728~1/sqrt2 3% | zD/H 0.569~1/phi 8% | rim/D 0.789~pi/4 0% | neck/D 0.779~pi/4 1% | foot/D 0.403~1/phi^2 5% | handle_z/H 0.582~1/phi 6% | rim/foot 1.957~2 2%
+  RV3-s1             H/D 1.828~sqrt3 5% | zD/H 0.507~1/2 1% | rim/D 0.276~1/4 10% | neck/D 0.268~1/4 7% | handle_z/H 0.106~1/4 85%
+  UC14996-lo         H/D 1.032~pi/3 1% | zD/H 0.465~1/2 7% | rim/D 0.671~2/3 1% | neck/D 0.662~2/3 1% | foot/D 0.585~1/phi 5% | handle_z/H 0.427~1/phi^2 11% | rim/foot 1.147~pi/3 9%
+  UC15581-lo-30deg   H/D 0.984~1 2% | zD/H 0.508~1/2 2% | rim/D 0.344~1/3 3% | neck/D 0.323~1/3 3% | foot/D 0.269~1/4 7% | handle_z/H 0.330~1/3 1% | rim/foot 1.278~4/pi 0%
+  UC15585-lo-30deg   H/D 1.068~pi/3 2% | zD/H 0.474~1/2 5% | rim/D 0.225~1/4 11% | neck/D 0.201~1/4 22% | foot/D 0.332~1/3 0% | handle_z/H 0.919~1 8% | rim/foot 0.677~2/3 1%
+  UC15603-lo-pub     H/D 0.776~pi/4 1% | zD/H 0.344~1/3 3% | rim/D 0.621~1/phi 0% | neck/D 0.473~1/2 6% | foot/D 0.859~pi/4 9% | handle_z/H 0.634~1/phi 3% | rim/foot 0.723~1/sqrt2 2%
+  UC15604-lo         H/D 0.948~1 5% | zD/H 0.407~1/phi^2 6% | rim/D 0.642~2/3 4% | neck/D 0.600~1/phi 3% | foot/D 0.771~pi/4 2% | handle_z/H 0.655~2/3 2% | rim/foot 0.833~pi/4 6%
+  UC15606-lo         H/D 1.075~pi/3 3% | zD/H 0.463~1/2 8% | rim/D 0.608~1/phi 2% | neck/D 0.553~1/2 10% | handle_z/H 0.699~1/sqrt2 1%
+  UC15607-lo-30deg   H/D 0.924~1 8% | zD/H 0.452~1/2 10% | rim/D 0.583~1/phi 6% | neck/D 0.570~1/phi 8% | handle_z/H 0.733~3/4 2%
+  UC15629-hi         H/D 0.971~1 3% | zD/H 0.419~1/phi^2 9% | rim/D 0.595~1/phi 4% | neck/D 0.561~1/phi 10% | handle_z/H 0.668~2/3 0%
+  UC15655-lo         H/D 1.401~sqrt2 1% | zD/H 0.519~1/2 4% | rim/D 0.866~pi/4 10% | neck/D 0.825~pi/4 5% | handle_z/H 0.816~pi/4 4%
+  UC15658-lo         H/D 1.996~2 0% | zD/H 0.736~3/4 2% | rim/D 0.881~pi/4 11% | neck/D 0.729~3/4 3% | foot/D 0.615~1/phi 0% | handle_z/H 0.812~pi/4 3% | rim/foot 1.432~sqrt2 1%
+  UC15682            H/D 1.820~sqrt3 5% | zD/H 0.657~2/3 1% | rim/D 0.763~3/4 2% | neck/D 0.617~1/phi 0% | foot/D 0.465~1/2 7% | handle_z/H 0.848~pi/4 8% | rim/foot 1.641~phi 1%
+  UC15719-lo         H/D 1.391~sqrt2 2% | zD/H 0.475~1/2 5% | rim/D 0.885~pi/4 12% | neck/D 0.765~3/4 2% | foot/D 0.737~3/4 2% | rim/foot 1.201~4/pi 6%
+  UC18648            H/D 1.168~4/pi 9% | zD/H 0.361~1/phi^2 6% | rim/D 0.735~3/4 2% | neck/D 0.620~1/phi 0% | foot/D 0.461~1/2 8% | rim/foot 1.595~phi 1%
+  UC19201            H/D 1.241~4/pi 3% | zD/H 0.277~1/4 10% | rim/D 0.802~pi/4 2% | neck/D 0.397~1/phi^2 4% | foot/D 0.737~3/4 2% | rim/foot 1.088~pi/3 4%
+  UC26282            H/D 2.033~2 2% | zD/H 0.289~1/3 14% | rim/D 0.576~1/phi 7% | neck/D 0.548~1/2 9% | foot/D 0.902~1 10% | rim/foot 0.638~1/phi 3%
+  UC41381            H/D 1.849~sqrt3 7% | zD/H 0.706~1/sqrt2 0% | rim/D 0.699~1/sqrt2 1% | neck/D 0.671~2/3 1% | foot/D 0.342~1/3 3% | rim/foot 2.040~2 2%
+  UC4354-lo          H/D 0.958~1 4% | zD/H 0.423~1/phi^2 10% | rim/D 0.649~2/3 3% | neck/D 0.512~1/2 2% | foot/D 0.795~pi/4 1% | handle_z/H 0.728~1/sqrt2 3% | rim/foot 0.816~pi/4 4%
+  UC4356-hi          H/D 1.169~4/pi 9% | zD/H 0.451~1/2 10% | rim/D 0.608~1/phi 2% | neck/D 0.463~1/2 8% | handle_z/H 0.723~1/sqrt2 2%
+  UC4649-lo          H/D 0.763~3/4 2% | zD/H 0.455~1/2 10% | rim/D 0.343~1/3 3% | neck/D 0.310~1/3 7% | foot/D 0.670~2/3 1% | handle_z/H 0.803~pi/4 2% | rim/foot 0.512~1/2 2%
+  UC4978-lo          H/D 1.172~4/pi 8% | zD/H 0.431~1/phi^2 12% | rim/D 0.588~1/phi 5% | neck/D 0.518~1/2 4% | handle_z/H 0.679~2/3 2%
+  UC5408A-lo         H/D 0.966~1 3% | zD/H 0.374~1/phi^2 2% | rim/D 0.631~1/phi 2% | neck/D 0.487~1/2 3% | handle_z/H 0.602~1/phi 3%
+  UC5607-lo          H/D 1.815~sqrt3 5% | zD/H 0.481~1/2 4% | rim/D 0.700~1/sqrt2 1% | neck/D 0.667~2/3 0% | foot/D 0.619~1/phi 0% | handle_z/H 0.822~pi/4 4% | rim/foot 1.131~pi/3 8%
+  UC6190             H/D 0.351~1/3 5% | zD/H 0.333~1/3 0% | rim/D 0.373~1/phi^2 2% | neck/D 0.313~1/3 6% | foot/D 0.828~pi/4 5% | rim/foot 0.450~1/2 10%
+  UC6192-lo          H/D 0.625~1/phi 1% | zD/H 0.795~pi/4 1% | rim/D 0.963~1 4% | neck/D 0.959~1 4% | foot/D 0.544~1/2 8% | handle_z/H 0.416~1/phi^2 8% | rim/foot 1.772~sqrt3 2%
+  UC6226-lo          H/D 1.065~pi/3 2% | zD/H 0.427~1/phi^2 11% | rim/D 0.604~1/phi 2% | neck/D 0.470~1/2 6% | handle_z/H 0.706~1/sqrt2 0%
+  UC6347             H/D 1.280~4/pi 1% | zD/H 0.434~1/phi^2 13% | rim/D 0.514~1/2 3% | neck/D 0.482~1/2 4% | foot/D 0.206~1/4 19% | rim/foot 2.494~2 22%
+  Vase-1             H/D 1.255~4/pi 1% | zD/H 0.523~1/2 5% | rim/D 0.603~1/phi 2% | neck/D 0.546~1/2 9% | foot/D 0.504~1/2 1% | handle_z/H 0.720~1/sqrt2 2% | rim/foot 1.198~4/pi 6%
+  Vase-2             H/D 0.754~3/4 0% | zD/H 0.468~1/2 7% | rim/D 0.572~1/phi 8% | neck/D 0.560~1/phi 10% | foot/D 0.431~1/phi^2 12% | handle_z/H 0.696~1/sqrt2 2% | rim/foot 1.327~4/3 0%
+  Vase-3             H/D 0.730~3/4 3% | zD/H 0.452~1/2 10% | rim/D 0.457~1/2 9% | neck/D 0.442~1/2 12% | foot/D 0.336~1/3 1% | handle_z/H 0.779~pi/4 1% | rim/foot 1.358~4/3 2%
+  Vase-5             H/D 1.233~4/pi 3% | zD/H 0.566~1/phi 9% | rim/D 0.669~2/3 0% | neck/D 0.645~2/3 3% | foot/D 0.540~1/2 8% | handle_z/H 0.802~pi/4 2% | rim/foot 1.238~4/pi 3%
+  Vase               H/D 1.414~sqrt2 0% | zD/H 0.529~1/2 6% | rim/D 0.533~1/2 6% | neck/D 0.528~1/2 5% | foot/D 0.691~1/sqrt2 2% | handle_z/H 0.309~1/3 8% | rim/foot 0.770~pi/4 2%
+
+phi: 4% of all ratios within 2% of phi, 1/phi or 1/phi^2; chance 5% (p 0.83)

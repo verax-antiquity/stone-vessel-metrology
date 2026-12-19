@@ -1,0 +1,15 @@
+per handle side, slices in the middle half of the body. models for radius vs angle psi from the handle (|psi| 25-90 deg):
+  flat = circle cut by a vertical flat facing the handle (r = min(c, D/cos psi));  dip = smooth oval-like dip (r = c - b cos^2 psi)
+jar                rms circle   flat    dip  flat better in   flat edge (deg from handle)  flat depth at 25deg um
+UC5408A-lo                405    136    116      3% slices      65      953
+UC15607-lo-30deg          378    252    252     44% slices      65      699
+UC6226-lo                 361    172    175     79% slices      67      809
+UC4356-hi                 573    335    324     33% slices      68     1380
+UC4978-lo                 244    101     96     48% slices      65      625
+UC6192-lo                 149     81    100     81% slices      75      342
+UC15655-lo                371    236    235     60% slices      61      785
+UC15626-lo-30deg          352    263    273     95% slices      78      396
+UC4354-lo                  90     64     73     98% slices      52      181
+UC15606-hi-pub            126    118    121     98% slices      56      124
+UC15604-hi-pub            114     95    102     98% slices      36      257
+Vase-5                     17     15     16    100% slices      52        0

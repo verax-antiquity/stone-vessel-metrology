@@ -1,0 +1,70 @@
+scan | slope | k with excess > 2.5x the smooth spectrum | best comb N (N,2N,3N mean excess)
+ME2                    | -1.79 | [] | N=9 1.44
+ME4                    | -1.26 | [] | N=3 1.24
+ME5                    | -1.09 | [] | N=4 1.37
+ME7                    | -1.60 | [] | N=6 1.35
+ME8                    | -1.00 | [] | N=4 1.28
+SYN-UC14996-lo         | -0.05 | [] | N=9 1.11
+SYN-UC15603-lo         | -0.07 | [] | N=9 1.18
+SYN-UC15606-lo         | -0.06 | [] | N=5 1.17
+SYN-UC15658-lo         | -0.03 | [] | N=11 1.15
+SYN-UC19201            | -0.13 | [] | N=3 1.04
+SYN-UC4356-hi          | +0.02 | [] | N=10 1.15
+SYN-UC6347             | +0.02 | [] | N=6 1.15
+SYN-Vase               | -0.09 | [] | N=5 1.05
+SYN-Vase-5             | -0.02 | [] | N=8 1.15
+UC14996-hi-pub         | -1.12 | [] | N=3 1.42
+UC14996-lo-pub         | -1.18 | [] | N=6 1.28
+UC15603-hi-pub         | -1.01 | [] | N=6 1.48
+UC15603-lo-pub         | -1.11 | [] | N=6 1.79
+UC15604-hi-pub         | -1.11 | [] | N=5 1.26
+UC15604-lo-pub         | -1.16 | [] | N=3 1.17
+UC15606-hi-pub         | -1.21 | [] | N=4 1.29
+UC15606-lo-pub         | -1.22 | [] | N=4 1.45
+UC15607-hi-30deg-pub   | -1.04 | [4] | N=4 1.73
+UC15607-lo-30deg       | -0.80 | [4, 6, 10] | N=4 2.52
+UC15607-lo-30deg-pub   | -1.14 | [] | N=4 1.54
+UC15626-hi-pub         | -1.33 | [] | N=4 1.27
+UC15626-lo-30deg       | -1.34 | [] | N=11 1.21
+UC15626-lo-pub         | -1.34 | [] | N=13 1.18
+UC15629-hi             | -1.28 | [] | N=4 1.82
+UC15655-lo             | -1.15 | [] | N=6 1.28
+UC15658-lo             | -0.97 | [3] | N=3 1.82
+UC15682                | -0.89 | [4] | N=4 2.11
+UC15719-lo             | -1.31 | [] | N=9 1.20
+UC18648                | -1.24 | [] | N=3 1.34
+UC19201                | -1.21 | [] | N=13 1.25
+UC26282                | -1.11 | [3] | N=3 2.23
+UC41381                | -1.22 | [] | N=3 1.29
+UC4354-hi-pub          | -0.92 | [] | N=6 1.18
+UC4354-lo              | -1.07 | [] | N=6 1.26
+UC4354-lo-pub          | -1.06 | [] | N=10 1.27
+UC4356-hi              | -0.89 | [4] | N=4 2.51
+UC4356-hi-pub          | -0.86 | [4] | N=4 1.86
+UC4356-lo-30deg-pub    | -1.10 | [] | N=13 1.22
+UC4978-lo              | -1.00 | [4] | N=4 2.18
+UC5408A-hi-pub         | -0.65 | [4, 10] | N=4 2.97
+UC5408A-lo             | -0.66 | [4, 6, 10, 12] | N=4 3.18
+UC5408A-lo-pub         | -0.92 | [4, 10] | N=4 1.96
+UC5607-lo              | -1.29 | [] | N=4 1.33
+UC6192-lo              | -1.12 | [] | N=4 1.44
+UC6226-lo              | -1.19 | [4] | N=13 1.59
+UC6347                 | -1.58 | [] | N=3 1.54
+Vase                   | -0.71 | [] | N=9 1.17
+Vase-1                 | -0.62 | [] | N=4 1.13
+Vase-5                 | -0.41 | [] | N=4 1.17
+vase-5-WM              | -0.33 | [] | N=3 1.10
+
+repeat check: k with excess > 2 in BOTH captures (k=4 is the handle dip pattern)
+  UC14996-  []   spectrum-shape correlation +0.75
+  UC15603-  []   spectrum-shape correlation +0.19
+  UC15604-  []   spectrum-shape correlation +0.11
+  UC15606-  []   spectrum-shape correlation +0.17
+  UC5408A-  [4, 10]   spectrum-shape correlation +0.64
+  UC4354-h  []   spectrum-shape correlation +0.61
+  UC15626-  []   spectrum-shape correlation +0.34
+  UC15607-  [4]   spectrum-shape correlation +0.20
+  UC4356-h  []   spectrum-shape correlation +0.30
+  Vase-5    []   spectrum-shape correlation +0.49
+
+SYN (gaps + noise only) k with excess > 2: {'SYN-UC14996-lo': [], 'SYN-UC15603-lo': [], 'SYN-UC15606-lo': [], 'SYN-UC15658-lo': [], 'SYN-UC19201': [], 'SYN-UC4356-hi': [], 'SYN-UC6347': [], 'SYN-Vase-5': [], 'SYN-Vase': []}

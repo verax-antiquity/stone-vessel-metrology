@@ -1,0 +1,25 @@
+radius on the handle line minus radius 60-90 deg away (um), by height; handle = big +, dip = -
+UC15604-hi-pub     height  58.0 | handle 2-28 mm         | dip < -150 um at 4-4 mm (deepest -773 um at 4 mm) | body measured 9-48
+      profile every 5 mm: 0:+411 6:+476 10:+839 16:+6630 20:+6772 26:+2886 30:+270 36:-108 40:-141 46:-74 50:-17
+UC15606-hi-pub     height  63.2 | handle 42-48 mm        | dip < -150 um at 60-60 mm (deepest -850 um at 60 mm) | body measured 8-55
+      profile every 5 mm: 2:+168 10:+4 14:+81 20:+130 24:+85 30:+110 34:+89 40:+144 44:+2398 50:+215 54:+162 60:+879
+UC15607-lo-30deg   height  64.4 | handle 42-52 mm        | dip < -150 um at 4-58 mm (deepest -978 um at 16 mm) | body measured 9-60
+      profile every 5 mm: 4:-383 10:-756 14:-960 20:-946 24:-899 30:-882 34:-826 40:+18 44:+4485 50:+3155 54:-271 60:-59
+UC15626-lo-30deg   height  74.5 | handle 46-72 mm        | dip < -150 um at 38-68 mm (deepest -359 um at 64 mm) | body measured 6-65
+      profile every 5 mm: 2:+188 8:+163 12:+160 18:+73 22:+4 28:-30 32:-90 38:-142 42:+62 48:+3468 52:+5076 58:-94 62:-285 68:-265 72:+3285
+UC15655-lo         height 130.1 | handle 88-126 mm       | dip < -150 um at 54-66 mm (deepest -196 um at 60 mm) | body measured 10-120
+      profile every 5 mm: 2:+30 8:-31 12:-8 18:+53 22:+45 28:+23 32:+40 38:+53 42:-18 48:-66 52:-128 58:-174 62:-181 68:-150 72:-6 78:+188 82:+499 88:+937 92:+2549 98:+6350 102:+10291 108:+10932 112:+8366 118:+3084 122:+1316 128:+56
+UC4354-lo          height  60.1 | handle 38-58 mm        | dip < -150 um at 24-58 mm (deepest -3444 um at 58 mm) | body measured 6-50
+      profile every 5 mm: 2:+248 8:+286 12:+293 18:+214 22:-32 28:-224 32:-354 38:+7 42:+5088 48:-112 52:+136 58:+3091
+UC4356-hi          height 126.3 | handle 84-124 mm       | dip < -150 um at 6-118 mm (deepest -9339 um at 80 mm) | body measured 12-114
+      profile every 5 mm: 6:-500 10:-606 16:-474 20:-453 26:-545 30:-727 36:-944 40:-1146 46:-1267 50:-1395 56:-1596 60:-1796 66:-1946 70:-2030 76:-5501 80:-9339 86:+7822 90:+9326 96:+8592 100:-712 106:-486 110:-248 116:-101 120:+8 126:+568
+UC4978-lo          height 121.8 | handle 72-90 mm        | dip < -150 um at 6-118 mm (deepest -759 um at 118 mm) | body measured 12-112
+      profile every 5 mm: 6:-211 10:-491 16:-561 20:-585 26:-599 30:-630 36:-709 40:-691 46:-670 50:-665 56:-641 60:-534 66:-371 70:+853 76:+7078 80:+9018 86:+9605 90:+7535 96:-7 100:-116 106:-194 110:-317 116:-196 120:+665
+UC5408A-lo         height  54.7 | handle 30-54 mm        | dip < -150 um at 4-40 mm (deepest -1396 um at 20 mm) | body measured 10-46
+      profile every 5 mm: 4:-309 8:-727 14:-1109 18:-1380 24:-1262 28:-344 34:+4729 38:-321 44:-28 48:+35 54:+2258
+UC6192-lo          height  39.5 | handle 2-22 mm         | dip < -150 um at 2-38 mm (deepest -2716 um at 2 mm) | body measured 7-32
+      profile every 5 mm: 0:+335 6:-150 10:+637 16:+6644 20:+2882 26:+227 30:-7 36:-163
+UC6226-lo          height  82.2 | handle 50-78 mm        | dip < -150 um at 6-82 mm (deepest -1035 um at 32 mm) | body measured 12-73
+      profile every 5 mm: 6:-471 10:-684 16:-769 20:-834 26:-929 30:-1032 36:-982 40:-757 46:-335 50:+3277 56:+6449 60:-359 66:-450 70:-323 76:-208 80:-99
+Vase-5             height 126.5 | handle 94-108 mm       | no dip below -150 um (min 27) | body measured 4-116
+      profile every 5 mm: 2:+60 6:+53 12:+65 16:+43 22:+41 26:+38 32:+45 36:+41 42:+39 46:+42 52:+43 56:+30 62:+29 66:+46 72:+51 76:+52 82:+63 86:+86 92:+101 96:+4659 102:+7436 106:+5753 112:+147 116:+71 122:+43

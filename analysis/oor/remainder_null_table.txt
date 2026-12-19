@@ -1,0 +1,5 @@
+UC5408A: lined up +0.56 | wrong angle +0.38 (+0.15..+0.52) | wrong height -0.09 | with per-height average removed +0.27
+UC14996: lined up +0.75 | wrong angle -0.04 (-0.67..+0.34) | wrong height +0.61 | with per-height average removed +0.76
+UC15603: lined up +0.22 | wrong angle +0.20 (-0.12..+0.42) | wrong height -0.09 | with per-height average removed +0.00
+UC15606: lined up +0.68 | wrong angle -0.05 (-0.49..+0.26) | wrong height +0.30 | with per-height average removed +0.68
+UC15604: lined up -0.34 | wrong angle -0.05 (-0.44..+0.39) | wrong height -0.18 | with per-height average removed -0.31

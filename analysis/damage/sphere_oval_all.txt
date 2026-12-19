@@ -1,0 +1,25 @@
+Ref-sphere-hi_exterior.stl
+  axis 0: 12 full slices | lobes 2..6 median um: 2: 7.8 3: 4.0 4: 3.6 5: 1.2 6: 2.3 | oval direction consistency 0.87 (1 = same every slice) | oval from noise alone ~3.6 um
+  axis 1: no full-turn slices
+  axis 2: no full-turn slices
+Ref-sphere-lo_exterior.stl
+  axis 0: 9 full slices | lobes 2..6 median um: 2: 4.6 3: 3.5 4: 2.6 5: 1.6 6: 3.6 | oval direction consistency 0.69 (1 = same every slice) | oval from noise alone ~1.6 um
+  axis 1: no full-turn slices
+  axis 2: no full-turn slices
+Reference Sphere.stl
+  axis 0: 13 full slices | lobes 2..6 median um: 2:603.0 3: 2.9 4:12.4 5: 2.8 6: 3.3 | oval direction consistency 1.00 (1 = same every slice) | oval from noise alone ~2.0 um
+  axis 1: no full-turn slices
+  axis 2: 1 full slices | lobes 2..6 median um: 2:17506.1 3:5050.8 4:10265.4 5:2931.3 6:3239.9 | oval direction consistency 1.00 (1 = same every slice) | oval from noise alone ~837.4 um
+Reference Sphere1_exterior.stl
+  axis 0: 11 full slices | lobes 2..6 median um: 2: 2.9 3: 3.3 4: 2.8 5: 2.3 6: 3.2 | oval direction consistency 0.60 (1 = same every slice) | oval from noise alone ~2.6 um
+  axis 1: no full-turn slices
+  axis 2: no full-turn slices
+Reference Sphere2_exterior.stl
+  axis 0: 12 full slices | lobes 2..6 median um: 2: 7.8 3: 3.8 4: 2.6 5: 1.9 6: 3.5 | oval direction consistency 0.80 (1 = same every slice) | oval from noise alone ~1.7 um
+  axis 1: no full-turn slices
+  axis 2: no full-turn slices
+RefSphere_exterior.stl
+  axis 0: 13 full slices | lobes 2..6 median um: 2: 2.4 3: 3.2 4: 0.6 5: 0.6 6: 1.2 | oval direction consistency 0.92 (1 = same every slice) | oval from noise alone ~0.4 um
+  axis 1: 8 full slices | lobes 2..6 median um: 2: 6.5 3: 3.7 4: 5.8 5: 4.6 6: 5.2 | oval direction consistency 0.71 (1 = same every slice) | oval from noise alone ~0.5 um
+  axis 2: 8 full slices | lobes 2..6 median um: 2: 7.4 3: 8.0 4: 5.5 5: 4.0 6: 2.4 | oval direction consistency 0.89 (1 = same every slice) | oval from noise alone ~0.8 um
+

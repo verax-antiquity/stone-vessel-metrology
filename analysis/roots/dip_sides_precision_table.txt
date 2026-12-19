@@ -1,0 +1,14 @@
+A) dip per handle, and per flank (left/right of each handle), mean over body slices below the handle zone, um
+B) out-of-round rms per slice (um): all angles | excluding +-50 deg around each handle line | only the two excluded bands
+UC15604-hi-pub     handle1 line   +34 (flanks  -173/  -51)  handle2 line   +10 (flanks  +111/ -170) | B  128 |   86 |  133  (n 22)
+UC15606-hi-pub     handle1 line  +117 (flanks   +83/  -70)  handle2 line   -10 (flanks   +81/ -153) | B  122 |  107 |  122  (n 40)
+UC15607-lo-30deg   handle1 line  -352 (flanks  -326/ -218)  handle2 line  -140 (flanks  -166/  -36) | B  129 |  104 |  115  (n 8)
+UC15626-lo-30deg   handle1 line  -160 (flanks   -41/ -286)  handle2 line  -101 (flanks  -373/  +66) | B  257 |  176 |  247  (n 44)
+UC15655-lo         handle1 line  +433 (flanks  +310/ -424)  handle2 line  -475 (flanks  -531/ -511) | B  388 |  195 |  398  (n 48)
+UC4354-lo          handle1 line   -83 (flanks   -12/   +5)  handle2 line   +12 (flanks   +74/  -99) | B  112 |   71 |  115  (n 30)
+UC4356-hi          handle1 line  -225 (flanks  -298/ +258)  handle2 line  -575 (flanks  -394/ -496) | B  283 |  287 |  233  (n 9)
+UC4978-lo          handle1 line  -423 (flanks  -515/ -511)  handle2 line  -518 (flanks  -365/ -443) | B  294 |  150 |  272  (n 59)
+UC5408A-lo         handle1 line  -215 (flanks  -261/ -232)  handle2 line  -221 (flanks  -215/ -326) | B  124 |   91 |  122  (n 11)
+UC6192-lo          handle1 line   -79 (flanks  -280/ -325)  handle2 line  +208 (flanks   -97/  -48) | B  128 |  100 |  122  (n 13)
+UC6226-lo          handle1 line  -457 (flanks  -615/ -356)  handle2 line  -471 (flanks  -590/ -659) | B  244 |  190 |  210  (n 17)
+Vase-5             handle1 line   +32 (flanks    +1/  +11)  handle2 line   +54 (flanks   +36/  +15) | B   21 |   17 |   22  (n 98)

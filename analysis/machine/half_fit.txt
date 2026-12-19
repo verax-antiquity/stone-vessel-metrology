@@ -1,0 +1,8 @@
+UC5408A-lo        fit on handle  52 -> test on 236: params w60 c20 asym1.5 full | score on unseen half    1.1 (rank 11/156; best   0.6) | HAND median   57.1 | LATHE   108.6
+UC5408A-lo        fit on handle 236 -> test on  52: params w75 c0 asym1.0 full | score on unseen half    2.6 (rank 10/156; best   0.7) | HAND median   62.2 | LATHE    82.1
+UC15607-lo-30deg  fit on handle  70 -> test on 252: params w75 c20 asym2.5 full | score on unseen half    2.6 (rank 3/156; best   1.5) | HAND median   51.4 | LATHE    59.4
+UC15607-lo-30deg  fit on handle 252 -> test on  70: params w90 c20 asym4.0 full | score on unseen half    2.4 (rank 1/156; best   2.3) | HAND median   69.2 | LATHE    57.8
+UC4356-hi         fit on handle 170 -> test on 351: params w30 c40 asym2.5 full | score on unseen half   13.1 (rank 9/156; best   6.0) | HAND median   62.0 | LATHE    66.1
+UC4356-hi         fit on handle 351 -> test on 170: params w75 c20 asym4.0 full | score on unseen half    8.3 (rank 12/156; best   4.6) | HAND median  176.8 | LATHE    56.3
+UC6226-lo         fit on handle 100 -> test on 285: params w75 c20 asym2.5 full | score on unseen half   25.9 (rank 54/156; best   6.0) | HAND median   95.2 | LATHE    23.5
+UC6226-lo         fit on handle 285 -> test on 100: params w45 c20 asym1.0 stop | score on unseen half   20.7 (rank 41/156; best   3.8) | HAND median   98.0 | LATHE    27.2

@@ -1,0 +1,2 @@
+Vase.stl       slices 34: offset full coverage median 0.049 mm | 180-230 deg arc only: median 0.050 mm, 90% 2.053 mm
+Vase-5.stl     slices 12: offset full coverage median 0.448 mm | 180-230 deg arc only: median 0.390 mm, 90% 2.022 mm

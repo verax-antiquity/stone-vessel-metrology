@@ -1,0 +1,75 @@
+scan                   H scan/cat | lug A: ang proud wid  zc  lo-hi trunc | lug B ...                     | dz centroid peak top bottom | lug centre / H, from rim / H
+ME3                    1 lugs found
+ME6-optical             72.8/    - |   329 17.2  41  56.7  52.0- 60.0 T |   162  7.3  41  49.2  39.8- 56.8 T |   7.5   6.5   3.2  12.2 | 0.73  0.27
+ME8                     71.9/    - |   236 10.4  41  68.6  67.8- 70.5 T |   241 10.0  41  68.2  67.0- 70.2 T |   0.3   0.0   0.2   0.8 | 0.95  0.05
+UC14996-lo              65.6/   80 |    54  2.7  41  28.7  24.8- 33.5 T |   246  3.0  41  28.1  24.0- 32.8 T |   0.6   0.8   0.8   0.8 | 0.43  0.57
+UC15581-lo-30deg-pub   138.2/    - |   289 44.5  41  22.6  11.5- 66.8 T |     2 47.6  41  16.4   3.0- 30.5 T |   6.2   0.0  36.2   8.5 | 0.14  0.86
+UC15581-lo-30deg       138.8/    - |   259 43.0  41  31.8  10.8- 94.8 T |   339 44.6  41  15.9   3.0- 26.0 T |  15.9   0.0  68.8   7.8 | 0.17  0.83
+UC15603-hi-pub          72.0/   80 |    12 10.5  41  68.7  67.0- 70.0 T |   144  9.6  41  70.0  68.8- 70.8 T |   1.2   1.0   0.8   1.8 | 0.96  0.04
+UC15603-lo-pub          63.9/   80 |     4  8.5  21  41.2  35.2- 45.0 . |   171  8.6  41  61.2  58.5- 62.2 T |  20.0  19.0  17.2  23.2 | 0.80  0.20
+UC15604-lo              56.5/ 61.0 |     1  7.2  29  37.6  28.5- 45.0 . |   180  7.2  25  38.1  29.2- 43.5 T |   0.5   2.0   1.5   0.8 | 0.67  0.33
+UC15606-lo              56.1/ 61.0 |    14  5.5  19  39.0  34.5- 41.8 T |   189  5.8  19  39.9  35.5- 42.5 . |   0.9   1.0   0.8   1.0 | 0.70  0.30
+UC15607-hi-30deg-pub    75.1/ 72.0 |     1  5.9  17  56.3  51.5- 59.5 . |   183  6.9  17  58.9  54.8- 62.2 . |   2.7   3.0   2.8   3.2 | 0.77  0.23
+UC15607-lo-30deg-pub    64.0/ 72.0 |     2  6.8  15  48.4  44.0- 51.5 . |   180  5.9  15  45.0  41.0- 48.0 . |   3.4   4.0   3.5   3.0 | 0.73  0.27
+UC15607-lo-30deg        64.1/ 72.0 |    79  6.8  15  48.4  43.5- 51.5 . |   257  5.9  15  45.0  41.0- 48.0 . |   3.4   4.0   3.5   2.5 | 0.73  0.27
+UC15626-hi-pub          82.8/ 84.0 |    20  4.8  24  23.7  18.2- 30.8 . |   159  7.5  41   4.1   2.3-  5.5 T |  19.6  17.8  25.2  16.0 | 0.17  0.83
+UC15626-lo-30deg        74.7/ 84.0 |    52  7.7  24  70.9  69.8- 72.5 . |   198  8.6  41  71.7  69.8- 72.5 T |   0.8   0.0   0.0   0.0 | 0.95  0.05
+UC15626-lo-pub          74.9/ 84.0 |     4  8.0  41  71.2  69.2- 73.8 T |   162  6.9  21  71.9  70.5- 72.8 T |   0.7   0.0   1.0   1.2 | 0.96  0.04
+UC15629-hi              56.1/ 64.0 |   118  4.5  19  34.5  28.5- 39.2 . |   290  4.6  27  39.1  33.8- 42.8 . |   4.6   4.8   3.5   5.2 | 0.66  0.34
+UC15655-lo             130.1/143.0 |   115 11.8  41 108.8  83.5-126.0 T |   288 10.8  39 107.2  88.2-122.0 T |   1.6   1.0   4.0   4.8 | 0.83  0.17
+UC15682                 73.1/    - |   348  4.5  26  62.0  58.5- 64.8 . |   174  4.3  25  61.7  58.5- 64.3 . |   0.4   0.8   0.5   0.0 | 0.85  0.15
+UC4354-hi-pub           65.4/ 77.0 |   338  7.3  41  62.4  62.0- 63.0 T |   169  5.5  19  48.5  44.8- 51.2 . |  13.9  13.0  11.8  17.2 | 0.85  0.15
+UC4354-lo-pub           60.2/ 77.0 |   336  7.2  41  57.4  56.7- 58.0 T |   170  5.5  20  43.5  40.0- 46.2 . |  14.0  12.5  11.8  16.8 | 0.84  0.16
+UC4354-lo               60.2/ 77.0 |   346  7.2  41  57.4  56.7- 58.0 T |   179  5.5  20  43.5  40.0- 46.2 . |  14.0  13.0  11.8  16.8 | 0.84  0.16
+UC4356-hi-pub          124.5/152.0 |    10 10.4  25  89.2  77.0- 98.0 . |   174  9.6  26  86.7  75.5- 95.2 . |   2.5   4.8   2.8   1.5 | 0.71  0.29
+UC4356-hi              126.5/152.0 |   360 10.4  25  92.3  81.5- 99.8 . |   162  9.7  26  89.5  79.2- 97.2 . |   2.8   4.2   2.5   2.2 | 0.72  0.28
+UC4356-lo-30deg-pub    124.5/152.0 |   356  9.9  25  86.4  74.8- 95.2 T |   194 10.0  25  89.2  77.5- 97.8 . |   2.9   5.2   2.5   2.8 | 0.71  0.29
+UC4649-lo              1 lugs found
+UC4978-lo              121.8/135.0 |     2  9.3  20  83.0  71.8- 91.0 . |   174  9.9  23  82.8  69.8- 91.0 . |   0.2   0.8   0.0   2.0 | 0.68  0.32
+UC5408A-hi-pub          63.2/ 67.0 |   359  4.9  13  41.4  38.5- 43.8 . |   180  5.0  13  41.2  38.2- 43.8 . |   0.2   0.0   0.0   0.2 | 0.65  0.35
+UC5408A-lo-pub          54.8/ 67.0 |   359  5.0  13  33.0  29.5- 35.2 . |   178  5.0  13  33.1  29.8- 35.5 . |   0.1   0.0   0.2   0.2 | 0.60  0.40
+UC5408A-lo              54.8/ 67.0 |    60  5.0  14  33.0  29.8- 35.2 . |   239  5.0  14  33.0  30.0- 35.5 . |   0.0   0.0   0.2   0.2 | 0.60  0.40
+UC5607-lo              164.4/  165 |   358  9.8  20 135.2 122.2-147.2 . |   172  7.8  17 134.4 122.5-145.5 . |   0.8   1.5   1.8   0.2 | 0.82  0.18
+UC6190                 1 lugs found
+UC6192-lo               39.6/    - |     0  7.3  24  17.2  11.7- 24.2 . |   185  6.6  19  16.0  11.2- 22.0 . |   1.2   1.2   2.2   0.5 | 0.42  0.58
+UC6226-lo               82.0/   96 |   102  6.9  17  55.8  49.2- 59.8 . |   284  6.7  24  55.2  49.5- 59.0 . |   0.6   0.8   0.8   0.2 | 0.68  0.32
+Vase-1                 146.2/    - |   350 13.1  33 105.1  94.5-113.8 T |   182 13.4  36 104.8  94.0-113.2 T |   0.4   0.2   0.5   0.5 | 0.72  0.28
+Vase-2                  87.6/    - |    78 17.1  32  62.7  51.8- 70.5 T |   249 17.3  41  77.8  73.0- 82.0 T |  15.1   9.0  11.5  21.2 | 0.80  0.20
+Vase-3                  81.8/    - |    67 20.4  41  63.6  45.0- 72.5 T |   242 12.0  41   8.6   0.2- 25.0 T |  55.1  71.5  47.5  44.8 | 0.44  0.56
+Vase-5                 126.3/    - |    92  7.8  25 100.9  93.0-107.2 . |   274  7.8  26 101.4  93.7-107.5 . |   0.5   0.0   0.2   0.8 | 0.80  0.20
+Vase                   120.0/    - |     6  9.7  30  36.9  28.8- 46.5 T |   192  9.8  31  37.2  29.0- 46.8 T |   0.3   0.2   0.2   0.2 | 0.31  0.69
+
+height difference between the two lugs (centroid): all 36 scans median 1.4 mm; untruncated 15 median 0.8 mm, bottom-edge difference median 0.8, top-edge 1.8
+
+same jar, different captures (centroid height difference A-B, signed is not comparable across captures, so unsigned):
+  UC15581  UC15581-lo-30deg-pub: 6.2 mm T | UC15581-lo-30deg: 15.9 mm T
+  UC15603  UC15603-hi-pub: 1.2 mm T | UC15603-lo-pub: 20.0 mm T
+  UC15607  UC15607-hi-30deg-pub: 2.7 mm | UC15607-lo-30deg-pub: 3.4 mm | UC15607-lo-30deg: 3.4 mm
+  UC15626  UC15626-hi-pub: 19.6 mm T | UC15626-lo-30deg: 0.8 mm T | UC15626-lo-pub: 0.7 mm T
+  UC4354   UC4354-hi-pub: 13.9 mm T | UC4354-lo-pub: 14.0 mm T | UC4354-lo: 14.0 mm T
+  UC4356   UC4356-hi-pub: 2.5 mm | UC4356-hi: 2.8 mm | UC4356-lo-30deg-pub: 2.9 mm T
+  UC5408A  UC5408A-hi-pub: 0.2 mm | UC5408A-lo-pub: 0.1 mm | UC5408A-lo: 0.0 mm
+  Vase     Vase-1: 0.4 mm T | Vase-2: 15.1 mm T | Vase-3: 55.1 mm T | Vase-5: 0.5 mm | Vase: 0.3 mm T
+
+lug height ratios, full-height scans only (scan H within 6% of catalogue H), one per jar:
+  UC15607-hi-30deg-pub   H   75.1  lug centre at 0.767 of height ( 17.5 mm below rim)
+  UC15626-hi-pub         H   82.8  lug centre at 0.168 of height ( 68.9 mm below rim)
+  UC5408A-hi-pub         H   63.2  lug centre at 0.653 of height ( 21.9 mm below rim)
+  UC5607-lo              H  164.4  lug centre at 0.820 of height ( 29.6 mm below rim)
+  Vase-1                 H  146.2  lug centre at 0.718 of height ( 41.3 mm below rim)
+  ratio mean 0.625 sd 0.235; simple fractions near: 2/3=0.667, 3/5=0.600, 5/8=0.625
+  correlation of 'mm below rim' with jar height +0.07; of ratio with height +0.42
+  spread as ratio (sd/mean) 0.376 vs spread of mm-below-rim (sd/mean) 0.514
+
+all jars, one scan each (most height), only scans whose lugs are not truncated; scans stored upside down are flipped (lug centre below mid-height AND the jar's widest point above mid-height is not checked, so flips are marked *):
+  UC15607-hi-30deg-pub   lug centre at 0.767 of scanned height   (scan/catalogue H 75/72)
+  UC15629-hi             lug centre at 0.657 of scanned height   (scan/catalogue H 56/64)
+  UC15682                lug centre at 0.846 of scanned height   (scan H 73)
+  UC4356-hi              lug centre at 0.719 of scanned height   (scan/catalogue H 126/152)
+  UC4978-lo              lug centre at 0.681 of scanned height   (scan/catalogue H 122/135)
+  UC5408A-hi-pub         lug centre at 0.653 of scanned height   (scan/catalogue H 63/67)
+  UC5607-lo              lug centre at 0.820 of scanned height   (scan/catalogue H 164/165)
+  UC6192-lo              lug centre at 0.581 of scanned height *   (scan H 40)
+  UC6226-lo              lug centre at 0.677 of scanned height   (scan/catalogue H 82/96)
+  Vase-5                 lug centre at 0.801 of scanned height   (scan H 126)
+  mean 0.720 sd 0.081 (n 10); 2/3 = 0.667, 3/4 = 0.75

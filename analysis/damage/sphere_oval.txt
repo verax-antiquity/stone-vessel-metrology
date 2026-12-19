@@ -1,0 +1,8 @@
+sphere-hi.stl: R 12.717 mm, sphere-fit rms 9.0 um, points 35382
+   slices along axis 0: oval amplitude median 7.8 um, max 17.8 um (angular coverage median 36/36 bins)
+   slices along axis 1: oval amplitude median 8.9 um, max 20.9 um (angular coverage median 26/36 bins)
+   slices along axis 2: oval amplitude median 17.1 um, max 30.5 um (angular coverage median 26/36 bins)
+sphere-lo.stl: R 12.689 mm, sphere-fit rms 10.4 um, points 37543
+   slices along axis 0: oval amplitude median 7.8 um, max 22.5 um (angular coverage median 36/36 bins)
+   slices along axis 1: oval amplitude median 11.5 um, max 19.8 um (angular coverage median 26/36 bins)
+   slices along axis 2: oval amplitude median 7.0 um, max 28.6 um (angular coverage median 28/36 bins)

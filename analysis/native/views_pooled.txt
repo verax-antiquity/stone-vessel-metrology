@@ -1,0 +1,18 @@
+UC5408A-lo.vld2: fused oval 410 um | per-pixel residual rms by view: 50 49 68 55 55 53 um
+   raw views minus fused mesh, pooled round the jar (12 bands): 2-per-turn 5 um (range 2-8), 1-per-turn 7 um
+Traceback (most recent call last):
+  File "analysis/native/views_pooled.py", line 57, in <module>
+    for p in sys.argv[1:]: run(p)
+                           ~~~^^^
+  File "analysis/native/views_pooled.py", line 40, in run
+    ths = np.sort(th[b]); gap = np.max(np.diff(np.r_[ths, ths[0] + 2 * np.pi]))
+                                                          ~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0
+UC6226-lo.vld2: fused oval 1265 um | per-pixel residual rms by view: 343 193 53 331 272 59 um
+   raw views minus fused mesh, pooled round the jar (12 bands): 2-per-turn 55 um (range 13-123), 1-per-turn 104 um
+UC5607-lo.vld2: fused oval 562 um | per-pixel residual rms by view: 65 99 90 56 87 73 um
+   raw views minus fused mesh, pooled round the jar (36 bands): 2-per-turn 21 um (range 2-40), 1-per-turn 62 um
+UC15606-lo.vld2: fused oval 1082 um | per-pixel residual rms by view: 48 47 48 49 46 45 um
+   raw views minus fused mesh, pooled round the jar (11 bands): 2-per-turn 3 um (range 2-15), 1-per-turn 6 um
+UC5408A-hi.vld2: fused oval 566 um | per-pixel residual rms by view: 347 343 346 349 342 352 um
+   raw views minus fused mesh, pooled round the jar (1 bands): 2-per-turn 78 um (range 78-78), 1-per-turn 13 um

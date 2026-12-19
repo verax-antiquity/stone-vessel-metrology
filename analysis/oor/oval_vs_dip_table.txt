@@ -1,0 +1,43 @@
+oval from the whole outline vs oval from the body only (+-50 deg around the handle line left out)
+jar                whole: size um, axis vs handles | body only: size um, axis vs handles | dip at handle line (um)
+UC14996-hi-pub         60    65 deg   |    182    87 deg   |    -14
+UC15603-hi-pub        109    17 deg   |     54    32 deg   |   +144
+UC15604-hi-pub         64    28 deg   |     36    42 deg   |   +149
+UC15606-hi-pub        130    48 deg   |    158    56 deg   |    +10
+UC15607-lo-30deg      541    77 deg   |    541    76 deg   |   -610
+UC15626-lo-30deg      264    75 deg   |    405    75 deg   |   -330
+UC15629-hi            242     9 deg   |    418     9 deg   |   +212
+UC15655-lo            293    69 deg   |    265    67 deg   |   -340
+UC15682                71    49 deg   |    106    64 deg   |   +nan
+UC4354-lo              46    76 deg   |     23    78 deg   |    -52
+UC4356-hi             964    77 deg   |   1062    78 deg   |   +nan
+UC4978-lo             347    89 deg   |    283    87 deg   |   -399
+UC5408A-lo            556    87 deg   |    587    88 deg   |   -744
+UC5607-lo             458    41 deg   |    599    40 deg   |    +28
+UC6192-lo             201    84 deg   |    326    84 deg   |   -232
+UC6226-lo             605    82 deg   |    680    79 deg   |   -665
+Vase-1                 18    69 deg   |     20    69 deg   |   +nan
+Vase-5                 14    10 deg   |      6    33 deg   |   +nan
+Vase                    1    72 deg   |      4    18 deg   |   +nan
+
+oval from the whole outline vs oval from the body only (+-65 deg around the handle line left out)
+jar                whole: size um, axis vs handles | body only: size um, axis vs handles | dip at handle line (um)
+UC14996-hi-pub         60    65 deg   |    304    83 deg   |    -14
+UC15603-hi-pub        109    17 deg   |     30    22 deg   |   +144
+UC15604-hi-pub         64    28 deg   |     18    77 deg   |   +149
+UC15606-hi-pub        130    48 deg   |    186    60 deg   |    +10
+UC15607-lo-30deg      541    77 deg   |    464    74 deg   |   -610
+UC15626-lo-30deg      264    75 deg   |    557    79 deg   |   -330
+UC15629-hi            242     9 deg   |    452    11 deg   |   +212
+UC15655-lo            293    69 deg   |    196    50 deg   |   -340
+UC15682                71    49 deg   |    172    72 deg   |   +nan
+UC4354-lo              46    76 deg   |     48    87 deg   |    -52
+UC4356-hi             964    77 deg   |    951    78 deg   |   +nan
+UC4978-lo             347    89 deg   |    278    84 deg   |   -399
+UC5408A-lo            556    87 deg   |    631    89 deg   |   -744
+UC5607-lo             458    41 deg   |    983    62 deg   |    +28
+UC6192-lo             201    84 deg   |    494    87 deg   |   -232
+UC6226-lo             605    82 deg   |    758    79 deg   |   -665
+Vase-1                 18    69 deg   |     10    50 deg   |   +nan
+Vase-5                 14    10 deg   |      7    37 deg   |   +nan
+Vase                    1    72 deg   |     12     5 deg   |   +nan

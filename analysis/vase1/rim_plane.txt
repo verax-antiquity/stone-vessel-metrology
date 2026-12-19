@@ -1,0 +1,2 @@
+rim top: plane tilt 0.43 deg, rises toward 298 deg, leftover rms 31 um
+base: plane tilt 0.11 deg, rises toward 291 deg, leftover rms 19 um

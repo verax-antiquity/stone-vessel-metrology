@@ -1,0 +1,16 @@
+round-the-jar remainder (per-height part removed), lightly smoothed (1 mm up, 1 sample round) to drop scan noise
+jar              rms um | typical hill-to-hollow um (median of local max-min pairs) | 90% of surface within +-um
+UC14996-hi-pub      82 |    98 |   134
+UC14996-lo-pub      90 |    62 |   145
+UC15606-hi-pub      54 |    61 |    89
+UC15606-lo-pub      60 |    75 |    98
+UC5408A-hi-pub      53 |    52 |    86
+UC6347             132 |   239 |   215
+UC6192-lo           62 |    98 |   103
+UC4978-lo          107 |    84 |   149
+UC15655-lo         201 |   311 |   327
+UC6226-lo          189 |    84 |   183
+Vase-5              10 |    12 |    16
+Vase                11 |    15 |    17
+SYN-UC6347           7 |     5 |     6
+MASK-UC6347          4 |     5 |     7

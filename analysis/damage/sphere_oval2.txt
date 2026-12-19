@@ -1,0 +1,8 @@
+sphere-hi.stl
+  axis 0: 12 full slices | lobes 2..6 median um: 2: 7.4 3: 3.9 4: 3.6 5: 1.6 6: 2.2 | oval direction consistency 0.90 (1 = same every slice) | oval from noise alone ~2.6 um
+  axis 1: no full-turn slices
+  axis 2: no full-turn slices
+sphere-lo.stl
+  axis 0: 12 full slices | lobes 2..6 median um: 2: 7.8 3: 3.8 4: 2.1 5: 1.9 6: 3.0 | oval direction consistency 0.83 (1 = same every slice) | oval from noise alone ~2.5 um
+  axis 1: no full-turn slices
+  axis 2: no full-turn slices

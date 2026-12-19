@@ -1,0 +1,18 @@
+two-lug Petrie jars used: 19 ['UC14996', 'UC15581', 'UC15603', 'UC15604', 'UC15606', 'UC15607', 'UC15626', 'UC15629', 'UC15655', 'UC15682', 'UC4354', 'UC4356', 'UC4649', 'UC4978', 'UC5408A', 'UC5607', 'UC6190', 'UC6192', 'UC6226']
+captures: {'UC14996': 'UC14996-lo', 'UC15581': 'UC15581-lo-30deg', 'UC15603': 'UC15603-hi-pub', 'UC15604': 'UC15604-lo', 'UC15606': 'UC15606-lo', 'UC15607': 'UC15607-hi-30deg-pub', 'UC15626': 'UC15626-hi-pub', 'UC15629': 'UC15629-hi', 'UC15655': 'UC15655-lo', 'UC15682': 'UC15682', 'UC4354': 'UC4354-hi-pub', 'UC4356': 'UC4356-hi', 'UC4649': 'UC4649-lo', 'UC4978': 'UC4978-lo', 'UC5408A': 'UC5408A-hi-pub', 'UC5607': 'UC5607-lo', 'UC6190': 'UC6190', 'UC6192': 'UC6192-lo', 'UC6226': 'UC6226-lo'}
+
+raw:
+  within family      median  24.2  min  14.8  max  39.3  (n 10)
+  other 2-lug pairs  median 133.2  min  24.1  max 312.5  (n 91)
+  family vs others   median  90.9  min  23.9  max 226.1  (n 70)
+  10 closest pairs of all two-lug jars: UC4978/UC6226 14.8, UC4356/UC4978 17.7, UC15606/UC4356 21.6, UC4356/UC6226 21.7, UC15606/UC4354 22.8, UC4978/UC15629 23.9, UC15629/UC15604 24.1, UC15606/UC6226 25.6, UC15606/UC4978 25.8, UC15606/UC15629 26.1
+  random 5-jar sets as tight as the family: 2/5000
+
+best-fit z shift/stretch:
+  within family      median  14.9  min   8.5  max  19.4  (n 10)
+  other 2-lug pairs  median  55.3  min   3.8  max 206.1  (n 91)
+  family vs others   median  28.9  min   5.2  max 140.2  (n 70)
+  10 closest pairs of all two-lug jars: UC15607/UC4978 3.3, UC15607/UC15629 3.8, UC15607/UC6226 7.2, UC15607/UC5408A 7.4, UC4978/UC6226 8.5, UC4356/UC6226 8.7, UC15606/UC15607 8.7, UC15607/UC4356 9.5, UC15607/UC15604 11.3, UC15606/UC15629 11.4
+  random 5-jar sets as tight as the family: 74/5000
+
+sizes (H, Rmax mm): {'UC4354': (65, 31), 'UC4356': (126, 53), 'UC15606': (56, 26), 'UC4978': (122, 52), 'UC6226': (82, 38)}

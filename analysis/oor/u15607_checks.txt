@@ -1,0 +1,78 @@
+1) handle height vs dip
+  UC15607-hi-30deg-pub: handle at 0 deg: proud >1 mm at z 51.7-59.7 mm
+  UC15607-hi-30deg-pub: handle at 172 deg: proud >1 mm at z 55.2-62.2 mm
+  UC15607-hi-30deg-pub: handle at 354 deg: proud >1 mm at z 51.7-59.7 mm
+  UC15607-hi-30deg-pub: jar z 0.2-75.3, measured body z 3.5-69.5
+     z   6.8: dip  -102 um
+     z  13.5: dip  -297 um
+     z  20.2: dip  -514 um
+     z  27.0: dip  -644 um
+     z  33.8: dip  -680 um
+     z  40.4: dip  -685 um
+     z  46.9: dip  -672 um
+     z  53.4: dip  -575 um
+     z  59.9: dip  -396 um
+     z  66.4: dip  -186 um
+  UC15607-lo-30deg-pub: handle at 0 deg: proud >1 mm at z 44.4-51.9 mm
+  UC15607-lo-30deg-pub: handle at 176 deg: proud >1 mm at z 40.4-48.4 mm
+  UC15607-lo-30deg-pub: handle at 354 deg: proud >1 mm at z 44.4-51.9 mm
+  UC15607-lo-30deg-pub: jar z 0.4-64.4, measured body z 9.2-59.5
+     z  11.8: dip  -615 um
+     z  17.0: dip  -685 um
+     z  22.1: dip  -705 um
+     z  27.1: dip  -719 um
+     z  32.1: dip  -720 um
+     z  37.1: dip  -709 um
+     z  42.1: dip  -621 um
+     z  47.1: dip  -492 um
+     z  52.1: dip  -319 um
+     z  57.1: dip  -140 um
+
+2) fine-bump rms, lower vs upper half of the measured body (um)
+  UC15626-hi-pub         lower   302 upper    39  ratio 7.71
+  UC15607-hi-30deg-pub   lower   130 upper    25  ratio 5.29
+  UC4978-lo              lower    68 upper    24  ratio 2.82
+  UC4356-hi-pub          lower    81 upper    34  ratio 2.36
+  UC5607-lo              lower    65 upper    28  ratio 2.35
+  ME4                    lower    43 upper    21  ratio 2.06
+  ME8                    lower    79 upper    41  ratio 1.96
+  Vase                   lower    10 upper     7  ratio 1.40
+  UC19201                lower    29 upper    21  ratio 1.39
+  UC6192-lo              lower    46 upper    33  ratio 1.39
+  UC15719-lo             lower    18 upper    14  ratio 1.30
+  UC41381                lower    17 upper    14  ratio 1.25
+  ME7                    lower    49 upper    40  ratio 1.22
+  UC5408A-lo-pub         lower    43 upper    36  ratio 1.20
+  UC14996-lo-pub         lower    54 upper    48  ratio 1.13
+  UC15606-lo-pub         lower    34 upper    30  ratio 1.12
+  UC4356-lo-30deg-pub    lower    40 upper    36  ratio 1.11
+  UC15604-lo-pub         lower    35 upper    32  ratio 1.09
+  UC18648                lower    34 upper    32  ratio 1.05
+  Vase-1                 lower    29 upper    28  ratio 1.05
+  UC15607-lo-30deg-pub   lower    24 upper    24  ratio 1.02
+  UC26282                lower    16 upper    16  ratio 1.02
+  UC5408A-hi-pub         lower    34 upper    33  ratio 1.01
+  UC15607-lo-30deg       lower    25 upper    25  ratio 1.00
+  UC15629-hi             lower    33 upper    34  ratio 0.97
+  UC15682                lower    21 upper    22  ratio 0.96
+  UC15626-lo-30deg       lower    38 upper    40  ratio 0.95
+  UC15626-lo-pub         lower    37 upper    40  ratio 0.95
+  vase-5-WM              lower    19 upper    20  ratio 0.95
+  Vase-5                 lower    15 upper    17  ratio 0.92
+  UC15603-hi-pub         lower    22 upper    25  ratio 0.91
+  UC4354-lo-pub          lower    35 upper    40  ratio 0.88
+  UC4354-lo              lower    35 upper    42  ratio 0.84
+  UC5408A-lo             lower    30 upper    36  ratio 0.83
+  UC15606-hi-pub         lower    27 upper    35  ratio 0.77
+  UC15603-lo-pub         lower    19 upper    26  ratio 0.72
+  UC15655-lo             lower    29 upper    41  ratio 0.72
+  ME5                    lower   107 upper   152  ratio 0.70
+  UC4354-hi-pub          lower   199 upper   287  ratio 0.69
+  UC4356-hi              lower    25 upper    35  ratio 0.69
+  UC15604-hi-pub         lower    33 upper    49  ratio 0.67
+  UC14996-hi-pub         lower    21 upper    32  ratio 0.67
+  ME2                    lower    31 upper    49  ratio 0.63
+  UC6347                 lower    28 upper    49  ratio 0.57
+  UC6226-lo              lower   129 upper   269  ratio 0.48
+  UC15658-lo             lower    18 upper   563  ratio 0.03
+  all jars: median ratio 1.00, middle half 0.78-1.24

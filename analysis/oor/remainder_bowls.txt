@@ -1,0 +1,3 @@
+pair | match at the true angle | wrong angles mean sd | z
+UC15581  rot  0 | +0.17 | -0.01 0.08 | +2.4
+UC15585  rot  0 | -0.17 | -0.01 0.03 | -6.2

@@ -1,0 +1,7 @@
+numpy
+scipy
+trimesh
+shapely
+zstandard
+fast_simplification
+vld2-reader[images]>=0.1

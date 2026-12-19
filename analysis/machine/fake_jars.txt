@@ -1,0 +1,17 @@
+jar                kind   % of fakes scoring 1 on  V1   V2   V3   V4 | mean signs /4 | real
+UC5408A-lo         LATHE                             0    0    0    0 |  0.0          | 4/4 [1, 1, 1, 1]
+UC5408A-lo         HAND                            100   65    5   42 |  2.1
+UC5408A-lo         VERT                            100  100  100  100 |  4.0
+UC15607-lo-30deg   LATHE                             0    0    0    0 |  0.0          | 4/4 [1, 1, 1, 1]
+UC15607-lo-30deg   HAND                            100   62    0   50 |  2.1
+UC15607-lo-30deg   VERT                            100  100  100  100 |  4.0
+UC4356-hi          LATHE                             0    0    0    0 |  0.0          | 3/4 [1, 1, 0, 1]
+UC4356-hi          HAND                            100   52    0   38 |  1.9
+UC4356-hi          VERT                            100  100  100  100 |  4.0
+UC6226-lo          LATHE                             0    0    0    0 |  0.0          | 3/4 [1, 1, 0, 1]
+UC6226-lo          HAND                            100   52    0   35 |  1.9
+UC6226-lo          VERT                            100  100  100  100 |  4.0
+UC14996-lo-pub     LATHE                             0    0    0    0 |  0.0          | 4/4 [1, 1, 1, 1]
+UC14996-lo-pub     HAND                            100   72    0   40 |  2.1
+UC14996-lo-pub     VERT                            100  100  100  100 |  4.0
+UC4978 missing [Errno 2] No such file or directory: '$SVM_WORK/oor/UC4978.json'

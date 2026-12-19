@@ -1,0 +1,10 @@
+
+biased (dip removed by angle bands, as used before)
+  rotation: at 186 deg +0.76, best +0.76 at 186 | mirror: best +0.80 at 12 | spread over all offsets sd 0.33
+  UC15626-hi-pub   self-mirror about handle line -0.48, about 90 deg to it +0.31
+  UC15626-lo-pubF  self-mirror about handle line -0.68, about 90 deg to it +0.62
+
+unbiased (oval + 5 mm high-pass)
+  rotation: at 186 deg +0.32, best +0.38 at 189 | mirror: best +0.13 at 12 | spread over all offsets sd 0.06
+  UC15626-hi-pub   self-mirror about handle line +0.53, about 90 deg to it -0.18
+  UC15626-lo-pubF  self-mirror about handle line -0.15, about 90 deg to it +0.07

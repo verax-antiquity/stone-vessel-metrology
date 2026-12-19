@@ -1,0 +1,4 @@
+rotation flip (angle -> -angle)  raw  : at 0 deg -0.70 | best +0.76 at 186 deg | 180 deg +0.68 | wrong-angle (>30 deg off handle line) mean +0.00 sd 0.25
+rotation flip (angle -> -angle)  broad: at 0 deg -0.74 | best +0.79 at 186 deg | 180 deg +0.73 | wrong-angle (>30 deg off handle line) mean +0.01 sd 0.40
+mirror (angle kept)              raw  : at 0 deg +0.33 | best +0.80 at 12 deg | 180 deg -0.48 | wrong-angle (>30 deg off handle line) mean -0.00 sd 0.24
+mirror (angle kept)              broad: at 0 deg +0.51 | best +0.83 at 15 deg | 180 deg -0.51 | wrong-angle (>30 deg off handle line) mean +0.00 sd 0.36

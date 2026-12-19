@@ -1,0 +1,10 @@
+jar axis in raw scan frame: tilt 0.49 deg from raw z
+ribs (mean profile) at z: [ 20.   37.5  57.   77.1  94.5 111.9 128.3 144.1]
+rib at z   20.0 mm: peak height varies 1302 um round the jar; once-per-turn part  284 um -> plane tilt 0.388 deg (direction 288); leftover rms 266 um, sectors 21
+rib at z   37.5 mm: peak height varies 2307 um round the jar; once-per-turn part  227 um -> plane tilt 0.257 deg (direction 292); leftover rms 465 um, sectors 21
+rib at z   57.0 mm: peak height varies 1900 um round the jar; once-per-turn part  558 um -> plane tilt 0.559 deg (direction 309); leftover rms 325 um, sectors 21
+rib at z   77.1 mm: peak height varies 1432 um round the jar; once-per-turn part  308 um -> plane tilt 0.304 deg (direction 277); leftover rms 216 um, sectors 21
+rib at z   94.5 mm: peak height varies 1793 um round the jar; once-per-turn part  732 um -> plane tilt 0.766 deg (direction 287); leftover rms 202 um, sectors 21
+rib at z  111.9 mm: peak height varies 2554 um round the jar; once-per-turn part  443 um -> plane tilt 0.514 deg (direction 311); leftover rms 415 um, sectors 21
+rib at z  128.3 mm: peak height varies 1175 um round the jar; once-per-turn part  324 um -> plane tilt 0.466 deg (direction 301); leftover rms 194 um, sectors 21
+rib at z  144.1 mm: peak height varies  505 um round the jar; once-per-turn part  156 um -> plane tilt 0.254 deg (direction 306); leftover rms 104 um, sectors 21

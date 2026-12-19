@@ -1,0 +1,4 @@
+UC15581: heights 8-63 mm kept 171/234 slices; out-of-round 570/578 um
+  oval 582/665 um, agreement +0.80 | dip mean -208/-217 um, agreement +0.99 | fine bumps +0.49 (wrong angles +0.15 sd 0.12)
+UC15585: heights 16-75 mm kept 204/244 slices; out-of-round 345/345 um
+  oval 379/319 um, agreement +0.83 | dip mean -120/-69 um, agreement +0.91 | fine bumps +0.76 (wrong angles +0.01 sd 0.17)

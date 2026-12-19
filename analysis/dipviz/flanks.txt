@@ -1,0 +1,25 @@
+UC5408A-lo  handles at [52, 236] deg; height bands (mm): 10-16 16-22 22-28 28-34 34-40 40-46
+   handle    52 flank +:   -643  -1079  -1161   -884   -529    -31
+   handle    52 flank -:   -648   -728   -668   -545   -405    -69
+   handle   236 flank +:   -807   -937   -894   -768   -430    -25
+   handle   236 flank -:   -760   -818   -721   -602   -451   -229
+UC15607-hi-30deg-pub  handles at [172, 357] deg; height bands (mm): 4-14 15-26 26-36 37-48 48-58 59-70
+   handle   172 flank +:    -40   -614   -865   -806   -584   -342
+   handle   172 flank -:    -39   -291   -391   -351   -293   -188
+   handle   357 flank +:   -340   -745  -1026   -999   -871   -368
+   handle   357 flank -:   -167   -141   -187   -306   -349   -129
+UC6226-lo  handles at [100, 285] deg; height bands (mm): 12-22 22-32 33-42 43-52 53-62 63-72
+   handle   100 flank +:   -770   -848   -851   -716   -610   -494
+   handle   100 flank -:   -358   -490   -536   -463   -405   -164
+   handle   285 flank +:   -659   -808   -836   -811   -773   -484
+   handle   285 flank -:   -451   -544   -788  -1448   -426   -235
+UC4356-hi  handles at [170, 351] deg; height bands (mm): 12-29 29-46 46-63 63-80 80-96 97-113
+   handle   170 flank +:   -962  -1073  -1208  -1719  -2028   -887
+   handle   170 flank -:    280   -173   -952  -1130   -751    153
+   handle   351 flank +:   -528  -1272  -1508  -1496  -1406   -565
+   handle   351 flank -:   -173   -189   -300   -452   -797   -558
+UC4978-lo  handles at [178, 356] deg; height bands (mm): 12-29 29-46 46-62 63-79 79-96 96-112
+   handle   178 flank +:   -643   -655   -694   -490    130     41
+   handle   178 flank -:   -486   -727   -564   -137     98   -195
+   handle   356 flank +:   -422   -464   -484   -331     51    -67
+   handle   356 flank -:   -566   -577   -445   -297     44     49

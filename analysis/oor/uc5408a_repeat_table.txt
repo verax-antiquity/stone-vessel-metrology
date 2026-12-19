@@ -1,0 +1,6 @@
+UC5408A-hi-pub vs UC5408A-lo-pub: height shift +8.75 mm (radius rms 35 um); handle lines 176 / 176 deg; whole oval 554 / 582 um
+  UC5408A-hi-pub   646/89  -668   813/89  -910   758/88  -834   495/89  -574   161/69   -88
+  UC5408A-lo-pub   627/87  -673   794/89  -906   742/87  -828   501/89  -578   153/71   -94
+  agreement: oval +1.00  dip +1.00  mean dip -618/-619 um
+  remainder map match (raw): +0.56
+  remainder map match (broad): +0.63

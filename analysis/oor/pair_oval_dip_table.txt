@@ -1,0 +1,17 @@
+both scans of each jar, common heights, 5 bands. cells: oval size um / direction vs handles deg | dip um (flanks 25-45 deg)
+UC14996 hi z    4-  32:    94/ 79 |   -26    114/ 83 |   -49    155/ 84 |   -73    255/ 87 |  -122    302/ 88 |   -27
+UC14996 lo z    4-  32:   103/ 81 |   -42    164/ 85 |   -66    217/ 86 |   -66    332/ 88 |   -96    382/ 88 |   -32
+   agreement: oval (size+direction, up the jar) +1.00;  dip profile up the jar +0.94;  mean dip -59 / -61 um
+
+UC15603 hi z   16-  60:    37/  0 |   +67     55/ 37 |   +48    170/ 66 |   -46    104/ 53 |   +90    200/  1 |  +374
+UC15603 lo z   16-  60:    25/ 13 |   +71     69/ 58 |   +30    174/ 62 |   -50    112/ 53 |  +102    189/  1 |  +401
+   agreement: oval (size+direction, up the jar) +0.96;  dip profile up the jar +1.00;  mean dip +106 / +110 um
+
+UC15604 hi z   16-  48:    36/ 27 |  +204    101/ 59 |   -28    126/ 73 |  -144     52/ 85 |  -108     52/  6 |  -100
+UC15604 lo z   16-  48:   113/ 77 |  -177     65/ 78 |   -96    107/ 62 |   -71    128/ 58 |    +9     40/ 42 |  +154
+   agreement: oval (size+direction, up the jar) +0.02;  dip profile up the jar -0.60;  mean dip -35 / -38 um
+
+UC15606 hi z   16-  55:   135/ 51 |   +28    212/ 59 |   -37    178/ 61 |   -86    249/ 72 |   -83    170/ 58 |   +22
+UC15606 lo z   16-  55:   110/ 44 |   +17    192/ 43 |   -11    178/ 48 |   -49    184/ 58 |   -55    155/ 38 |   +58
+   agreement: oval (size+direction, up the jar) +0.85;  dip profile up the jar +0.92;  mean dip -31 / -8 um
+

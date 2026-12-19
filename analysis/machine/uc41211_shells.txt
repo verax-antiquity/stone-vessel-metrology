@@ -1,0 +1,18 @@
+pieces 24641 largest faces [1197763, 1031291, 102, 40]
+exterior piece 0 mean radius [np.float64(58.4), np.float64(52.8)]
+exterior height -32.4 25.6
+  h  -23.7: R  39.79  oval  1353 um  long axis   91 deg  empty 10-deg bins: none
+  h  -16.5: R  50.04  oval   863 um  long axis   83 deg  empty 10-deg bins: none
+  h   -9.2: R  57.64  oval   736 um  long axis   81 deg  empty 10-deg bins: none
+  h   -2.0: R  63.83  oval   720 um  long axis   81 deg  empty 10-deg bins: none
+  h   +5.3: R  68.78  oval   760 um  long axis   83 deg  empty 10-deg bins: none
+  h  +12.5: R  72.27  oval   783 um  long axis   90 deg  empty 10-deg bins: none
+  h  +19.8: R  73.23  oval   210 um  long axis   87 deg  empty 10-deg bins: none
+interior height -18.1 27.5
+  h  -11.3: R  34.11  oval    39 um  long axis  172 deg  empty 10-deg bins: none
+  h   -5.6: R  45.08  oval    43 um  long axis  153 deg  empty 10-deg bins: none
+  h   +0.1: R  53.30  oval    38 um  long axis  130 deg  empty 10-deg bins: none
+  h   +5.8: R  59.83  oval    54 um  long axis  166 deg  empty 10-deg bins: none
+  h  +11.6: R  64.88  oval    56 um  long axis  165 deg  empty 10-deg bins: none
+  h  +17.3: R  65.38  oval   235 um  long axis    3 deg  empty 10-deg bins: none
+  h  +23.0: R  66.39  oval   108 um  long axis    1 deg  empty 10-deg bins: none

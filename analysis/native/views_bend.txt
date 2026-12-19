@@ -1,0 +1,6 @@
+UC5408A-lo.vld2: 12 bands over 22 mm | fused-mesh bow 147 um | raw-minus-fused bow 4 um, direction vs fused +0.56 (-1 with equal size = stitching made it)
+UC15606-lo.vld2: 11 bands over 20 mm | fused-mesh bow 2796 um | raw-minus-fused bow 14 um, direction vs fused -0.98 (-1 with equal size = stitching made it)
+UC5607-lo.vld2: 36 bands over 70 mm | fused-mesh bow 705 um | raw-minus-fused bow 8 um, direction vs fused -0.84 (-1 with equal size = stitching made it)
+UC6226-lo.vld2: 12 bands over 22 mm | fused-mesh bow 2187 um | raw-minus-fused bow 38 um, direction vs fused -0.97 (-1 with equal size = stitching made it)
+UC15585-lo-30deg.vld2: 11 bands over 20 mm | fused-mesh bow 1040 um | raw-minus-fused bow 54 um, direction vs fused -0.70 (-1 with equal size = stitching made it)
+UC15585-lo.vld2: 6 bands over 10 mm | fused-mesh bow 286 um | raw-minus-fused bow 45 um, direction vs fused +0.48 (-1 with equal size = stitching made it)

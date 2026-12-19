@@ -1,0 +1,8 @@
+height range 32.3 mm
+h  -10.2: R 34.50 mm  centre (+0.29,-0.73)  oval   232 um  rms about circle  342 um  points 1918 of 9723
+h   -7.0: R 35.72 mm  centre (+0.71,-0.39)  oval   403 um  rms about circle  128 um  points 3313 of 9579
+h   -3.7: R 35.81 mm  centre (+0.77,-0.47)  oval   354 um  rms about circle  130 um  points 5790 of 9031
+h   -0.5: R 35.08 mm  centre (+0.88,-0.63)  oval   349 um  rms about circle  186 um  points 8313 of 8379
+h   +2.7: R 33.27 mm  centre (+0.95,-0.70)  oval   420 um  rms about circle  220 um  points 8188 of 8644
+h   +6.0: R 32.01 mm  centre (-1.14,-1.43)  oval   114 um  rms about circle  486 um  points 2935 of 11197
+h   +9.2: R 22.92 mm  centre (+2.67,-1.39)  oval    23 um  rms about circle  406 um  points 6078 of 9203

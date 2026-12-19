@@ -1,0 +1,153 @@
+{
+ "UC14996": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Tapering barrel vase in basalt, with lug handles perforated vertically.",
+  "Production Period": "Early Dynastic Period",
+  "Material": "basalt",
+  "Dimensions": "height: 8 cms"
+ },
+ "UC15581": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Squat basalt vase with two cylindrical handles (Petrie type 3). Rim damaged",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "width: 15 cms"
+ },
+ "UC15585": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Squat basalt vase, with two cylindrical handles (Petrie type 5). Rim damaged.",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "width: 15.5 cms"
+ },
+ "UC15603": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Basalt barrel vase, with two cylindrical handles and flat base.",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 8 cms"
+ },
+ "UC15604": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Andesite porphyry barrel vase with two lug handles, perforated horizontally, and flat base. Rim chipped.",
+  "Production Period": "(possible)  Naqada II",
+  "Material": "andesite",
+  "Dimensions": "height: 6.1 cms"
+ },
+ "UC15606": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Basalt barrel vase, with two lug handles perforated horizontally, flat base, rim chipped.",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 6.1 cms"
+ },
+ "UC15607": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Basalt barrel vase, with two lug handles perforated horizontally. Flat base, rim ground away.",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 7.2 cms"
+ },
+ "UC15626": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Basalt barrel vase with two cylindrical handles and flat base. Rim chipped.",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 8.4 cms"
+ },
+ "UC15629": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Basalt barrel vase, two lug handles, horizontally perforated, and flat base.",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 6.4 cms"
+ },
+ "UC15655": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Basalt tubular vase, with two horizontally perforated lug handles",
+  "Production Period": "(possible)  Naqada I",
+  "Material": "basalt",
+  "Dimensions": "height: 14.3 cms"
+ },
+ "UC15658": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Basalt tubular vase, with two horizontally perforated lug handles, with double lozenge or mouth sign below shoulder midway between lug handles on one side. Underside marked 1868, so possibly from Naqada tomb 1868.",
+  "Production Period": "(possible)  Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 10 cms"
+ },
+ "UC15719": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Basalt cylinder vase",
+  "Production Period": "(possible)  Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 10.7 cms"
+ },
+ "UC4354": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Stone vase, identified in museum register as black and white syenite, perhaps hornblende diorite (?), barrel-shaped type 39. From Naqada Tomb T 16.",
+  "Production Period": "Naqada II",
+  "Material": "diorite",
+  "Dimensions": "height: 7.7 cms"
+ },
+ "UC4356": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Stone vase, basalt, barrel shaped, type 55. Unidentified contents. From Naqada Tomb T 16.",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 15.2 cms"
+ },
+ "UC4649": {
+  "Site": "Directory",
+  "Object Category": "vessels",
+  "Description": "Vase of diorite, squat, type 15, rim and one handle broken. From Naqada Cemetery T Tomb 20.",
+  "Production Period": "Naqada III",
+  "Material": "diorite",
+  "Dimensions": "diameter: 4.1 cms"
+ },
+ "UC4978": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Stone vase, type 99, porphyry, rim damaged. From Naqada Cemetery B Tomb 99.",
+  "Production Period": "Naqada Period",
+  "Material": "porphyry",
+  "Dimensions": "height: 13.5 cms"
+ },
+ "UC5408A": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Stone vase, basalt, type B 37. From Naqada Tomb 100.",
+  "Production Period": "Naqada II",
+  "Material": "basalt",
+  "Dimensions": "height: 2.7 ins"
+ },
+ "UC5607": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Stone vase, basalt, footed type T119 edge badly chipped. From Naqada Tomb 1782.",
+  "Production Period": "Naqada II",
+  "Material": "basalt"
+ },
+ "UC6192": {},
+ "UC6226": {
+  "Site": "Directory",
+  "Object Category": "vases",
+  "Description": "Grey basalt vase with two perforated handles. From Naqada Tomb 1207.",
+  "Production Period": "(possible)  Naqada II",
+  "Material": "basalt"
+ }
+}

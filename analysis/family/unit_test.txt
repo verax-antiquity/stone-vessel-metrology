@@ -1,0 +1,81 @@
+n measurements 68 from 20 jars
+unit  80.0 mm  score 0.235  p(max over all units, null) 0.770
+unit  77.9 mm  score 0.214  p(max over all units, null) 0.933
+unit  15.1 mm  score 0.193  p(max over all units, null) 0.990
+unit  75.8 mm  score 0.192  p(max over all units, null) 0.991
+unit  73.7 mm  score 0.171  p(max over all units, null) 1.000
+unit  34.8 mm  score 0.169  p(max over all units, null) 1.000
+reference units: digit ~18.7, palm ~75 mm (dynastic; predynastic unknown)
+  at  18.7: score 0.130
+  at  37.5: score 0.151
+  at  75.0: score 0.184
+
+per-jar fits to best unit 80.0 mm:
+  UC14996 Dmax         63.2 mm =  0.79 units
+  UC14996 rim          41.5 mm =  0.52 units
+  UC14996 base         33.7 mm =  0.42 units
+  UC14996 H(cat)       80.0 mm =  1.00 units
+  UC15581 Dmax        116.8 mm =  1.46 units
+  UC15581 rim          39.6 mm =  0.49 units
+  UC15581 base         34.0 mm =  0.42 units
+  UC15585 Dmax        134.6 mm =  1.68 units
+  UC15585 rim          27.3 mm =  0.34 units
+  UC15585 base         44.8 mm =  0.56 units
+  UC15603 Dmax         82.2 mm =  1.03 units
+  UC15603 rim          43.1 mm =  0.54 units
+  UC15603 base         59.7 mm =  0.75 units
+  UC15603 H(cat)       80.0 mm =  1.00 units
+  UC15604 Dmax         59.4 mm =  0.74 units
+  UC15604 rim          33.5 mm =  0.42 units
+  UC15604 H(cat)       61.0 mm =  0.76 units
+  UC15606 Dmax         51.9 mm =  0.65 units
+  UC15606 rim          29.2 mm =  0.36 units
+  UC15606 H(cat)       61.0 mm =  0.76 units
+  UC15607 Dmax         68.8 mm =  0.86 units
+  UC15607 rim          37.9 mm =  0.47 units
+  UC15607 base         36.9 mm =  0.46 units
+  UC15607 H(cat)       72.0 mm =  0.90 units
+  UC15626 Dmax         76.1 mm =  0.95 units
+  UC15626 base         41.7 mm =  0.52 units
+  UC15626 H(cat)       84.0 mm =  1.05 units
+  UC15629 Dmax         57.4 mm =  0.72 units
+  UC15629 rim          29.7 mm =  0.37 units
+  UC15629 H(cat)       64.0 mm =  0.80 units
+  UC15655 Dmax         92.1 mm =  1.15 units
+  UC15655 rim          76.9 mm =  0.96 units
+  UC15655 H(cat)      143.0 mm =  1.79 units
+  UC15658 Dmax         47.3 mm =  0.59 units
+  UC15658 rim          39.4 mm =  0.49 units
+  UC15658 base         29.8 mm =  0.37 units
+  UC15658 H(cat)      100.0 mm =  1.25 units
+  UC15719 Dmax         73.5 mm =  0.92 units
+  UC15719 rim          58.8 mm =  0.73 units
+  UC15719 base         53.9 mm =  0.67 units
+  UC15719 H(cat)      107.0 mm =  1.34 units
+  UC4354 Dmax          62.6 mm =  0.78 units
+  UC4354 rim           37.0 mm =  0.46 units
+  UC4354 base          42.8 mm =  0.54 units
+  UC4354 H(cat)        77.0 mm =  0.96 units
+  UC4356 Dmax         106.7 mm =  1.33 units
+  UC4356 rim           58.0 mm =  0.72 units
+  UC4356 H(cat)       152.0 mm =  1.90 units
+  UC4649 Dmax          68.0 mm =  0.85 units
+  UC4649 rim           20.3 mm =  0.25 units
+  UC4649 base          47.7 mm =  0.60 units
+  UC4649 H(cat)        72.0 mm =  0.90 units
+  UC4978 Dmax         103.4 mm =  1.29 units
+  UC4978 rim           53.8 mm =  0.67 units
+  UC4978 H(cat)       135.0 mm =  1.69 units
+  UC5408A Dmax         56.0 mm =  0.70 units
+  UC5408A rim          32.0 mm =  0.40 units
+  UC5408A H(cat)       67.0 mm =  0.84 units
+  UC5607 Dmax          89.3 mm =  1.12 units
+  UC5607 rim           59.2 mm =  0.74 units
+  UC5607 base          53.0 mm =  0.66 units
+  UC5607 H(cat)       165.0 mm =  2.06 units
+  UC6192 Dmax          63.2 mm =  0.79 units
+  UC6192 rim           44.8 mm =  0.56 units
+  UC6192 base          32.0 mm =  0.40 units
+  UC6226 Dmax          75.9 mm =  0.95 units
+  UC6226 rim           42.2 mm =  0.53 units
+  UC6226 H(cat)        96.0 mm =  1.20 units

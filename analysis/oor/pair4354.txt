@@ -1,0 +1,20 @@
+UC4354-hi-pub vs UC4354-lo-pub: height shift +5.25 mm (radius rms 41 um); handle lines 170 / 172 deg; whole oval 7 / 115 um
+  UC4354-hi-pub     79/30  +100   165/82   -21    23/ 2  -105    63/28  -150    95/26   -68
+  UC4354-lo-pub     93/21  +119   155/83    -8   125/88  -139    22/51  -169   120/22   -66
+  agreement: oval +0.40  dip +0.86  mean dip -48/-52 um
+  remainder map match (raw): +0.23
+  remainder map match (broad): +0.65
+
+UC4354-lo-pub vs UC4354-lo: height shift +0.00 mm (radius rms 6 um); handle lines 172 / 0 deg; whole oval 115 / 125 um
+  UC4354-lo-pub     93/19  +119   155/82    -8   125/86  -139    22/50  -169   120/24   -66
+  UC4354-lo         93/29  +119   155/89    -9   125/85  -153    22/59  -200   121/15   -66
+  agreement: oval +0.95  dip +1.00  mean dip -52/-61 um
+  remainder map match (raw): +0.40
+  remainder map match (broad): +0.56
+
+UC4354-hi-pub vs UC4354-lo: height shift +5.25 mm (radius rms 43 um); handle lines 170 / 0 deg; whole oval 7 / 125 um
+  UC4354-hi-pub     86/25  +104   167/81    -8    24/ 6   -98    62/30  -151    93/25   -70
+  UC4354-lo        108/26  +123   139/90    +9   138/83  -148    24/64  -200   118/13   -68
+  agreement: oval +0.39  dip +0.87  mean dip -45/-57 um
+  remainder map match (raw): +0.08
+  remainder map match (broad): +0.34

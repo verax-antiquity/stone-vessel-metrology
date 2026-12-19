@@ -1,0 +1,24 @@
+UC5408A-lo: real k4/oval 0.05 ang 85 asym 1.29 corrW -0.99 fade 0.38
+   score    0.5  half-width 110  offset 20  asym 1.5  full-height  depth  1407 um | k4/oval 0.02 ang 84 asym 1.30 corrW -1.00 fade 0.48
+   score    0.5  half-width  75  offset 20  asym 1.5  full-height  depth  1181 um | k4/oval 0.04 ang 83 asym 1.39 corrW -1.00 fade 0.48
+   score    0.6  half-width  90  offset 20  asym 1.5  full-height  depth  1188 um | k4/oval 0.00 ang 84 asym 1.33 corrW -1.00 fade 0.48
+   score    1.0  half-width  60  offset 20  asym 1.5  full-height  depth  1218 um | k4/oval 0.11 ang 84 asym 1.46 corrW -1.00 fade 0.48
+
+UC15607-lo-30deg: real k4/oval 0.05 ang 76 asym 2.61 corrW -0.92 fade 0.45
+   score    0.4  half-width 110  offset 20  asym 4.0  full-height  depth  1600 um | k4/oval 0.06 ang 76 asym 2.34 corrW -1.00 fade 0.41
+   score    0.4  half-width  90  offset 20  asym 4.0  full-height  depth  1344 um | k4/oval 0.00 ang 76 asym 2.53 corrW -1.00 fade 0.40
+   score    1.0  half-width  75  offset 20  asym 4.0  full-height  depth  1326 um | k4/oval 0.12 ang 75 asym 3.00 corrW -1.00 fade 0.40
+   score    1.0  half-width  75  offset 20  asym 2.5  full-height  depth  1254 um | k4/oval 0.09 ang 79 asym 2.11 corrW -1.00 fade 0.41
+
+UC4356-hi: real k4/oval 0.23 ang 69 asym 3.15 corrW -0.66 fade 0.50
+   score    4.7  half-width  30  offset 40  asym 4.0  full-height  depth   909 um | k4/oval 0.27 ang 77 asym 3.99 corrW -1.00 fade 0.39
+   score    4.8  half-width  60  offset 20  asym 4.0  full-height  depth  1240 um | k4/oval 0.25 ang 76 asym 4.11 corrW -1.00 fade 0.39
+   score    4.9  half-width  75  offset 20  asym 4.0  full-height  depth  1334 um | k4/oval 0.15 ang 74 asym 3.99 corrW -1.00 fade 0.39
+   score    5.1  half-width  60  offset 20  asym 2.5  full-height  depth  1162 um | k4/oval 0.20 ang 80 asym 2.54 corrW -1.00 fade 0.39
+
+UC6226-lo: real k4/oval 0.26 ang 80 asym 1.37 corrW -0.51 fade 0.34
+   score    5.6  half-width  45  offset 20  asym 1.5  stops@handle  depth   872 um | k4/oval 0.27 ang 85 asym 1.50 corrW -0.62 fade 0.00
+   score    6.5  half-width  45  offset 20  asym 1.5  full-height  depth   872 um | k4/oval 0.27 ang 85 asym 1.50 corrW -1.00 fade 0.42
+   score    7.1  half-width  45  offset 20  asym 1.0  stops@handle  depth   741 um | k4/oval 0.26 ang 88 asym 1.00 corrW -0.62 fade -0.00
+   score    7.7  half-width  75  offset  0  asym 1.0  stops@handle  depth  1100 um | k4/oval 0.18 ang 88 asym 1.00 corrW -0.62 fade -0.00
+

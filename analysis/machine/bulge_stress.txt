@@ -1,0 +1,27 @@
+jar                kind        % V3=1 at missing 0%  10%  25%  40%
+  fl = np.nanmean(P[(dmin > 25) & (dmin < 55)], 0) - np.nanmean(P[(dmin > 70) & (dmin < 110)], 0)
+UC5408A-lo         VERT                         100  100  100  100
+UC5408A-lo         VERT-weak                    100  100  100  100
+UC5408A-lo         HAND                           0    3    3    3
+UC5408A-lo         HAND-big                       0    3    3    0
+UC5408A-lo         BULGE-ACC                      0    0    0    0
+UC15607-lo-30deg   VERT                         100  100  100  100
+UC15607-lo-30deg   VERT-weak                     90  100  100  100
+UC15607-lo-30deg   HAND                           0    0    0    7
+UC15607-lo-30deg   HAND-big                       0    0    0    0
+UC15607-lo-30deg   BULGE-ACC                      0    0    0    0
+UC4356-hi          VERT                         100  100  100  100
+UC4356-hi          VERT-weak                    100  100  100  100
+UC4356-hi          HAND                           0    7    3    3
+UC4356-hi          HAND-big                       0    0    3    3
+UC4356-hi          BULGE-ACC                      0    0    0    0
+UC6226-lo          VERT                         100  100  100  100
+UC6226-lo          VERT-weak                    100  100  100  100
+UC6226-lo          HAND                           7    0    0    0
+UC6226-lo          HAND-big                       0    0    0    0
+UC6226-lo          BULGE-ACC                      0    0    0    0
+UC14996-lo-pub     VERT                         100  100  100  100
+UC14996-lo-pub     VERT-weak                    100  100  100  100
+UC14996-lo-pub     HAND                           0    0    0    0
+UC14996-lo-pub     HAND-big                       0    0    0    0
+UC14996-lo-pub     BULGE-ACC                      0    0    0    0

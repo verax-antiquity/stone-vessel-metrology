@@ -1,0 +1,18 @@
+Replica vases (ArcSci RV, modern hand-made, Yandex disk) vs others: median per slice
+RV1-s1                 body 11-146 mm  oval    96 um  out-of-round rms   106 um
+RV1-s2                 body 11-146 mm  oval    97 um  out-of-round rms   106 um
+RV2-s1                 body 6-57 mm  oval  1056 um  out-of-round rms   731 um
+RV2-s2                 body 26-79 mm  oval  1070 um  out-of-round rms   714 um
+RV3-s1                 body 140-225 mm  oval  8259 um  out-of-round rms  6022 um
+Vase                   body 12-112 mm  oval    11 um  out-of-round rms    15 um
+Vase-5                 body 4-116 mm  oval    14 um  out-of-round rms    20 um
+UC5408A-lo             body 10-46 mm  oval   637 um  out-of-round rms   348 um
+UC15607-hi-30deg-pub   body 4-70 mm  oval   518 um  out-of-round rms   345 um
+
+Notes:
+- Both files of each replica give the same numbers, as expected if they are two meshes of one scan.
+- RV1 is round to about 100 µm, between the UnchartedX vases (11–20) and the Petrie jars (300+).
+- RV2 is about 1 mm oval, worse than the Petrie jars. Its two files gave different body ranges, so its frame is shaky.
+- RV3-s1 at 8 mm is almost certainly an axis failure: the body range of 140–225 mm is odd for a 236 mm object. RV3-s2 did not finish. Treat RV3 as unresolved; it needs the bowl set-up or a manual axis.
+  - ArcSci's own score for RV003 is 1.46, about 830 µm rms, so RV3 really is the roughest.
+- Which file is which stone is not yet matched to the catalogue (red granite, diorite, marble breccia).

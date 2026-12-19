@@ -1,0 +1,24 @@
+
+UC4356-hi-pub.stl: handles at [356, 180]
+deg from handle | points | mean edge mm | point spacing (nn) mm | texture um rms | radius vs ring median um (dip)
+  25-35         |  26421 | 0.347        | 0.307                 |  20.8         |   -736
+  35-45         |  22549 | 0.387        | 0.335                 |  21.8         |   -347
+  45-60         |  36793 | 0.370        | 0.322                 |  24.4         |    +32
+  60-75         |  39531 | 0.355        | 0.300                 |  27.0         |   +338
+  75-90         |  31983 | 0.384        | 0.324                 |  24.8         |   +678
+
+UC15607-lo-30deg-pub.stl: handles at [357, 176]
+deg from handle | points | mean edge mm | point spacing (nn) mm | texture um rms | radius vs ring median um (dip)
+  25-35         |  10841 | 0.306        | 0.220                 |  20.9         |   -308
+  35-45         |  11929 | 0.290        | 0.178                 |  20.5         |   -193
+  45-60         |  15559 | 0.318        | 0.250                 |  23.7         |   +124
+  60-75         |  13386 | 0.349        | 0.315                 |  21.7         |   +408
+  75-90         |  13309 | 0.345        | 0.306                 |  19.9         |   +546
+
+UC5408A-lo-pub.stl: handles at [357, 175]
+deg from handle | points | mean edge mm | point spacing (nn) mm | texture um rms | radius vs ring median um (dip)
+  25-35         |   7269 | 0.312        | 0.204                 |  41.5         |   -272
+  35-45         |   7128 | 0.318        | 0.207                 |  38.2         |   -131
+  45-60         |  10773 | 0.319        | 0.214                 |  37.6         |    +83
+  60-75         |  11028 | 0.316        | 0.212                 |  39.2         |   +336
+  75-90         |  11688 | 0.303        | 0.189                 |  39.9         |   +487

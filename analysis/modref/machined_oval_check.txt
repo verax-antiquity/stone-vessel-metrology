@@ -1,0 +1,47 @@
+scan                 grp       oval  coh  dir  lo/mid/hi        R mm  ov/R ppm  handles  dir-vs-handle
+MR-M1-no-spray-1     Machined    33 0.61  179    58/  27/  21   26.2     1271    0  
+MR-M1-no-spray-2     Machined    32 0.58  179    22/  26/  57   26.4     1201    0  
+MR-M1-no-spray       Machined    33 0.60    2    21/  25/  57   26.1     1247    0  
+MR-M1                Machined    41 0.57   12    71/  35/  21   26.2     1554    1    34
+MR-M10               Machined    95 0.99  172   105/  87/  84   31.7     3003    1    12
+MR-M11               Machined    83 1.00   25    87/  78/  90   26.3     3143    0  
+MR-M12               Machined   170 0.93   59   220/ 152/ 174   14.3    11874    1    27
+MR-M14               Machined    54 0.94   89    39/  52/  83   14.2     3807    1    32
+MR-M15               Machined   105 0.99  153   125/ 104/ 102   14.7     7144    0  
+MR-M16               Machined   204 0.95   91   245/ 204/ 171   25.3     8064    1    54
+MR-M18               Machined     7 0.62  117    12/   3/   8   36.6      190    0  
+MR-M19               Machined   120 0.94   86   126/ 117/ 109   62.9     1908    0  
+MR-M2-no-spray-1     Machined    24 0.21   81    36/  19/  21   33.8      718    2    53
+MR-M2-no-spray-2     Machined    20 0.42   68    27/  20/  11   33.8      584    0  
+MR-M2-no-spray       Machined    19 0.52  133    12/  18/  32   33.8      554    1    28
+MR-M2-optical        Machined    14 0.39  127     8/  15/  18   33.9      406    1    55
+MR-M2                Machined    20 0.39  170     6/  21/  24   33.8      605    1    87
+MR-M20               Machined    29 0.63   24    24/  36/  20   28.4     1031    1    89
+MR-M24               Machined    36 0.84  141    28/  38/  50   12.4     2929    2    59
+MR-M25               Machined    37 0.93  110    57/  32/  37   18.8     1974    1    70
+MR-M26-2             Machined    26 0.97   90    23/  38/  23   45.7      560    1    12
+MR-M26               Machined    26 0.97   91    22/  38/  23   45.7      561    1    13
+MR-M27               Machined    13 0.35   11    19/  12/  10   53.0      236    0  
+MR-M29               Machined    86 0.96  154    67/  90/  97   21.8     3946    1    74
+MR-M30               Machined    88 0.85  127    56/  88/ 122   20.7     4254    0  
+MR-M31               Machined    69 0.25    8    56/  53/  90   57.3     1201    1    34
+MR-M32               Machined     7 0.75   13     6/   6/  24   53.7      137    1    82
+MR-M33               Machined     7 0.80   36     2/  10/   7   18.0      392    0  
+MR-M34               Machined     6 0.80   51     6/   7/   6   18.5      347    0  
+MR-M35               Machined    28 0.61  131    36/  31/  18   34.6      806    0  
+MR-M4                Machined    30 0.95  169    27/  33/  33   51.7      577    2     7
+MR-M6                Machined    31 0.70  136    36/  19/  41   13.1     2399    0  
+MR-M7                Machined     8 0.16    2     7/   5/  21   50.1      150    0  
+MR-M8-1              Machined    39 0.99   36    53/  38/  25   45.1      854    1    82
+MR-M8-first          Machined    32 0.96   72    50/  32/  12   45.1      702    1    68
+MR-M8                Machined    26 0.99  142    25/  18/  38   47.6      550    0  
+MR-M9                Machined    16 0.57   47    28/  13/   9   21.6      733    0  
+MR-R1                Replica     33 0.51    5    23/  19/  82   51.8      631    2     8
+MR-R2                Replica     21 0.12  140   120/  14/  13   51.3      418    2    26
+MR-R5                Replica     17 0.32  137    12/  11/  41   54.6      311    2    33
+MR-R6                Replica     15 0.70  151     7/   8/ 302   53.6      281    2    26
+
+oval > 40 um: 11;  mean coherence 0.85 (small ones 0.63)
+direction clustering across objects (1 = all same scanner direction, about 0.3 or less = random for n=11): 0.09
+corr(oval, radius) over all: -0.25
+with handles among oval>40: 7/11;  among oval<=40: 17/30

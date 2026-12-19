@@ -1,0 +1,53 @@
+lobe position: 0 deg = a bulge sits on the handle line, 45 = bulges between the handles
+UC14996-hi-pub     4-lobe  134 um (oval  108) | bulge vs handle line  9.2 deg
+UC14996-lo-pub     4-lobe  179 um (oval  237) | bulge vs handle line  1.2 deg
+UC15603-hi-pub     4-lobe   52 um (oval  213) | bulge vs handle line  1.1 deg
+UC15603-lo-pub     4-lobe   50 um (oval  230) | bulge vs handle line  2.1 deg
+UC15604-hi-pub     4-lobe   94 um (oval  259) | bulge vs handle line  7.4 deg
+UC15604-lo-pub     4-lobe   97 um (oval  275) | bulge vs handle line  4.4 deg
+UC15606-hi-pub     4-lobe   54 um (oval  135) | bulge vs handle line  5.4 deg
+UC15606-lo-pub     4-lobe   65 um (oval  134) | bulge vs handle line 10.9 deg
+UC15607-lo-30deg   4-lobe   45 um (oval  524) | bulge vs handle line  5.4 deg
+UC15626-lo-30deg   4-lobe  127 um (oval  180) | bulge vs handle line  9.4 deg
+UC15629-hi         4-lobe  148 um (oval  165) | bulge vs handle line 37.8 deg
+UC15655-lo         4-lobe   21 um (oval  305) | bulge vs handle line  2.9 deg
+UC15682            4-lobe   50 um (oval   53) | bulge vs handle line  6.6 deg  <- four-lobed
+UC4354-lo          4-lobe   26 um (oval  125) | bulge vs handle line 42.0 deg
+UC4356-hi          4-lobe  135 um (oval  855) | bulge vs handle line 10.5 deg
+UC4978-lo          4-lobe  101 um (oval  336) | bulge vs handle line 11.2 deg  <- four-lobed
+UC5408A-lo         4-lobe   41 um (oval  571) | bulge vs handle line  3.3 deg
+UC5607-lo          4-lobe  139 um (oval  514) | bulge vs handle line 25.3 deg
+UC6192-lo          4-lobe   55 um (oval  180) | bulge vs handle line 13.3 deg  <- four-lobed
+UC6226-lo          4-lobe  574 um (oval  258) | bulge vs handle line  2.4 deg  <- four-lobed
+Vase-1             4-lobe   12 um (oval   35) | bulge vs handle line 29.9 deg
+Vase-5             4-lobe    4 um (oval   26) | bulge vs handle line  0.5 deg
+Vase               4-lobe   14 um (oval    3) | bulge vs handle line 17.8 deg
+vase-5-WM          4-lobe    7 um (oval   29) | bulge vs handle line  1.1 deg
+
+jars with 4-lobe > 30 um: 14; on handles (<10 deg) 9, between (>35) 1; chance ~0.22 / 0.23 each
+
+out-of-round radius (um) by distance from the nearest handle centre; rise toward the handle = root flare
+UC14996-hi-pub     25-35deg   +26  35-45deg   -54  45-60deg   -46  60-90deg   +28
+UC14996-lo-pub     25-35deg  +135  35-45deg    -1  45-60deg   -71  60-90deg    +5
+UC15603-hi-pub     25-35deg  +140  35-45deg   +75  45-60deg    -8  60-90deg   -64
+UC15603-lo-pub     25-35deg  +174  35-45deg  +105  45-60deg    -3  60-90deg   -73
+UC15604-hi-pub     25-35deg  +159  35-45deg   +90  45-60deg   -19  60-90deg   -63
+UC15604-lo-pub     25-35deg  +173  35-45deg   +68  45-60deg   -23  60-90deg   -71
+UC15606-hi-pub     25-35deg   -11  35-45deg    -1  45-60deg   -10  60-90deg    +6
+UC15606-lo-pub     25-35deg    +3  35-45deg    -9  45-60deg    -7  60-90deg    +2
+UC15607-lo-30deg   25-35deg  -435  35-45deg  -249  45-60deg   -37  60-90deg  +247
+UC15626-lo-30deg   25-35deg  -183  35-45deg  -148  45-60deg   -44  60-90deg  +151
+UC15629-hi         25-35deg  +151  35-45deg  +164  45-60deg   +84  60-90deg  -134
+UC15655-lo         25-35deg  -252  35-45deg  -191  45-60deg   +14  60-90deg  +156
+UC15682            25-35deg   -37  35-45deg   -27  45-60deg   -25  60-90deg   +23
+UC4354-lo          25-35deg  -105  35-45deg   -58  45-60deg   +18  60-90deg   +47
+UC4356-hi          25-35deg  +nan  35-45deg  -562  45-60deg  -257  60-90deg  +311
+UC4978-lo          25-35deg  -324  35-45deg  -309  45-60deg  -103  60-90deg  +149
+UC5408A-lo         25-35deg  -482  35-45deg  -334  45-60deg   -84  60-90deg  +294
+UC5607-lo          25-35deg   +41  35-45deg   +74  45-60deg   +29  60-90deg   -45
+UC6192-lo          25-35deg  -136  35-45deg  -103  45-60deg   -51  60-90deg   +99
+UC6226-lo          25-35deg  -316  35-45deg  -357  45-60deg  -166  60-90deg  +265
+Vase-1             25-35deg   -24  35-45deg   -13  45-60deg    -2  60-90deg    +6
+Vase-5             25-35deg    +9  35-45deg   +16  45-60deg    +2  60-90deg    -6
+Vase               25-35deg  +nan  35-45deg    -3  45-60deg    -3  60-90deg    +2
+vase-5-WM          25-35deg  +nan  35-45deg   +15  45-60deg    +3  60-90deg    -5

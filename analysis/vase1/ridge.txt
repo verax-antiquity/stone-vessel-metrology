@@ -1,0 +1,92 @@
+Vase-1: height 146.2 mm, handles [0, 160, 181, 343] deg
+ z mm (from base)  R mm   R - smooth um
+      1.0     28.72     -181
+      3.0     29.00     -261
+      5.0     27.81    -2000
+      7.0     28.01    -2596
+      9.0     29.39    -2269
+     11.0     31.66    -1312
+     13.0     34.02     -435
+     15.0     36.45     +383
+     17.0     38.85    +1132
+     19.0     41.08    +1726
+     21.0     42.65    +1734
+     23.0     43.46    +1119
+     25.0     44.16     +526
+     27.0     44.92     +108
+     29.0     45.80      -89
+     31.0     46.81      -75
+     33.0     47.97     +154
+     35.0     49.30     +613
+     37.0     50.48     +970
+     39.0     51.13     +849
+     41.0     51.42     +415
+     43.0     51.68      -28
+     45.0     52.10     -295
+     47.0     52.66     -405
+     49.0     53.39     -329
+     51.0     54.30      -43
+     53.0     55.39     +456
+     55.0     56.59    +1127
+     57.0     57.20    +1305
+     59.0     57.32    +1075
+     61.0     56.97     +478
+     63.0     56.63      -58
+     65.0     56.42     -410
+     67.0     56.39     -559
+     69.0     56.60     -445
+     71.0     57.00     -107
+     73.0     57.58     +432
+     75.0     58.11     +975
+     77.0     58.16    +1103
+     79.0     57.80     +903
+     81.0     56.95     +288
+     83.0     56.19     -170
+     85.0     55.58     -425
+     87.0     55.13     -466
+     89.0     54.91     -226
+     91.0     54.87     +211
+     93.0     54.90     +768
+     95.0     54.55     +967
+     97.0     53.50     +510
+     99.0     52.01     -374
+    101.0     51.04     -724
+    103.0     50.29     -845
+    105.0     49.86     -620
+    107.0     49.77      -37
+    109.0     49.80     +712
+    111.0     49.61    +1295
+    113.0     48.80    +1319
+    115.0     46.82     +261
+    117.0     45.07     -489
+    119.0     43.86     -650
+    121.0     42.91     -487
+    123.0     42.06     -152
+    125.0     41.29     +330
+    127.0     40.56     +852
+    129.0     39.30     +821
+    131.0     37.47     +139
+    133.0     35.25    -1030
+    135.0     32.75    -2632
+    137.0     31.39    -3307
+    139.0     31.56    -2699
+    141.0     33.20     -806
+    143.0     34.89    +1005
+    145.0     34.91    +1040
+ridge at z   2.0 mm:  +197 um, width (half-height) 1.0 mm; round the jar: present 53% of angles, spread 392 um
+ridge at z  20.0 mm: +1864 um, width (half-height) 7.2 mm; round the jar: present 100% of angles, spread 73 um
+ridge at z  37.5 mm:  +976 um, width (half-height) 6.0 mm; round the jar: present 100% of angles, spread 76 um
+ridge at z  56.8 mm: +1305 um, width (half-height) 6.8 mm; round the jar: present 100% of angles, spread 56 um
+ridge at z  76.8 mm: +1115 um, width (half-height) 6.8 mm; round the jar: present 100% of angles, spread 63 um
+ridge at z  94.8 mm:  +969 um, width (half-height) 5.2 mm; round the jar: present 100% of angles, spread 54 um
+ridge at z 112.2 mm: +1386 um, width (half-height) 5.5 mm; round the jar: present 100% of angles, spread 136 um
+ridge at z 128.2 mm:  +914 um, width (half-height) 4.5 mm; round the jar: present 100% of angles, spread 219 um
+ridge at z 144.2 mm: +1324 um, width (half-height) 2.5 mm; round the jar: present 93% of angles, spread 469 um
+groove at z   7.2 mm: -2605 um, width (half-height) 7.0 mm; round the jar: present 100% of angles, spread 241 um
+groove at z  47.2 mm:  -408 um, width (half-height) 6.0 mm; round the jar: present 100% of angles, spread 35 um
+groove at z  67.0 mm:  -559 um, width (half-height) 6.0 mm; round the jar: present 100% of angles, spread 33 um
+groove at z  86.2 mm:  -493 um, width (half-height) 5.5 mm; round the jar: present 100% of angles, spread 66 um
+groove at z 100.2 mm:  -609 um, width (half-height) 7.2 mm; round the jar: present 91% of angles, spread 205 um
+groove at z 103.0 mm:  -845 um, width (half-height) 6.8 mm; round the jar: present 100% of angles, spread 101 um
+groove at z 119.0 mm:  -650 um, width (half-height) 5.8 mm; round the jar: present 100% of angles, spread 182 um
+groove at z 137.0 mm: -3307 um, width (half-height) 6.5 mm; round the jar: present 100% of angles, spread 372 um

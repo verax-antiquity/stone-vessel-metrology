@@ -1,0 +1,9 @@
+UC15607-hi-30deg-pub vs UC15607-lo-30deg-pub: height shift +11.00 mm (radius rms 23 um); handle lines 175 / 176 deg; whole oval 477 / 563 um
+  UC15607-hi-30deg-pub  574/75  -615   650/73  -683   612/75  -676   588/77  -539   343/77  -246
+  UC15607-lo-30deg-pub  570/77  -647   643/75  -711   602/77  -717   581/78  -580   362/78  -268
+  agreement: oval +1.00  dip +1.00  mean dip -553/-586 um
+
+UC4356-hi-pub vs UC4356-lo-30deg-pub: height shift -0.25 mm (radius rms 65 um); handle lines 178 / 0 deg; whole oval 1090 / 1014 um
+  UC4356-hi-pub    545/51  -318  1103/70  -466  1269/79 -1083  1514/80 -1416   924/73  -745
+  UC4356-lo-30deg-pub  540/54  -408  1098/68  -581  1253/76 -1173  1493/77 -1495   914/71  -803
+  agreement: oval +0.99  dip +1.00  mean dip -806/-892 um

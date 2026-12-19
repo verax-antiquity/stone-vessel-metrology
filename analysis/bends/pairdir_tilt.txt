@@ -1,0 +1,1 @@
+UC15585: height shift -7.2 mm (radius rms 178558 um), shared 15 mm; rotation 334 deg mirror False, out-of-round match 0.36; bend size 19539/68 um; bend DIRECTION agreement -0.64  (+1 same, 0 unrelated, -1 opposite)

@@ -1,0 +1,12 @@
+half-correlation length (round mm / up mm) and rms um, for different removal settings
+jar                          sm2 bin5      sm5 bin10 (used)            sm10 bin20       nothing removed
+UC14996-hi-pub       5.9/  3.5   84um      5.9/  2.8   90um      5.9/  2.8   97um      5.9/  3.0  114um
+UC15606-hi-pub       3.7/  3.5   58um      3.7/  3.2   62um      3.7/  3.5   66um      7.3/  4.5  123um
+UC15603-hi-pub       7.9/  6.0   58um      7.9/  5.5   60um      7.9/  5.5   69um     11.8/  6.0  117um
+UC5408A-lo           4.0/  4.5   75um      4.0/  4.0   76um      6.6/  4.0   99um     10.6/  5.5  340um
+UC6192-lo            4.4/  2.5   69um      4.4/  2.5   74um      4.4/  2.8   83um      8.8/  3.0  141um
+UC19201              6.0/  5.8   89um      7.5/  5.5   92um      7.5/  5.5  102um     11.9/  7.8  196um
+UC6347               9.2/  3.0  134um      9.2/  2.8  137um      9.2/  2.8  142um     13.8/  2.8  254um
+Vase-5               2.4/  0.8   19um      2.4/  0.8   19um      2.4/  0.8   20um      2.4/  1.2   23um
+SYN-UC19201          4.6/  2.5  116um      4.6/  2.5  118um      4.6/  2.5  120um      4.6/  2.5  123um
+SYN-UC6347           1.6/  0.5   23um      1.6/  0.5   23um      1.6/  0.5   23um      1.6/  0.5   23um

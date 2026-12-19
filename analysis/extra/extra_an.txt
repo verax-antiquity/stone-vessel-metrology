@@ -1,0 +1,210 @@
+1) HANDLE LAYOUT (lugs >1 mm proud)
+scan                     n | angle between lugs (2 lugs) or spacing | height of lug centres (mm) | height diff mm
+ME1                      0 | -
+ME2                      0 | -
+ME3                      0 | -
+ME4                      1 | -
+ME5                      0 | -
+ME6-optical              2 | 174.7 185.3 |  47.1  28.6 | 18.5
+ME7                      1 | -
+ME8                      2 |  32.5 327.5 |  69.9  38.6 | 31.2
+UC14996-lo               2 | 193.0 167.0 |  28.8  28.3 |  0.5
+UC15581-lo-30deg-pub     2 |  64.0 296.0 |  15.4  -5.3 | 20.8
+UC15581-lo-30deg         2 |  75.0 285.0 |  22.7  -1.8 | 24.5
+UC15581-lo-pub           1 | -
+UC15585-lo-30deg-pub     3 | 179.0 161.0  20.0 |  16.8 103.0  17.8 | 86.2
+UC15585-lo-30deg         1 | -
+UC15585-lo-pub           1 | -
+UC15603-hi-pub           2 | 140.0 220.0 |  66.3  67.5 |  1.2
+UC15603-lo-pub           2 | 166.5 193.5 |  47.7  59.4 | 11.8
+UC15604-lo               2 | 179.5 180.5 |  44.2  38.9 |  5.2
+UC15606-lo               2 | 174.0 186.0 |  45.8  40.3 |  5.5
+UC15607-hi-30deg-pub     2 | 182.5 177.5 |  56.5  59.0 |  2.5
+UC15607-lo-30deg-pub     2 | 179.0 181.0 |  48.6  45.6 |  3.0
+UC15607-lo-30deg         2 | 177.5 182.5 |  48.6  45.3 |  3.2
+UC15626-hi-pub           2 | 141.5 218.5 |  25.7   6.2 | 19.5
+UC15626-lo-30deg         2 | 160.0 200.0 |  60.4  71.9 | 11.5
+UC15626-lo-pub           2 | 158.5 201.5 |  60.8  71.3 | 10.5
+UC15629-hi               2 | 172.5 187.5 |  42.4  38.9 |  3.5
+UC15655-lo               2 | 173.0 187.0 | 104.8 107.0 |  2.2
+UC15658-lo               1 | -
+UC15682                  2 | 175.0 185.0 |  61.3  64.5 |  3.2
+UC15719-lo               1 | -
+UC18648                  0 | -
+UC19201                  1 | -
+UC26282                  0 | -
+UC41381                  0 | -
+UC4354-hi-pub            2 | 174.5 185.5 |  53.1  62.6 |  9.5
+UC4354-lo-pub            2 | 171.0 189.0 |  47.6  57.4 |  9.8
+UC4354-lo                2 | 169.5 190.5 |  47.6  57.4 |  9.8
+UC4356-hi-pub            2 | 164.0 196.0 | 100.8  99.6 |  1.2
+UC4356-hi                2 | 197.5 162.5 | 102.6 104.6 |  2.0
+UC4356-lo-30deg-pub      2 | 164.0 196.0 |  98.5  99.7 |  1.2
+UC4649-lo                1 | -
+UC4978-lo                2 | 173.5 186.5 |  83.1  83.3 |  0.2
+UC5408A-hi-pub           2 | 178.5 181.5 |  50.5  49.5 |  1.0
+UC5408A-lo-pub           2 | 179.5 180.5 |  42.6  33.4 |  9.2
+UC5408A-lo               2 | 180.5 179.5 |  42.6  33.1 |  9.5
+UC5607-lo                2 | 187.0 173.0 |  83.9 136.4 | 52.5
+UC6190                   1 | -
+UC6192-lo                2 | 185.5 174.5 |  12.3  11.6 |  0.8
+UC6226-lo                2 | 181.0 179.0 |  65.2  55.4 |  9.8
+UC6347                   0 | -
+Vase-1                   2 | 167.5 192.5 | 103.6 104.1 |  0.5
+Vase-2                   2 | 173.5 186.5 |  68.6  39.1 | 29.5
+Vase-3                   2 | 175.5 184.5 |  58.7  35.5 | 23.2
+Vase-5                   2 | 183.5 176.5 | 100.2 100.7 |  0.5
+Vase                     2 | 186.0 174.0 |  38.2  38.2 |  0.0
+two-lug jars: off-opposite median 6.8 deg (range 0.5-147.5); height diff median 5.4 mm (range 0.0-52.5)
+
+2) INSIDE vs OUTSIDE (heights where the inner wall goes most of the way round)
+UC15581-lo-30deg         slices 25 | inner-outer centre offset median 29184 um (max 29184) | wall -10.6--10.6 mm | oval out    1 in 1211 um, direction diff median  20 deg
+UC15581-lo-pub           slices 25 | inner-outer centre offset median 22636 um (max 22636) | wall 23.0-23.0 mm | oval out   24 in 4854 um, direction diff median  34 deg
+UC26282                  slices 25 | inner-outer centre offset median   457 um (max   457) | wall 3.0-3.0 mm | oval out  248 in  270 um, direction diff median  11 deg
+Vase                     slices 25 | inner-outer centre offset median   743 um (max   743) | wall 9.5-9.5 mm | oval out   37 in  282 um, direction diff median  89 deg
+   (scans not listed: no inner wall captured round most of the circumference)
+
+3) RIM AND BASE (plane fit to the top / bottom 1 mm of points; tilt to the jar axis)
+ME1                      rim  0.87 deg, spread  275 um (r  5.2 mm) | base  1.24 deg, spread  255 um (r 15.0 mm)
+ME2                      rim  1.87 deg, spread  204 um (r 13.9 mm) | base  0.58 deg, spread  282 um (r 10.5 mm)
+ME3                      rim  9.87 deg, spread  262 um (r 12.3 mm) | base  2.31 deg, spread  285 um (r  9.6 mm)
+ME4                      rim  1.72 deg, spread  240 um (r 12.2 mm) | base  2.69 deg, spread  220 um (r 15.4 mm)
+ME5                      rim  1.71 deg, spread  220 um (r 10.3 mm) | base  1.62 deg, spread  241 um (r 18.1 mm)
+ME6-optical              rim  3.71 deg, spread  246 um (r 20.5 mm) | base  0.18 deg, spread  289 um (r 10.1 mm)
+ME7                      rim  0.90 deg, spread  212 um (r 45.7 mm) | base  1.00 deg, spread  235 um (r 11.9 mm)
+ME8                      rim  0.10 deg, spread  234 um (r 28.6 mm) | base  0.56 deg, spread  245 um (r 18.6 mm)
+UC14996-lo               rim  0.74 deg, spread  200 um (r 20.8 mm) | base  1.48 deg, spread  211 um (r 16.9 mm)
+UC15581-lo-30deg-pub     rim  0.38 deg, spread  268 um (r 19.1 mm) | base  7.09 deg, spread  204 um (r 19.7 mm)
+UC15581-lo-30deg         rim  1.12 deg, spread  281 um (r 19.8 mm) | base  6.75 deg, spread  208 um (r 17.0 mm)
+UC15581-lo-pub           rim  0.51 deg, spread  297 um (r 18.9 mm) | base  9.49 deg, spread  188 um (r 28.6 mm)
+UC15585-lo-30deg-pub     rim - | base  0.48 deg, spread  288 um (r 36.8 mm)
+UC15585-lo-30deg         rim  2.24 deg, spread  241 um (r 13.6 mm) | base  3.46 deg, spread  245 um (r 22.4 mm)
+UC15585-lo-pub           rim  0.37 deg, spread  274 um (r 12.9 mm) | base -
+UC15603-hi-pub           rim  2.93 deg, spread  219 um (r 21.5 mm) | base  1.38 deg, spread  247 um (r 29.9 mm)
+UC15603-lo-pub           rim  2.15 deg, spread  188 um (r 23.7 mm) | base  0.87 deg, spread  222 um (r 35.2 mm)
+UC15604-lo               rim  1.54 deg, spread  204 um (r 16.7 mm) | base -
+UC15606-lo               rim  0.66 deg, spread  209 um (r 14.6 mm) | base -
+UC15607-hi-30deg-pub     rim  0.95 deg, spread  224 um (r 18.9 mm) | base  0.06 deg, spread  266 um (r 18.5 mm)
+UC15607-lo-30deg-pub     rim  1.05 deg, spread  232 um (r 18.7 mm) | base -
+UC15607-lo-30deg         rim  1.08 deg, spread  230 um (r 18.7 mm) | base -
+UC15626-hi-pub           rim - | base  3.04 deg, spread  193 um (r 20.9 mm)
+UC15626-lo-30deg         rim  0.69 deg, spread  199 um (r 23.9 mm) | base -
+UC15626-lo-pub           rim  1.25 deg, spread  212 um (r 23.3 mm) | base -
+UC15629-hi               rim  3.39 deg, spread  217 um (r 14.8 mm) | base -
+UC15655-lo               rim  0.40 deg, spread  223 um (r 38.5 mm) | base -
+UC15658-lo               rim  0.94 deg, spread  213 um (r 19.7 mm) | base  1.35 deg, spread  221 um (r 14.9 mm)
+UC15682                  rim  0.74 deg, spread  211 um (r 13.0 mm) | base  0.71 deg, spread  217 um (r  8.7 mm)
+UC15719-lo               rim  0.89 deg, spread  238 um (r 29.4 mm) | base  0.32 deg, spread  223 um (r 27.0 mm)
+UC18648                  rim  0.56 deg, spread  217 um (r 21.5 mm) | base  0.65 deg, spread  237 um (r 13.1 mm)
+UC19201                  rim  0.47 deg, spread  204 um (r 19.9 mm) | base  0.35 deg, spread  202 um (r 24.2 mm)
+UC26282                  rim  0.18 deg, spread  257 um (r  8.8 mm) | base  0.80 deg, spread  216 um (r 13.4 mm)
+UC41381                  rim  0.73 deg, spread  247 um (r  9.0 mm) | base  0.74 deg, spread  254 um (r  4.3 mm)
+UC4354-hi-pub            rim  3.09 deg, spread  188 um (r 18.5 mm) | base  0.13 deg, spread  238 um (r 21.4 mm)
+UC4354-lo-pub            rim  3.28 deg, spread  191 um (r 18.2 mm) | base -
+UC4354-lo                rim  3.28 deg, spread  191 um (r 18.2 mm) | base -
+UC4356-hi-pub            rim  1.01 deg, spread  199 um (r 29.0 mm) | base  0.19 deg, spread  264 um (r 36.5 mm)
+UC4356-hi                rim  1.05 deg, spread  200 um (r 29.0 mm) | base -
+UC4356-lo-30deg-pub      rim  0.73 deg, spread  221 um (r 29.0 mm) | base  0.19 deg, spread  300 um (r 37.1 mm)
+UC4649-lo                rim 19.13 deg, spread  190 um (r 10.1 mm) | base  1.80 deg, spread  264 um (r 23.8 mm)
+UC4978-lo                rim  0.75 deg, spread  194 um (r 26.9 mm) | base -
+UC5408A-hi-pub           rim  0.63 deg, spread  186 um (r 16.0 mm) | base -
+UC5408A-lo-pub           rim  0.96 deg, spread  148 um (r 15.8 mm) | base -
+UC5408A-lo               rim  0.97 deg, spread  148 um (r 15.8 mm) | base -
+UC5607-lo                rim  0.49 deg, spread  191 um (r 29.6 mm) | base  0.17 deg, spread  202 um (r 26.5 mm)
+UC6190                   rim  0.09 deg, spread  275 um (r  8.9 mm) | base  0.51 deg, spread  218 um (r 26.2 mm)
+UC6192-lo                rim  0.12 deg, spread  242 um (r 22.4 mm) | base  1.78 deg, spread  229 um (r 16.0 mm)
+UC6226-lo                rim  0.34 deg, spread  224 um (r 21.1 mm) | base -
+UC6347                   rim  2.14 deg, spread  246 um (r 15.2 mm) | base  0.62 deg, spread  283 um (r  4.5 mm)
+Vase-1                   rim  0.31 deg, spread  222 um (r 31.2 mm) | base  0.30 deg, spread  217 um (r 23.9 mm)
+Vase-2                   rim  3.39 deg, spread  200 um (r 32.1 mm) | base  0.02 deg, spread  285 um (r 16.1 mm)
+Vase-3                   rim  4.65 deg, spread  231 um (r 24.4 mm) | base  0.20 deg, spread  277 um (r 10.7 mm)
+Vase-5                   rim  0.20 deg, spread  172 um (r 32.7 mm) | base  0.27 deg, spread  116 um (r 22.3 mm)
+Vase                     rim  0.51 deg, spread  229 um (r 22.2 mm) | base  0.16 deg, spread  262 um (r 25.9 mm)
+
+4) DIP DEPTH vs SIZE
+UC15682                  Rmax  19.9 H  73.1 | deepest dip   -223 um, mean    +7 | oval    53 um
+UC5408A-hi-pub           Rmax  28.0 H  63.2 | deepest dip   -942 um, mean  -575 | oval   554 um
+UC5408A-lo-pub           Rmax  28.0 H  54.8 | deepest dip   -940 um, mean  -616 | oval   582 um
+UC5408A-lo               Rmax  28.0 H  54.8 | deepest dip   -963 um, mean  -652 | oval   571 um
+UC15629-hi               Rmax  28.7 H  56.1 | deepest dip    +60 um, mean  +285 | oval   165 um
+UC4354-lo                Rmax  31.3 H  60.2 | deepest dip   -222 um, mean   -56 | oval   125 um
+UC4354-lo-pub            Rmax  31.3 H  60.2 | deepest dip   -182 um, mean   -51 | oval   115 um
+UC4354-hi-pub            Rmax  31.3 H  65.4 | deepest dip   -198 um, mean   -29 | oval     7 um
+UC6192-lo                Rmax  31.6 H  39.6 | deepest dip   -294 um, mean  -210 | oval   180 um
+UC15607-lo-30deg         Rmax  34.4 H  64.1 | deepest dip   -704 um, mean  -551 | oval   524 um
+UC15607-hi-30deg-pub     Rmax  34.4 H  75.1 | deepest dip   -695 um, mean  -475 | oval   477 um
+UC15607-lo-30deg-pub     Rmax  34.4 H  64.0 | deepest dip   -725 um, mean  -573 | oval   563 um
+UC15626-lo-pub           Rmax  37.9 H  74.9 | deepest dip   -608 um, mean  -288 | oval   144 um
+UC15626-lo-30deg         Rmax  37.9 H  74.7 | deepest dip   -512 um, mean  -243 | oval   180 um
+UC6226-lo                Rmax  38.0 H  82.0 | deepest dip  -1039 um, mean  -601 | oval   258 um
+UC15626-hi-pub           Rmax  38.1 H  82.8 | deepest dip   -616 um, mean  -386 | oval   342 um
+UC15603-lo-pub           Rmax  41.1 H  63.9 | deepest dip    -70 um, mean  +122 | oval   230 um
+UC15603-hi-pub           Rmax  41.1 H  72.0 | deepest dip    -60 um, mean  +101 | oval   213 um
+Vase                     Rmax  42.4 H 120.0 | deepest dip    -33 um, mean    -3 | oval     3 um
+UC5607-lo                Rmax  44.7 H 164.4 | deepest dip   -174 um, mean  +126 | oval   514 um
+UC15655-lo               Rmax  46.0 H 130.1 | deepest dip   -770 um, mean  -258 | oval   305 um
+Vase-5                   Rmax  51.2 H 126.3 | deepest dip     -8 um, mean   +15 | oval    26 um
+UC4978-lo                Rmax  51.7 H 121.8 | deepest dip   -781 um, mean  -371 | oval   336 um
+UC4356-hi                Rmax  53.3 H 126.5 | deepest dip  -1397 um, mean  -804 | oval   855 um
+UC4356-hi-pub            Rmax  53.4 H 124.5 | deepest dip  -1476 um, mean  -804 | oval  1090 um
+UC4356-lo-30deg-pub      Rmax  53.4 H 124.5 | deepest dip  -1550 um, mean  -851 | oval  1014 um
+Vase-1                   Rmax  58.2 H 146.2 | deepest dip    -62 um, mean   -12 | oval    35 um
+UC15585-lo-pub           Rmax  67.5 H 113.8 | deepest dip  -8839 um, mean -4940 | oval  5164 um
+correlation with radius: deepest dip -0.53, oval +0.54 (n 28); relative dip (dip/R) spread 24.3 um/mm
+
+5) OUTLINE SHAPE FAMILIES (r/Rmax vs z/H, rms difference x1000)
+ME1                      nearest other jar UC15603-hi-pub          24.7 | 2nd UC5408A-lo              30.9
+ME2                      nearest other jar UC15682                 23.7 | 2nd UC15585-lo-30deg-pub    37.5
+ME3                      nearest other jar UC15719-lo             142.5 | 2nd UC15655-lo             142.6
+ME4                      nearest other jar UC15682                120.6 | 2nd UC15585-lo-30deg-pub   125.2
+ME5                      nearest other jar UC4354-hi-pub           13.8 | 2nd UC15606-lo              14.4
+ME6-optical              nearest other jar Vase-3                  61.8 | 2nd UC6347                  78.3
+ME7                      nearest other jar UC6192-lo               76.2 | 2nd UC41381                 85.2
+ME8                      nearest other jar Vase-5                  18.6 | 2nd UC15607-hi-30deg-pub    33.0
+UC14996-lo               nearest other jar UC15607-hi-30deg-pub    21.0 | 2nd UC15626-hi-pub          24.3
+UC15581-lo-30deg-pub     nearest other jar UC5607-lo               94.0 | 2nd UC15585-lo-30deg       113.5 | own other scan  28.5
+UC15581-lo-30deg         nearest other jar UC5607-lo               86.2 | 2nd UC15585-lo-30deg-pub    95.6 | own other scan  28.5
+UC15581-lo-pub           nearest other jar UC6347                 107.3 | 2nd Vase-3                 117.2 | own other scan 186.9
+UC15585-lo-30deg-pub     nearest other jar UC15682                 37.2 | 2nd ME2                     37.5 | own other scan 142.9
+UC15585-lo-30deg         nearest other jar UC6347                  92.6 | 2nd Vase-3                 112.1 | own other scan 189.9
+UC15585-lo-pub           nearest other jar UC15607-lo-30deg-pub    33.9 | 2nd UC15607-lo-30deg        34.5 | own other scan 142.9
+UC15603-hi-pub           nearest other jar UC5408A-lo-pub          13.7 | 2nd UC5408A-lo              13.8 | own other scan  28.7
+UC15603-lo-pub           nearest other jar UC5408A-lo              20.0 | 2nd UC5408A-lo-pub          20.0 | own other scan  28.7
+UC15604-lo               nearest other jar UC15629-hi              13.0 | 2nd UC4978-lo               13.5
+UC15606-lo               nearest other jar UC4354-hi-pub            8.2 | 2nd UC4356-hi                9.3
+UC15607-hi-30deg-pub     nearest other jar UC14996-lo              21.0 | 2nd Vase-5                  23.1 | own other scan  65.6
+UC15607-lo-30deg-pub     nearest other jar UC6226-lo               23.1 | 2nd UC4978-lo               27.3 | own other scan   1.1
+UC15607-lo-30deg         nearest other jar UC6226-lo               22.6 | 2nd UC4978-lo               27.0 | own other scan   1.1
+UC15626-hi-pub           nearest other jar UC14996-lo              24.3 | 2nd UC15607-hi-30deg-pub    30.1 | own other scan  28.7
+UC15626-lo-30deg         nearest other jar UC15607-hi-30deg-pub    34.1 | 2nd UC15607-lo-30deg        34.6 | own other scan   1.9
+UC15626-lo-pub           nearest other jar UC15607-lo-30deg        33.8 | 2nd UC15607-lo-30deg-pub    34.1 | own other scan   1.9
+UC15629-hi               nearest other jar UC15604-lo              13.0 | 2nd UC4978-lo               14.0
+UC15655-lo               nearest other jar UC15658-lo              16.1 | 2nd UC15719-lo              27.7
+UC15658-lo               nearest other jar UC5607-lo               14.6 | 2nd UC15655-lo              16.1
+UC15682                  nearest other jar ME2                     23.7 | 2nd UC15585-lo-30deg-pub    37.2
+UC15719-lo               nearest other jar UC5607-lo               20.6 | 2nd UC15658-lo              27.1
+UC18648                  nearest other jar UC5408A-lo              35.0 | 2nd UC5408A-lo-pub          35.0
+UC19201                  nearest other jar UC6190                 106.3 | 2nd ME6-optical            119.8
+UC26282                  nearest other jar UC18648                 36.6 | 2nd UC15629-hi              43.9
+UC41381                  nearest other jar UC15682                 61.0 | 2nd ME2                     80.3
+UC4354-hi-pub            nearest other jar UC4356-hi                3.1 | 2nd UC4356-hi-pub            7.3 | own other scan  28.0
+UC4354-lo-pub            nearest other jar UC15604-lo              13.8 | 2nd UC15603-hi-pub          19.1 | own other scan   0.4
+UC4354-lo                nearest other jar UC15604-lo              13.7 | 2nd UC15603-hi-pub          19.2 | own other scan   0.4
+UC4356-hi-pub            nearest other jar UC4354-hi-pub            7.3 | 2nd UC4978-lo                8.5 | own other scan   0.9
+UC4356-hi                nearest other jar UC4354-hi-pub            3.1 | 2nd UC15606-lo               9.3 | own other scan   5.5
+UC4356-lo-30deg-pub      nearest other jar UC4354-hi-pub            7.4 | 2nd UC4978-lo                8.7 | own other scan   0.9
+UC4649-lo                nearest other jar UC4354-lo-pub           60.8 | 2nd UC4354-lo               60.8
+UC4978-lo                nearest other jar UC6226-lo                8.4 | 2nd UC4356-hi-pub            8.5
+UC5408A-hi-pub           nearest other jar ME5                     26.5 | 2nd Vase-1                  32.1 | own other scan  63.2
+UC5408A-lo-pub           nearest other jar UC15603-hi-pub          13.7 | 2nd UC15603-lo-pub          20.0 | own other scan   0.3
+UC5408A-lo               nearest other jar UC15603-hi-pub          13.8 | 2nd UC15603-lo-pub          20.0 | own other scan   0.3
+UC5607-lo                nearest other jar UC15658-lo              14.6 | 2nd UC15719-lo              20.6
+UC6190                   nearest other jar UC15603-lo-pub          50.8 | 2nd UC5408A-lo              55.0
+UC6192-lo                nearest other jar ME2                     43.0 | 2nd UC15682                 50.3
+UC6226-lo                nearest other jar UC4978-lo                8.4 | 2nd UC4356-hi-pub            9.3
+UC6347                   nearest other jar Vase-3                  28.4 | 2nd Vase-2                  56.1
+Vase-1                   nearest other jar UC5408A-hi-pub          32.1 | 2nd UC14996-lo              35.2 | own other scan  24.6
+Vase-2                   nearest other jar ME5                     38.5 | 2nd UC5408A-hi-pub          39.7 | own other scan  48.3
+Vase-3                   nearest other jar UC6347                  28.4 | 2nd UC18648                 55.0 | own other scan  48.3
+Vase-5                   nearest other jar ME8                     18.6 | 2nd UC15607-hi-30deg-pub    23.1 | own other scan  46.3
+Vase                     nearest other jar UC15607-hi-30deg-pub    27.4 | 2nd UC14996-lo              30.9 | own other scan  24.6

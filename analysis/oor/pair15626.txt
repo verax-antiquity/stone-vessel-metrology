@@ -1,0 +1,6 @@
+UC15626-hi-pub vs UC15626-lo-pubF: height shift -2.25 mm (radius rms 64 um); handle lines 2 / 9 deg; whole oval 342 / 144 um
+  UC15626-hi-pub   410/81  -509   375/79  -544   652/85  -449   367/86  -320   113/53  -171
+  UC15626-lo-pubF  442/90  -469   513/90  -540   620/86  -409   404/79   -89   153/54   +77
+  agreement: oval +0.93  dip +0.97  mean dip -400/-288 um
+  remainder map match (raw): -0.70
+  remainder map match (broad): -0.74
