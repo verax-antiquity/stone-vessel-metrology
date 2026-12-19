@@ -92,7 +92,7 @@ Do the privately held vases and the excavated jars come from the same making tra
 - Material or tool-mark study (out of scope for shape scans).
 - Precise vessels with secure excavation contexts, scanned the same way.
 
-Sources: `analysis/OUR_FINDINGS_SUMMARY.md`, `analysis/vase1/`, `analysis/vase2/`, `analysis/comparison_npj.md`, `analysis/comparison_ArcSci.md`.
+Sources in the code repository: `analysis/vase1/`, `analysis/vase2/`, `analysis/comparison_npj.md`, `analysis/comparison_ArcSci.md`.
 
 ## References and data credits
 
@@ -128,4 +128,5 @@ Sources: `analysis/OUR_FINDINGS_SUMMARY.md`, `analysis/vase1/`, `analysis/vase2/
 **Software:**
 - trimesh, NumPy, SciPy, shapely, zstandard, fast_simplification.
 - vld2-reader 0.1.0 (ours), https://pypi.org/project/vld2-reader/, for the native Keyence .vld2 files.
-- Analysis code: this repository (`stonevessel` and `analysis/*/` scripts).
+- Analysis code, saved results and notes: C. J. Tyrie (2026), *stone-vessel-metrology*, Verax Antiquity, https://github.com/verax-antiquity/stone-vessel-metrology (MIT licence).
+  Paths in `code font` below refer to that repository.

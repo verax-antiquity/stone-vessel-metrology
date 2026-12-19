@@ -102,8 +102,8 @@ We give practical limits and a test sequence for anyone analysing these data.
 - There are no Revopoint repeat captures.
 - Who scanned each "UnchartedX" vase, and with which scanner, is only known from secondary reports.
 
-Sources: `analysis/findings_scanner_error.md`, `analysis/native/`, `analysis/findings_bends.md`, `analysis/damage/sphere_oval*.txt`,
-`analysis/machine/fake_bore*`, `analysis/machine/dec_check.py`, `analysis/OUR_FINDINGS_SUMMARY.md` (retractions).
+Sources in the code repository: `analysis/findings_scanner_error.md`, `analysis/native/`, `analysis/findings_bends.md`, `analysis/damage/sphere_oval*.txt`,
+`analysis/machine/fake_bore*`, `analysis/machine/dec_check.py`.
 
 ## References and data credits
 
@@ -139,4 +139,5 @@ Sources: `analysis/findings_scanner_error.md`, `analysis/native/`, `analysis/fin
 **Software:**
 - trimesh, NumPy, SciPy, shapely, zstandard, fast_simplification.
 - vld2-reader 0.1.0 (ours), https://pypi.org/project/vld2-reader/, for the native Keyence .vld2 files.
-- Analysis code: this repository (`stonevessel` and `analysis/*/` scripts).
+- Analysis code, saved results and notes: C. J. Tyrie (2026), *stone-vessel-metrology*, Verax Antiquity, https://github.com/verax-antiquity/stone-vessel-metrology (MIT licence).
+  Paths in `code font` below refer to that repository.

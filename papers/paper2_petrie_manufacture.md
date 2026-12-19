@@ -176,7 +176,7 @@ All of this is within reach of a template, hand or bow rotation, abrasive sand a
 - Modern jars made by known methods (lathe vs vertical), scanned on the same scanners.
 - The npj machined and handmade sets, and ArcSci's CNC vessels.
 
-Sources: `analysis/machine/findings_vertical.md`, `findings_checks.md`, `findings_bores.md`, `findings_wall.md`,
+Sources in the code repository: `analysis/machine/findings_vertical.md`, `findings_checks.md`, `findings_bores.md`, `findings_wall.md`,
 `findings_skill.md`, `analysis/catalogue/README.md`, `analysis/ratios/findings_ratios.md`, `analysis/oor/`, `analysis/dipviz/`.
 
 ## References and data credits
@@ -213,4 +213,5 @@ Sources: `analysis/machine/findings_vertical.md`, `findings_checks.md`, `finding
 **Software:**
 - trimesh, NumPy, SciPy, shapely, zstandard, fast_simplification.
 - vld2-reader 0.1.0 (ours), https://pypi.org/project/vld2-reader/, for the native Keyence .vld2 files.
-- Analysis code: this repository (`stonevessel` and `analysis/*/` scripts).
+- Analysis code, saved results and notes: C. J. Tyrie (2026), *stone-vessel-metrology*, Verax Antiquity, https://github.com/verax-antiquity/stone-vessel-metrology (MIT licence).
+  Paths in `code font` below refer to that repository.
