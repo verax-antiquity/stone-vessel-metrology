@@ -2,7 +2,7 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 1, December 2026. Part 1 of 3.*
+*Preprint, version 1, December 2026. Part 1 of 3. [doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)*
 
 ## Abstract
 Public structured-light scans of Egyptian stone vessels (Petrie Museum UCL on Keyence VL-500 and Revopoint
@@ -106,6 +106,9 @@ Sources in the code repository: `analysis/findings_scanner_error.md`, `analysis/
 `analysis/machine/fake_bore*`, `analysis/machine/dec_check.py`.
 
 ## References and data credits
+
+- Tyrie, C. J. (2026). Worked vertically, not lathed: shape evidence from 3D scans of Petrie Museum predynastic stone jars. Preprint, part 2 of 3. Zenodo. [doi:10.5281/zenodo.25420455](https://doi.org/10.5281/zenodo.25420455)
+- Tyrie, C. J. (2026). Two populations of stone vessels? Excavated Petrie jars against privately held "UnchartedX" vases. Preprint, part 3 of 3. Zenodo. [doi:10.5281/zenodo.25420458](https://doi.org/10.5281/zenodo.25420458)
 
 **Data (licence requires attribution):**
 - ScanCivilization (2026). Petrie-0525: 3D scans of ancient Egyptian stone vessels from the Petrie Museum

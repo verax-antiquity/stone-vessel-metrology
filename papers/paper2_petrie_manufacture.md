@@ -2,7 +2,7 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 1, December 2026. Part 2 of 3; cites paper 1 for scanner limits.*
+*Preprint, version 1, December 2026. Part 2 of 3; cites paper 1 for scanner limits. [doi:10.5281/zenodo.25420455](https://doi.org/10.5281/zenodo.25420455)*
 
 ## Abstract
 Two earlier studies of the same Petrie scans found that the jar outsides were not lathe-turned (Fomitchev-Zamilov 2025).
@@ -180,6 +180,9 @@ Sources in the code repository: `analysis/machine/findings_vertical.md`, `findin
 `findings_skill.md`, `analysis/catalogue/README.md`, `analysis/ratios/findings_ratios.md`, `analysis/oor/`, `analysis/dipviz/`.
 
 ## References and data credits
+
+- Tyrie, C. J. (2026). What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests. Preprint, part 1 of 3. Zenodo. [doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)
+- Tyrie, C. J. (2026). Two populations of stone vessels? Excavated Petrie jars against privately held "UnchartedX" vases. Preprint, part 3 of 3. Zenodo. [doi:10.5281/zenodo.25420458](https://doi.org/10.5281/zenodo.25420458)
 
 **Data (licence requires attribution):**
 - ScanCivilization (2026). Petrie-0525: 3D scans of ancient Egyptian stone vessels from the Petrie Museum

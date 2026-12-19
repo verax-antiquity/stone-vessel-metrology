@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "stone-vessel-metrology: shape and scanner-limit analysis of 3D scans of ancient stone vessels"
+type: software
+authors:
+  - family-names: Tyrie
+    given-names: C. J.
+    affiliation: Verax Antiquity
+    orcid: "https://orcid.org/0009-0003-9218-1573"
+license: MIT
+repository-code: "https://github.com/verax-antiquity/stone-vessel-metrology"
+version: 1.0.0
+date-released: 2026-12-19
+keywords: [archaeology, Egypt, predynastic, stone vessels, 3D scanning, metrology]
+references:
+  - type: article
+    title: "What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests"
+    authors: [{family-names: Tyrie, given-names: C. J.}]
+    doi: 10.5281/zenodo.25420447
+  - type: article
+    title: "Worked vertically, not lathed: shape evidence from 3D scans of Petrie Museum predynastic stone jars"
+    authors: [{family-names: Tyrie, given-names: C. J.}]
+    doi: 10.5281/zenodo.25420455
+  - type: article
+    title: "Two populations of stone vessels? Excavated Petrie jars against privately held \"UnchartedX\" vases"
+    authors: [{family-names: Tyrie, given-names: C. J.}]
+    doi: 10.5281/zenodo.25420458

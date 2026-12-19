@@ -2,7 +2,7 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 1, December 2026. Part 3 of 3; cites papers 1 and 2.*
+*Preprint, version 1, December 2026. Part 3 of 3; cites papers 1 and 2. [doi:10.5281/zenodo.25420458](https://doi.org/10.5281/zenodo.25420458)*
 
 > **Naming note.** "UnchartedX" is used here only as a label for the set of scans made public through Ben van Kerkwyk's UnchartedX channel. UnchartedX presented them, but did not scan them. Reported (not confirmed by us): the vases are privately owned, several from Adam Young's collection (Artifact Foundation). The 2023 granite vase was scanned by outside metrology specialists with a GOM ATOS structured-light scanner. We have not confirmed who scanned each vase, or with which scanner.
 
@@ -95,6 +95,9 @@ Do the privately held vases and the excavated jars come from the same making tra
 Sources in the code repository: `analysis/vase1/`, `analysis/vase2/`, `analysis/comparison_npj.md`, `analysis/comparison_ArcSci.md`.
 
 ## References and data credits
+
+- Tyrie, C. J. (2026). What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests. Preprint, part 1 of 3. Zenodo. [doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)
+- Tyrie, C. J. (2026). Worked vertically, not lathed: shape evidence from 3D scans of Petrie Museum predynastic stone jars. Preprint, part 2 of 3. Zenodo. [doi:10.5281/zenodo.25420455](https://doi.org/10.5281/zenodo.25420455)
 
 **Data (licence requires attribution):**
 - ScanCivilization (2026). Petrie-0525: 3D scans of ancient Egyptian stone vessels from the Petrie Museum
