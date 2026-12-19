@@ -108,7 +108,7 @@ Sources: `analysis/OUR_FINDINGS_SUMMARY.md`, `analysis/vase1/`, `analysis/vase2/
 - "UnchartedX" vase scans (Vase, Vase-1, -2, -3, -5): made public through UnchartedX (Ben van Kerkwyk),
   https://www.youtube.com/@UnchartedX. Downloaded from the UnchartedX website (since replaced there by watermarked
   copies). Owners and scanning operators as in the naming note (see the naming note in the master write-up, section 2).
-  **Terms of use still to be confirmed before publication.**
+  Offered open for research use when downloaded; not redistributed with this work.
 - ScanCivilization (2026). Maximus Energy: 3D scans of ancient Egyptian stone vessels (ME1 to ME8). Zenodo.
   https://doi.org/10.5281/zenodo.24487877. CC BY 4.0.
 

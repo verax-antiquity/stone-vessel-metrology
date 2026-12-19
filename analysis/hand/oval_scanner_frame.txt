@@ -1,0 +1,49 @@
+
+== UnchartedX
+vessel                  oval um           axis in file oval az deg
+Vase                          1   (-0.02,+0.00,+1.00)          81
+Vase-1                       16   (+0.01,-0.01,+1.00)          59
+Vase-5                       15   (-0.00,-0.02,+1.00)          99
+direction clustering (axis near file z only, n=3): 0.85  (1 = all same, ~0.58 expected by chance)
+
+== Modern machined
+vessel                  oval um           axis in file oval az deg
+MR-M1                        29   (+0.00,+0.00,+1.00)           5
+MR-M10                       82   (-0.01,+0.01,+1.00)         174
+MR-M11                       86   (-0.03,+0.02,+1.00)          24
+MR-M12                       93   (-0.00,+0.11,+0.99)          38
+MR-M14                       47   (+0.00,+0.01,+1.00)          95
+MR-M15                      109   (+0.01,+0.02,+1.00)         154
+MR-M16                      192   (-0.00,+0.01,-1.00)          87
+MR-M18                        6   (-0.00,-0.01,+1.00)         122
+MR-M19                      115   (-0.00,+0.00,+1.00)          86
+MR-M2                         6   (+0.00,+0.00,+1.00)          12
+MR-M20                       16   (-0.02,+0.01,+1.00)          28
+MR-M23                      nan   (-0.36,+0.70,+0.62)         nan
+MR-M24                       26   (-0.00,+0.00,+1.00)         141
+MR-M25                       34   (+0.01,-0.00,+1.00)         111
+MR-M26                       24   (-0.01,+0.01,+1.00)          92
+MR-M27                        7   (-0.02,-0.04,+1.00)         180
+MR-M29                       28   (+0.01,-0.04,+1.00)         129
+MR-M30                       77   (+0.01,-0.00,-1.00)          49
+MR-M31                       30   (+0.03,+0.01,-1.00)         127
+MR-M32                        9   (-0.01,-0.00,+1.00)           4
+MR-M33                        6   (-0.01,+0.00,+1.00)          39
+MR-M34                        6   (+0.02,+0.02,+1.00)          48
+MR-M35                       19   (+0.04,-0.00,+1.00)         119
+MR-M4                        25   (-0.00,+0.00,+1.00)         174
+MR-M6                        20   (-0.00,-0.01,+1.00)         141
+MR-M7                         8   (+0.00,+0.03,+1.00)         169
+MR-M8                        28   (+0.00,-0.01,-1.00)          37
+MR-M9                        12   (-0.02,-0.03,+1.00)          50
+direction clustering (axis near file z only, n=27): 0.12  (1 = all same, ~0.19 expected by chance)
+
+Reading (19 Dec 2026):
+- Nearly every file has the vessel's axis exactly along file z (to 0.01-0.04), several upside down (-1.00).
+  The vessels were set upright after scanning, so the files no longer hold the scanner's own frame.
+  The turn about the axis may also have been reset, so "same direction in the file" is a weak test.
+- UnchartedX: Vase has no measurable oval (1 um), so its direction means nothing. Vase-1 (16 um) and
+  Vase-5 (15 um) point 40 deg apart. Two usable vessels: no conclusion. Vase-2/-3 excluded (axis-fit failures).
+- Modern machined (one scanner, ScanCivilization): clustering 0.12 vs ~0.19 by chance. Directions are random,
+  as found before. So on this set the scanner does not push ovals one way, at least not in the published frame.
+- To do this properly we need the raw scanner-frame captures (e.g. native project files), not the published STLs.
