@@ -1,0 +1,82 @@
+jar                           ccw dip   cw dip  deeper side per handle
+MAN-11337                         nan      nan  ccw ccw
+MAN-2788                          nan      nan  ccw ccw
+MAN-7254                         -164      495  ccw ccw
+MR-E12                            nan      nan  ccw ccw
+MR-E15-first                      nan      nan  ccw ccw
+MR-E17                            nan      nan  ccw ccw
+MR-E2                             nan      nan  ccw ccw
+MR-E9                             132      -57  cw  ccw
+MR-M2-no-spray-1                   -6       -3  ccw cw 
+MR-M24                            -40       18  ccw ccw
+MR-M4                               2       40  ccw ccw
+MR-O1                             108     -130  cw  cw 
+MR-O2                            1485    -1425  cw  cw 
+MR-R1                              54       -8  cw  cw 
+MR-R2                             -39      -32  ccw cw 
+MR-R3                             190     2455  ccw ccw
+MR-R4                            2721     6413  ccw cw 
+MR-R5                             -10       19  ccw ccw
+MR-R6                            -125      145  ccw ccw
+RV1-s1                           -145      132  ccw ccw
+RV1-s2                           -146      132  ccw ccw
+RV2-s1                           1332    -1468  cw  cw 
+RV2-s2                          -1292     1276  ccw ccw
+UC14996-hi-pub                    -36     -110  cw  ccw
+UC14996-lo-pub                    110     -137  cw  cw 
+UC15581-l30B                     -322     -553  cw  cw 
+UC15581-loB                      -508        2  ccw ccw
+UC15585-l30B                     -473      277  ccw ccw
+UC15585-lo-30deg                  nan      nan  ccw ccw
+UC15585-lo-pub                  -2007    -3476  ccw cw 
+UC15585-loB                       -28     -214  ccw cw 
+UC15603-hi-pub                    -52      129  ccw ccw
+UC15603-lo-pub                    -46      145  ccw ccw
+UC15604-hi-pub                     46      -57  ccw cw 
+UC15604-lo-pub                      2       52  cw  ccw
+UC15606-hi-pub                    171     -230  cw  cw 
+UC15606-lo-pub                    187     -203  cw  cw 
+UC15607-hi-30deg-pub             -589       40  ccw ccw
+UC15607-lo-30deg-pub             -684      -41  ccw ccw
+UC15607-lo-30deg                 -722       -7  ccw ccw
+UC15626-hi-pub                   -189     -199  ccw cw 
+UC15626-lo-30deg                 -428      -14  cw  ccw
+UC15626-lo-pub                   -478       26  ccw cw 
+UC15629-hi                        372       95  cw  cw 
+UC15655-lo                         95     -469  cw  cw 
+UC15682                          -130      114  ccw ccw
+UC41211B                         -115     -316  cw  ccw
+UC4354-hi-pub                      61      -46  cw  cw 
+UC4354-lo-pub                      18      -54  cw  cw 
+UC4354-lo                           4      -51  cw  ccw
+UC4356-hi-pub                   -1098      609  ccw ccw
+UC4356-hi                        -849      528  ccw ccw
+UC4356-lo-30deg-pub             -1144      519  ccw ccw
+UC4649-lo                       -8874     3023  ccw ccw
+UC4978-lo                        -121      -57  ccw ccw
+UC5408A-hi-pub                   -336     -313  ccw cw 
+UC5408A-lo-pub                   -352     -383  cw  cw 
+UC5408A-lo                       -522     -366  ccw ccw
+UC5607-lo                        -765      784  ccw ccw
+UC6192-lo                        -226      -64  ccw ccw
+UC6226-lo                        -628      -24  ccw ccw
+UC7707                            -20      374  ccw ccw
+Vase-1                             17      -26  cw  cw 
+Vase-2                           -369      519  ccw ccw
+Vase-2B                          -176     -237  ccw cw 
+Vase-3                            299     -372  cw  cw 
+Vase-3B                         -1452     -579  ccw ccw
+Vase-5                             11       -8  cw  cw 
+Vase                                2       -2  cw  cw 
+vase-5-WM                          10       -9  cw  cw 
+
+Petrie handles: cw side deeper 29/78
+two-sided p = 0.031
+
+Per-jar reading (19 Dec 2026). Repeat captures counted once; "mixed" = captures disagree:
+  anticlockwise side deeper in every capture: UC15603, UC15607, UC4356, UC4649, UC4978, UC5607, UC6192, UC6226, UC7707, UC15682  (10)
+  clockwise side deeper: UC15606, UC4354, UC15629, UC15655  (4)
+  mixed: UC14996, UC15581, UC15585, UC15604, UC15626, UC5408A, UC41211  (7)
+10 vs 4 is p ~ 0.18 (two-sided): not significant. The 29/78 per-handle count (p = 0.03) is inflated by repeat scans.
+Caveats: rows with nan dips default to "ccw" (script bug, small effect); a mirrored export
+(as found for UC15626-lo) or a jar scanned upside down swaps the sides, so the sides can't be trusted without checking orientation.

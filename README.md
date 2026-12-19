@@ -42,7 +42,7 @@ All scans are by **ScanCivilization** and are published on Zenodo under CC BY 4.
 
 The objects belong to the Petrie Museum (UCL), the Manchester Museum and private owners.
 The vessels shown by UnchartedX were downloaded from the UnchartedX website some years ago.
-They are not redistributed here, and their licence is unknown.
+They were offered open for research use at the time and are not redistributed here.
 
 Native `.vld2` files are read with [vld2-reader](https://github.com/verax-antiquity/vld2-reader).
 
