@@ -1,0 +1,18 @@
+vessel         step-likeness  same shape built from 4 true arcs
+Vase                    0.36                               0.42
+Vase-5                  0.39                               0.61
+ME2                     0.27                               0.32
+ME5                     0.43                               0.53
+ME7                     0.33                               0.36
+ME8                     0.31                               0.34
+MR-M32                  0.41                               0.48
+MR-M33                  0.43                               0.53
+MR-M7                   0.39                               0.50
+MR-M2                   0.41                               0.35
+MR-E9                   0.35                               0.48
+MR-E12                  0.39                               0.50
+MR-A2                   0.34                               0.51
+UC15606-lo-pub          0.23                               0.22
+UC4354-lo-pub           0.28                               0.37
+UC15603-lo-pub          0.24                               0.29
+UC14996-lo-pub          0.37                               0.37

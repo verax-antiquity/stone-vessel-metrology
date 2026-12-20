@@ -1,0 +1,4 @@
+edge       beta*t mm2 blur width mm  radius shift um (R=76 mm)
+rim outer       0.145          0.54                        1.9
+rim inner       0.173          0.59                        2.3
+base edge       0.193          0.62                        2.5

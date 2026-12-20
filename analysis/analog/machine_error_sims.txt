@@ -1,0 +1,29 @@
+A) Indexed vertical milling, R = 50 mm (flat-faced cut each stop)
+ stops N index err deg reach err um | facet um oval p-p  oor p-p
+      24          0.00            0 |    427.8      0.0    431.4
+      72          0.00            0 |     47.6      0.0     47.6
+     150          0.00            0 |     11.0      0.0     11.0
+     360          0.00            0 |      1.9      0.0      1.9
+     360          0.05            0 |      1.9      0.0      2.6
+     360          0.20            0 |      1.9      0.0      6.1
+     360          0.00            5 |      1.9      0.8     26.2
+     360          0.00           20 |      1.9      5.3     80.1
+     720          0.05            5 |      0.5      0.8     22.6
+
+B) Radius bar, arc of radius L swept over 60 mm of height, K strokes per station
+  L mm  play um  strokes |  p-p um  rms um
+    80       50        1 |   111.3    26.0
+    80       50       10 |    47.7     8.7
+    80       50      100 |    16.2     2.1
+    80      200       10 |   241.4    40.3
+    80      200      100 |    35.9     7.5
+   300      200      100 |    40.8     7.9
+
+C) Template follower: part error = template error / scale; tip rounds tight concave corners
+  template err  100 um, reduction x1   -> part err  100.0 um
+  template err  100 um, reduction x5   -> part err   20.0 um
+  template err  500 um, reduction x10  -> part err   50.0 um
+  template err   50 um, reduction x1   -> part err   50.0 um
+  tip radius  1 mm: concave curves tighter than R=1 mm cannot be formed (neck/rim inner corners)
+  tip radius  3 mm: concave curves tighter than R=3 mm cannot be formed (neck/rim inner corners)
+  tip radius 10 mm: concave curves tighter than R=10 mm cannot be formed (neck/rim inner corners)

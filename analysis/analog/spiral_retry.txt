@@ -1,0 +1,4 @@
+Vase            n=3: arcs  41.3 (9) spiral  42.4 (10) | n=4: arcs  32.3 (11) spiral  31.7 (12) | n=5: arcs  19.6 (13) spiral  16.6 (14)
+Vase-5          n=3: arcs  27.9 (9) spiral  39.9 (10) | n=4: arcs  25.9 (11) spiral  16.2 (12) | n=5: arcs  19.3 (13) spiral  15.9 (14)
+MR-M33          n=3: arcs  31.7 (9) spiral  23.2 (10) | n=4: arcs  10.2 (11) spiral   7.3 (12) | n=5: arcs   5.9 (13) spiral   7.2 (14)
+UC15603-lo-pub  n=3: arcs  17.4 (9) spiral   7.4 (10) | n=4: arcs   6.4 (11) spiral   7.1 (12) | n=5: arcs   6.1 (13) spiral   6.6 (14)

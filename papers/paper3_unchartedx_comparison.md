@@ -51,9 +51,19 @@ Do the privately held vases and the excavated jars come from the same making tra
 
 ### 3.3 Comparison with others' findings
 - **npj 2025:** Petrie outsides are poor in circularity, and insides rounder but off-centre. This agrees with us.
-- **ArcSci PV001 CT:** high precision. This agrees with our Vase scan.
+- **ArcSci PV001 CT:** high precision (surface RMSD 22 µm, better than every vessel in their set, CNC-made ones
+  included). This agrees with our Vase scan. ArcSci (2025) now judge PV001 most likely modern or reworked, and
+  allege that data supplied by the collection's owner were misused or substituted. We cannot test that claim. Our
+  Vase scan and their CT agree in shape, but if the allegation is right, agreement alone does not prove the two
+  datasets show the same object in the same state.
+- **Qvist's radius ladder:** Qvist (2023) proposed that PV001's circles follow radii R(n) = (√6/2)ⁿ. ArcSci (2025)
+  refuted this, and Qvist accepted the refutation in a 2025 preface. He now states PV001 is "definitely not
+  5,000 years old" (modern, or ancient but reworked). Independently, our fitted arc radii show no √6/2 ladder on
+  any of 17 vessels, PV001 included (`analysis/analog/ladder_test.txt`). ArcSci also confirm several π and φ²
+  ratios on PV001 to 0.05 to 0.2%. Our 42-jar ratio test finds no π or φ beyond chance across the population; one
+  very precise object and a population test can both be right.
 
-### 3.3 Against vessels of known method (`analysis/modref/findings_modref.md`)
+### 3.4 Against vessels of known method (`analysis/modref/findings_modref.md`)
 | | oval, median per object | fine remainder |
 |---|---|---|
 | UnchartedX (5) | 14 µm (11 to 38) | 21 µm |
@@ -64,7 +74,8 @@ Do the privately held vases and the excavated jars come from the same making tra
 
 - The UnchartedX vases match the best modern machined vessels and the modern replicas. They are unlike modern
   handmade work and unlike the Petrie jars.
-- Fomitchev-Zamilov (2026) reads this as consistent with modern manufacture; UnchartedX disputes it (May 2026).
+- ArcSci (2025), Qvist (2025 preface) and Fomitchev-Zamilov (2026) read this as consistent with modern manufacture
+  or reworking; UnchartedX disputes it (May 2026).
   Roundness alone cannot date a vessel. What these measurements show is that, in roundness and surface, the
   UnchartedX pieces cannot be told apart from modern machined ones.
 
@@ -94,7 +105,14 @@ Do the privately held vases and the excavated jars come from the same making tra
 
 Sources in the code repository: `analysis/vase1/`, `analysis/vase2/`, `analysis/comparison_npj.md`, `analysis/comparison_ArcSci.md`.
 
+## Version note
+Version 2 (Dec 2026): adds ArcSci (2025) and Qvist (2025 preface) on PV001, including the data-substitution
+allegation, and our independent check of the √6/2 radius ladder. No result of version 1 changes.
+
 ## References and data credits
+
+- ArcSci (2025). Revisiting old findings. https://arcsci.org/articles/revisiting_old_findings.html
+- Qvist, M. (2023, preface added 16 Sep 2025). Abstractions set in granite. https://unsigned.io/granite-artefact/
 
 - Tyrie, C. J. (2026). What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests. Preprint, part 1 of 3. Zenodo. [doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)
 - Tyrie, C. J. (2026). Worked vertically, not lathed: shape evidence from 3D scans of Petrie Museum predynastic stone jars. Preprint, part 2 of 3. Zenodo. [doi:10.5281/zenodo.25420455](https://doi.org/10.5281/zenodo.25420455)

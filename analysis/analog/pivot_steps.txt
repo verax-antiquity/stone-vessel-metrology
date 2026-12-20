@@ -1,0 +1,22 @@
+Vase           rms5  19.6 rms6  15.3 um | stable arcs 4/6 | R mm: 76.3 71.7 66.8 127.4
+Vase-5         rms5  19.3 rms6  19.0 um | stable arcs 6/6 | R mm: 123.7 120.1 126.2 81.2 110.6 46.1
+ME2            rms5  11.6 rms6  10.2 um | stable arcs 4/6 | R mm: 29.6 16.4 34.5 8.1
+ME4            rms5   9.5 rms6   8.2 um | stable arcs 1/6 | R mm: 8.5
+ME5            rms5  11.1 rms6  11.0 um | stable arcs 6/6 | R mm: 34.4 27.2 38.5 37.0 42.6 28.0
+ME7            rms5   6.6 rms6   6.3 um | stable arcs 5/6 | R mm: 153.7 54.6 55.9 73.4 57.7
+ME8            rms5  10.9 rms6  10.2 um | stable arcs 4/6 | R mm: 233.9 61.8 79.4 809.6
+MR-M32         rms5  17.4 rms6  14.1 um | stable arcs 5/6 | R mm: 132.0 241.1 179.4 150.0 293.6
+MR-M33         rms5   5.9 rms6   5.5 um | stable arcs 3/6 | R mm: 97.4 101.9 148.9
+MR-M34         rms5  11.3 rms6  10.3 um | stable arcs 2/6 | R mm: 43.7 234.2
+MR-M7          rms5  16.0 rms6  12.3 um | stable arcs 4/6 | R mm: 75.6 59.3 38.0 21.6
+MR-M2          rms5  17.4 rms6  17.6 um | stable arcs 3/6 | R mm: 178.9 43.5 30.3
+MR-E2          rms5  32.2 rms6   8.2 um | stable arcs 1/6 | R mm: 176.3
+MR-E9          rms5  17.5 rms6  16.5 um | stable arcs 5/6 | R mm: 24.0 26.3 47.7 96.6 163.5
+MR-E12         rms5  22.2 rms6  14.6 um | stable arcs 3/6 | R mm: 90.1 197.0 155.8
+MR-A1          rms5  74.7 rms6  69.2 um | stable arcs 2/6 | R mm: 26.1 46.6
+MR-A2          rms5  30.2 rms6  17.9 um | stable arcs 2/6 | R mm: 1488.8 479.6
+UC15606-lo-pub rms5   7.8 rms6   7.7 um | stable arcs 4/6 | R mm: 38.6 39.8 51.3 31.0
+UC4354-lo-pub  rms5   8.3 rms6   6.8 um | stable arcs 4/6 | R mm: 54.3 47.7 34.4 38.5
+UC5408A-lo-pub rms5   8.8 rms6   8.8 um | stable arcs 3/6 | R mm: 34.4 34.9 33.1
+UC15603-lo-pub rms5   6.1 rms6   5.5 um | stable arcs 4/6 | R mm: 46.3 41.5 35.2 43.3
+UC14996-lo-pub rms5   8.2 rms6   7.9 um | stable arcs 5/6 | R mm: 125.6 142.2 58.6 34.4 30.4
