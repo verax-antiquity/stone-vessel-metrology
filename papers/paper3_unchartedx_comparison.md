@@ -1,23 +1,30 @@
-# Two populations of stone vessels? Excavated Petrie jars against privately held "UnchartedX" vases
+# A shape comparison of excavated Egyptian predynastic jars (Petrie Museum) and privately held "UnchartedX" stone vases
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 1, December 2026. Part 3 of 3; cites papers 1 and 2. [doi:10.5281/zenodo.25420458](https://doi.org/10.5281/zenodo.25420458)*
+*Preprint, version 3 (draft), December 2026. Part 3 of 3; cites papers 1 and 2. [doi:10.5281/zenodo.25420458](https://doi.org/10.5281/zenodo.25420458)*
 
 > **Naming note.** "UnchartedX" is used here only as a label for the set of scans made public through Ben van Kerkwyk's UnchartedX channel. UnchartedX presented them, but did not scan them. Reported (not confirmed by us): the vases are privately owned, several from Adam Young's collection (Artifact Foundation). The 2023 granite vase was scanned by outside metrology specialists with a GOM ATOS structured-light scanner. We have not confirmed who scanned each vase, or with which scanner.
 
 ## Abstract
-- Five privately held vases whose scans were made public through UnchartedX (Vase, Vase-1, -2, -3, -5) are round and
-  concentric to the limit of the scanners: oval 3 to 35 µm, bore centred to 0.02 to 0.16 mm, wall even to
-  30 to 50 µm.
-- Excavated Petrie predynastic jars, measured the same way, are 10 to 100 times less round, with bores offset
-  0.24 to 1.7 mm (paper 2).
-- Both groups have equally fair outlines. The difference is roundness and concentricity only.
-- The UnchartedX group shows none of the Petrie working signs. Their errors are at scanner-noise level, which
-  fits fixed-axis turning followed by fine finishing.
-- Against ScanCivilization's Modern Reference set, the UnchartedX vases (median oval 14 µm) match good modern
-  machined vessels (best 6 to 8 µm, median 37) and modern replicas (21 µm), not modern handmade vessels (180 µm).
-- The two groups differ in find history and selection, so we can't say whether the difference is one of date,
+- We measured five privately held stone vases whose scans were made public through UnchartedX (Vase, Vase-1, -2, -3,
+  -5), excavated Egyptian predynastic jars from the Petrie Museum, and vessels of known method, all on one set of
+  measures from each scan's out-of-round grid.
+- The UnchartedX vases are 11 to 38 µm oval (median 14) and 15 to 44 µm out of round (rms, median 33). Most of that
+  is near or below what these scans can resolve (differences under about 40 µm are not significant, paper 1), so the
+  values are upper limits, not measured roundness. Where the inside was captured (3 vases), the bore centre is within
+  about 0.02 to 0.16 mm of the outside axis; below 0.1 mm that is also an upper limit.
+- The 18 measurable Keyence Petrie jars are 95 to 1134 µm oval (median 375) and 104 to 773 µm out of round (median
+  307): about 27 times the UnchartedX median for oval, 9 times for out-of-round and 4 times for lumpiness. Their
+  bores are 0.24 to 1.7 mm off the outside axis, with a steady thin side (paper 2).
+- Both groups have smooth outlines; we did not compare outline smoothness on one measure.
+- None of the UnchartedX vases exceeds 40 µm oval, so none carries paper 2's handle-based working signs, which are
+  only scored above that. Their shape is consistent with fixed-axis turning and fine finishing; this is an
+  inference, not a test against other methods.
+- Against ScanCivilization's Modern Reference set, the UnchartedX median oval (14 µm) is close to modern replicas
+  (14 µm, n = 4) and good machined vessels (median 31 µm, best 6 µm), and far from modern handmade vessels (188 µm).
+  The ranges overlap and the groups are small; no significance test is made.
+- The groups differ in find history and selection, so the scans cannot say whether the difference is one of date,
   workshop, method, restoration or modern manufacture.
 
 ## 1. Question
@@ -26,28 +33,60 @@ Do the privately held vases and the excavated jars come from the same making tra
 ## 2. Material
 - **UnchartedX / private:** Vase (= ArcSci PV001, also CT-scanned), Vase-1, -2, -3, -5. No excavation record,
   selected as perfect pieces.
-- **Petrie predynastic jars:** 20, with excavation records (paper 2).
+- **Petrie predynastic jars:** 20 on the Keyence (Petrie-0525), with excavation records (paper 2); 18 measurable
+  (UC4649 and UC15585 fail the axis fit). The 9 later Revopoint pieces (Petrie-1225) are listed separately and are not
+  predynastic.
+- **Modern Reference (Keyence):** machined, handmade and replica vessels of known method; 27, 26 and 4 measurable
+  objects in this run (axis-fit failures M3, M5, M23-base, R3, R4 and flat plates excluded; repeat scans of one
+  object counted once).
+- **Scanners:** the UnchartedX scans were made with scanners we cannot confirm (one reported as a GOM ATOS), without
+  native project files or repeat captures. The Petrie and Modern Reference scans are Keyence or Revopoint (paper 1).
+  The oval and out-of-round floors in paper 1 come from the Keyence and Revopoint, not from the UnchartedX scanners.
 - **Others:** the npj 2025 set (ME1 to ME8) and ArcSci replicas (RV1 to RV3), for context.
 
 ## 3. Results
 
-### 3.1 Same outline quality, different roundness
-| | UnchartedX | Petrie |
-|---|---|---|
-| Outline vs smooth curve | very fair | very fair (3 to 47 µm) |
-| Oval | 3 to 35 µm (scanner limit) | 70 to 900 µm |
-| Total out-of-round | 10 to 40 µm | 90 to 530 µm |
-| Bore offset | 0.02 to 0.16 mm | 0.24 to 1.7 mm |
-| Wall variation | 30 to 50 µm, no steady side | steady thin side up the jar |
-| V-signs (paper 2) | 0 of 4 | 1 to 4 of 4 |
+### Definitions (all measures, this paper)
+| Measure | Definition |
+|---|---|
+| Out-of-round grid | outer radius at 1440 angles in each 1 mm slice, about the fitted axis, handles left out |
+| Oval | in each slice, amplitude of the 2-per-turn Fourier term (half its peak-to-peak); median over slices at 10 to 90% of height; per object, median over its scans |
+| Out-of-round | in each slice, rms radius after removing the mean and the 1-per-turn (centring) term, so it includes the oval and all finer terms; median over slices as above |
+| Lumpiness | as out-of-round, after also removing the 2-per-turn term |
+| Bore offset | median distance between the centre of the inside and the outside axis over slices with the inside captured (UnchartedX); for Petrie, the 1-per-turn wall-thickness variation from wall maps (paper 2) |
+| Working signs V1 to V4 | as defined in paper 2; V2 to V4 are only scored when V1 (oval over 40 µm) holds |
+| Paper 4's out-of-round | peak-to-peak after a 5-step median filter, so its values (51 to 146 µm) are about 2 to 4 times the rms values here |
+
+All values come from `analysis/paper3v3/measures.py` (`measures.txt`). Vase-2 and Vase-3 use the re-framed grids
+of paper 1 version 2.
+
+### 3.1 Different roundness
+| Median per object [range], µm | UnchartedX (5) | Petrie, Keyence (18) | ratio of medians |
+|---|---|---|---|
+| Oval | 14 [11 to 38] | 375 [95 to 1134] | 27 |
+| Out-of-round (rms) | 33 [15 to 44] | 307 [104 to 773] | 9 |
+| Lumpiness | 25 | 92 | 4 |
+| Bore offset | 0.02 to 0.16 mm (3 vases) | 0.24 to 1.7 mm (8 jars, wall maps) | |
+| Thin side steady up the jar | no (Vase, Vase-5) | yes in 6 of 8 | |
+| Working signs (paper 2) | not scored: V1 fails on all 5 | V3 strong on 3 | |
+
+Per vase (oval / out-of-round / lumpiness, µm): Vase 11 / 15 / 13; Vase-1 38 / 44 / 34; Vase-2 26 / 33 / 25;
+Vase-3 13 / 40 / 39; Vase-5 14 / 21 / 18. The later Revopoint Petrie pieces measure 206 / 167 / 90 (medians, n = 9).
 
 ### 3.2 What the UnchartedX scans can and can't say
-- Their numbers are upper limits. True roundness is between perfect and about 20 to 40 µm.
-- Vase-2 and Vase-3 first looked oval because of axis-fit failures. Correctly framed, they match the others.
+- Their numbers are upper limits. True roundness is somewhere between perfect and these values.
+- The scanners are unconfirmed and there are no repeat captures, so the Keyence floor of paper 1 is only a guide.
+- **Vase-2 and Vase-3.** Their first grids came from failed axis fits and looked 0.5 to 1 mm out of round. Re-framed
+  (Vase-2 on its own refined axis; Vase-3 with the about 2° tilt found by a tilt search), they measure as in the
+  table. An earlier draft of paper 4 called them rough on the failed grids; that claim is withdrawn.
+- **Bore offsets.** The inside was captured on Vase, Vase-1 and Vase-5 (0.02, 0.16 and 0.06 mm). On fully covered
+  slices only, Vase-5 gives 0.45 mm, so its value is uncertain. Fake bores were tested from 0.1 mm up (paper 1), so
+  smaller values are upper limits.
 - **Vase-1 carries seven decorative concentric ribs** (pitch about 18 mm, height 0.9 to 1.9 mm), even radially to
   33 to 76 µm all round. But all the ribs and the rim lie in parallel planes tilted about 0.45° to the body's own
   axis, and the ribs wander 0.2 to 0.5 mm up and down. A single lathe chucking would make them square to the body.
-  So the ribs and rim were most likely cut in a separate set-up from the body (`analysis/vase1/README.md`).
+  So the ribs and rim were most likely cut in a separate set-up from the body, though re-chucking, lapping or later
+  rework would also do it (`analysis/vase1/README.md`).
 
 ### 3.3 Comparison with others' findings
 - **npj 2025:** Petrie outsides are poor in circularity, and insides rounder but off-centre. This agrees with us.
@@ -59,30 +98,33 @@ Do the privately held vases and the excavated jars come from the same making tra
 - **Qvist's radius ladder:** Qvist (2023) proposed that PV001's circles follow radii R(n) = (√6/2)ⁿ. ArcSci (2025)
   refuted this, and Qvist accepted the refutation in a 2025 preface. He now states PV001 is "definitely not
   5,000 years old" (modern, or ancient but reworked). Independently, our fitted arc radii show no √6/2 ladder on
-  any of 17 vessels, PV001 included (`analysis/analog/ladder_test.txt`). ArcSci also confirm several π and φ²
-  ratios on PV001 to 0.05 to 0.2%. Our 42-jar ratio test finds no π or φ beyond chance across the population; one
+  any of the 17 vessels with arc fits, PV001 included (`analysis/analog/ladder_test.txt`). ArcSci also confirm several π and φ²
+  ratios on PV001 to 0.05 to 0.2%. Our ratio test on 42 jars (all scans with a usable outline, both museums) finds no π or φ beyond chance across the population; one
   very precise object and a population test can both be right.
 
-### 3.4 Against vessels of known method (`analysis/modref/findings_modref.md`)
-| | oval, median per object | fine remainder |
-|---|---|---|
-| UnchartedX (5) | 14 µm (11 to 38) | 21 µm |
-| Modern replicas (4 measurable) | 21 µm (15 to 33) | 31 µm |
-| Modern machined (30) | 37 µm (6 to 200) | 21 µm |
-| Modern handmade (27) | 180 µm | 130 µm |
-| Petrie (30) | 285 µm | 91 µm |
+### 3.4 Against vessels of known method (`analysis/paper3v3/measures.txt`)
+| Median per object [range], µm | n | oval | out-of-round | lumpiness |
+|---|---|---|---|---|
+| UnchartedX | 5 | 14 [11 to 38] | 33 [15 to 44] | 25 |
+| Modern replicas | 4 | 14 [9 to 34] | 23 [17 to 36] | 21 |
+| Modern machined | 27 | 31 [6 to 205] | 33 [6 to 169] | 21 |
+| Modern handmade | 26 | 188 [59 to 1031] | 196 [84 to 771] | 130 |
+| Petrie, Keyence | 18 | 375 [95 to 1134] | 307 [104 to 773] | 92 |
+| Petrie, Revopoint (later) | 9 | 206 [68 to 797] | 167 [106 to 565] | 90 |
 
-- The UnchartedX vases match the best modern machined vessels and the modern replicas. They are unlike modern
-  handmade work and unlike the Petrie jars.
+- The UnchartedX medians are close to the modern replicas and the better machined vessels, and far from modern
+  handmade work and the Petrie jars. Machined vessels range widely (6 to 205 µm), so this is closeness to the good
+  end of that group, on small numbers.
 - ArcSci (2025), Qvist (2025 preface) and Fomitchev-Zamilov (2026) read this as consistent with modern manufacture
   or reworking; UnchartedX disputes it (May 2026).
   Roundness alone cannot date a vessel. What these measurements show is that, in roundness and surface, the
   UnchartedX pieces cannot be told apart from modern machined ones.
 
 ## 4. Reading
-- The UnchartedX vases fit fixed-axis turning and fine finishing. The Petrie jars fit hand-guided vertical working
-  and a separately drilled bore.
-- **These are different populations:** excavated and handled pieces against pieces bought privately and selected
+- The UnchartedX vases are consistent with fixed-axis turning and fine finishing (an inference; other methods that
+  give the same roundness were not tested). The strongest Petrie jars fit vertical working and a separately cut bore
+  (paper 2).
+- **The two groups differ in history:** excavated and handled pieces against pieces bought privately and selected
   for perfection. The difference could be:
   - date or workshop;
   - selection (the best pieces surviving, or being chosen by the private collectors);
@@ -94,8 +136,10 @@ Do the privately held vases and the excavated jars come from the same making tra
   jars measured here.
 
 ## 5. Caveats
-- Five objects, different scanners, no find records.
-- Petrie condition (burial, chips) adds error, but can't make a 1 mm offset bore or a handle-locked oval.
+- Five objects, unconfirmed scanners, no repeat captures, no native files, no find records.
+- No confidence intervals or significance tests; medians and ranges are descriptive.
+- Petrie condition (burial, chips) adds error. Chips are masked in paper 2 and cover under 3% on the strong jars;
+  we have not tested whether damage could make a 1 mm bore offset, though it seems unlikely.
 - The UnchartedX roundness is only an upper limit.
 
 ## 6. What would settle it
@@ -103,11 +147,14 @@ Do the privately held vases and the excavated jars come from the same making tra
 - Material or tool-mark study (out of scope for shape scans).
 - Precise vessels with secure excavation contexts, scanned the same way.
 
-Sources in the code repository: `analysis/vase1/`, `analysis/vase2/`, `analysis/comparison_npj.md`, `analysis/comparison_ArcSci.md`.
+Sources in the code repository: `analysis/paper3v3/`, `analysis/vase1/`, `analysis/vase2/`, `analysis/comparison_npj.md`, `analysis/comparison_ArcSci.md`.
 
 ## Version note
 Version 2 (Dec 2026): adds ArcSci (2025) and Qvist (2025 preface) on PV001, including the data-substitution
 allegation, and our independent check of the √6/2 radius ladder. No result of version 1 changes.
+Version 3 (draft, Dec 2026): title made a shape comparison; all groups re-measured on one set of defined measures
+(definitions table), with Vase-2 and Vase-3 on re-framed grids; Petrie split by scanner; ratios given per measure;
+upper-limit and small-sample caveats added; inferences labelled; a withdrawn claim of paper 4's earlier draft noted.
 
 ## References and data credits
 
