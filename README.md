@@ -5,14 +5,15 @@
 Every GitHub release is archived on Zenodo. Cite all versions as [doi:10.5281/zenodo.25421296](https://doi.org/10.5281/zenodo.25421296); v1.0.0 is [doi:10.5281/zenodo.25421297](https://doi.org/10.5281/zenodo.25421297).
 All records are in the [Verax Antiquity community](https://zenodo.org/communities/verax-antiquity).
 
-Code and results behind four papers (three preprints and one draft) by C. J. Tyrie (Verax Antiquity,
+Code and results behind three preprints by C. J. Tyrie (Verax Antiquity,
 ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)) on 3D scans of ancient
 Egyptian stone vessels:
 
 1. **Scanner limits** ([doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)): how much of a vessel's measured out-of-roundness the scanner and processing produce.
 2. **Petrie Museum vessels** ([doi:10.5281/zenodo.25420455](https://doi.org/10.5281/zenodo.25420455)): signs that they were worked vertically, with passes around the body, rather than turned on a lathe.
 3. **The vessels shown by UnchartedX** ([doi:10.5281/zenodo.25420458](https://doi.org/10.5281/zenodo.25420458)), compared with the Petrie vessels and with modern handmade, machined and replica vessels.
-4. **No Turing machine required** (draft, `papers/paper4_no_turing_machine.md`): simulated analogue machines (index plate and lap, batten and pantograph, cam discs, arc knobs) that reach the measured precision without a stored-program controller, with a full loss chain from settings to stone. Code in `analysis/machines/`, `analysis/wholeprofile/` and `analysis/analog/`.
+
+The machine designs and simulations that build on these measurements (paper 4) are in [vessel-machines](https://github.com/verax-antiquity/vessel-machines).
 
 The paper texts are in `papers/`. Build the PDFs with `papers/build.sh`, which needs pandoc and Playwright.
 
