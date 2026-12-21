@@ -2,7 +2,7 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 3, December 2026. Part 3 of 3; cites papers 1 and 2. [doi:10.5281/zenodo.25487635](https://doi.org/10.5281/zenodo.25487635) (all versions: [10.5281/zenodo.25420457](https://doi.org/10.5281/zenodo.25420457))*
+*Preprint, version 4 (draft), December 2026. Version 3: Part 3 of 3; cites papers 1 and 2. [doi:10.5281/zenodo.25487635](https://doi.org/10.5281/zenodo.25487635) (all versions: [10.5281/zenodo.25420457](https://doi.org/10.5281/zenodo.25420457))*
 
 > **Naming note.** "UnchartedX" is used here only as a label for the set of scans made public through Ben van Kerkwyk's UnchartedX channel. UnchartedX presented them, but did not scan them. Reported (not confirmed by us): the vases are privately owned, several from Adam Young's collection (Artifact Foundation). The 2023 granite vase was scanned by outside metrology specialists with a GOM ATOS structured-light scanner. We have not confirmed who scanned each vase, or with which scanner.
 
@@ -120,6 +120,26 @@ Vase-3 13 / 40 / 39; Vase-5 14 / 21 / 18. The later Revopoint Petrie pieces meas
   Roundness alone cannot date a vessel. What these measurements show is that, in roundness and surface, the
   UnchartedX pieces cannot be told apart from modern machined ones.
 
+### 3.5 A known modern forgery (new in version 4)
+Manchester Museum identifies its calcite bowl 11087 as a modern forgery. Scanned on a Revopoint (ScanCivilization,
+Manchester deposit), it is a shallow bowl 77 mm across and 32 mm high, too flat for the jar method, so it was
+measured with a method for flat objects: rim and inner wall classed by the way their surface faces, and fitted
+in height bands as above (`analysis/maceheads/flat_objects.py`, `flat_objects.txt`).
+
+| Calcite bowl 11087 (modern forgery) | µm |
+|---|---|
+| Rim oval / out-of-round | 130 / 148 |
+| Inner wall oval / out-of-round | 34 / 75 |
+| Inner wall centre vs rim centre | 160 |
+
+- It is the most precise of the ten flat Manchester objects measured the same way (the bowls and plates are 199 to
+  322 µm rim oval), but its rim is about ten times less round than the UnchartedX median (14 µm).
+- So a known modern fake is not, by that fact, machine-precise: this forger worked to a handmade-like level. Being
+  modern does not explain the UnchartedX precision by itself; a precise modern origin would need precise modern
+  methods, as for the machined vessels in 3.4.
+- One object, a shallow bowl rather than a jar, on a different scanner with no repeat capture: an illustration, not
+  a test.
+
 ## 4. Reading
 - The UnchartedX vases are consistent with fixed-axis turning and fine finishing (an inference; other methods that
   give the same roundness were not tested). The strongest Petrie jars fit vertical working and a separately cut bore
@@ -147,7 +167,7 @@ Vase-3 13 / 40 / 39; Vase-5 14 / 21 / 18. The later Revopoint Petrie pieces meas
 - Material or tool-mark study (out of scope for shape scans).
 - Precise vessels with secure excavation contexts, scanned the same way.
 
-Sources in the code repository: `analysis/paper3v3/`, `analysis/vase1/`, `analysis/vase2/`, `analysis/comparison_npj.md`, `analysis/comparison_ArcSci.md`.
+Sources in the code repository: `analysis/paper3v3/`, `analysis/maceheads/`, `analysis/vase1/`, `analysis/vase2/`, `analysis/comparison_npj.md`, `analysis/comparison_ArcSci.md`.
 
 ## Version note
 Version 2 (Dec 2026): adds ArcSci (2025) and Qvist (2025 preface) on PV001, including the data-substitution
@@ -155,6 +175,7 @@ allegation, and our independent check of the √6/2 radius ladder. No result of 
 Version 3 (Dec 2026): title made a shape comparison; all groups re-measured on one set of defined measures
 (definitions table), with Vase-2 and Vase-3 on re-framed grids; Petrie split by scanner; ratios given per measure;
 upper-limit and small-sample caveats added; inferences labelled; a withdrawn claim of paper 4's earlier draft noted.
+Version 4 (draft, Dec 2026): adds the Manchester Museum's known modern forgery, calcite bowl 11087 (3.5).
 
 ## References and data credits
 
@@ -177,6 +198,9 @@ upper-limit and small-sample caveats added; inferences labelled; a withdrawn cla
   https://www.youtube.com/@UnchartedX. Downloaded from the UnchartedX website (since replaced there by watermarked
   copies). Owners and scanning operators as in the naming note (see the naming note in the master write-up, section 2).
   Offered open for research use when downloaded; not redistributed with this work.
+- ScanCivilization (2026). Manchester: 3D scans of objects and vessels from Manchester Museum (Revopoint MetroX).
+  Zenodo. https://doi.org/10.5281/zenodo.24487873. CC BY 4.0. Objects: Manchester Museum, The University of
+  Manchester; 11087 identified by the museum as a modern forgery.
 - ScanCivilization (2026). Maximus Energy: 3D scans of ancient Egyptian stone vessels (ME1 to ME8). Zenodo.
   https://doi.org/10.5281/zenodo.24487877. CC BY 4.0.
 

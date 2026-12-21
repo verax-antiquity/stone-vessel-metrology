@@ -1,0 +1,27 @@
+Flat objects (maceheads, plates, shallow bowls): roundness and centring about a refined symmetry axis.
+Horizontal slicing fails on these: a shallow face cut at a slight tilt spreads over many radii. Instead each mesh
+face is classed by its normal, in cylindrical coordinates about the axis:
+  steep (|n_r| > |n_z|), facing out (n_r > 0): rim / outer wall      -> 'outer'
+  steep, facing in (n_r < 0): macehead hole or bowl inner wall          -> 'inner'
+  shallow (|n_z| >= |n_r|), facing up or down: top and bottom faces    -> 'top', 'bottom'
+Steep surfaces are binned by height (0.25 mm) and angle (5 deg; median radius per cell); for every height band
+with at least 60% of angles filled, r = R + a1 cos + b1 sin + a2 cos2 + b2 sin2 is fitted:
+  oval  amplitude of the 2-per-turn term (half its peak-to-peak), um      oor  rms after removing mean and centring, um
+Shallow faces are binned by radius (0.25 mm) and angle; z = Z + a1 cos + ... gives tilt (1-per-turn) and warp
+(2-per-turn amplitude), um.
+Axis: the deposit's +Z, then refined (up to 2 times, kept only if the steep surfaces get rounder) as the line
+through the inner band centres (maceheads, if the hole is captured) or the outer band centres.
+Per object: medians over bands. offset = inner vs outer centre at the same height (mm); hole line = rms scatter of
+inner centres about a straight line (um); taper = change of inner radius per mm of height.
+Scanner: Revopoint MetroX; reference ball 2.4 to 7.4 um oval (paper 1); no repeat captures.
+acc    kind                              | outer: n  R mm  oval  oor | inner: n  R mm  oval  oor  span taper | offset mm hole-line | top tilt warp | bottom tilt warp (um)
+1028   disc macehead                     |   70  17.1   191   163 |   25   7.8    43    39  21.0  0.198 |   0.46    23 |  1186   233 |    50    28  (axis 0.00 deg from Z)
+2436   disc macehead                     |   50  13.6   127   164 |   55   5.2    50    41  15.5  0.227 |   0.26   102 |   260   303 |   614     9  (axis 2.62 deg from Z)
+2788   disc macehead                     |   24  22.7   293   222 |   65   5.9    18    23  16.0 -0.064 |   2.11   437 |  2171   291 |  1753   196  (axis 4.55 deg from Z)
+2801   possible macehead                 |   92  27.7   148   288 |   42   6.5    44    57  10.2 -0.098 |      -   313 |  1452   198 |  1121    56  (axis 1.06 deg from Z)
+7254   pointed-oval macehead (one side)  |   77  30.1 13028  9884 |   27   8.1    48    43   6.5  0.215 |   2.19    82 |  1426  2291 |     -     -  (axis 4.19 deg from Z)
+1626   shallow bowl, hole in base        |  190  97.6   259   366 |  130  98.5   150   225  32.2  0.913 |   1.18   174 |  1124   102 |  2674   217  (axis 0.00 deg from Z)
+6775   plate                             |   57  88.0   322   283 |   59  85.2   214   229  14.5  0.754 |   0.90   360 |  1607   186 |  1223   231  (axis 0.00 deg from Z)
+11078  bowl                              |   98  51.6   239   224 |   67  37.2   157   138  25.5 -0.620 |   0.62   635 |  1331    92 |   582   167  (axis 0.00 deg from Z)
+11337  bowl                              |   79  43.3   199   175 |   51  39.4   101    82  12.5  0.424 |   0.35   221 |   831    70 |   390    53  (axis 0.00 deg from Z)
+11087  calcite bowl, modern forgery      |   92  36.0   130   148 |   74  32.0    34    75  18.2  0.510 |   0.16    61 |   221    46 |   171    48  (axis 0.00 deg from Z)
