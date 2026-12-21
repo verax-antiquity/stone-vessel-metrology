@@ -2,18 +2,18 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 1, December 2026. Part 1 of 3. [doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)*
+*Preprint, version 2 (draft), December 2026. Part 1 of 3. [doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)*
 
 ## Abstract
 Public structured-light scans of Egyptian stone vessels (Petrie Museum UCL on Keyence VL-500 and Revopoint
 MetroX; privately owned vases; the npj 2025 set) are being used to argue about manufacturing precision. We
 measure what these scans can resolve:
-- Reference balls come out 2 to 8 µm oval.
-- Large smooth shape features over about 100 µm repeat between independent captures to 10 to 30 µm.
+- Reference balls come out 3 to 8 µm oval on the Keyence (12.7 mm balls) and 2.4 to 7.4 µm on the Revopoint (25.4 mm ball). This checks the oval term only.
+- Between independent Keyence captures, oval size repeats to 10 to 30 µm and broad features such as the handle dip to 1 to 20 µm; whole-jar radius agrees only to 35 to 97 µm rms, and 5 to 10 mm hills and hollows only partly repeat.
 - Using the native Keyence project files, we show that out-of-round shape is already present in each raw
   turntable view, so it is not made by stitching.
-- An apparent bent axis is a single-view scanner effect: it is present in raw views, and points in random
-  directions between captures.
+- An apparent bent axis is a single-view scanner effect: it is present in raw views, is no larger than a
+  synthetic copy's, and its direction does not repeat between captures (four pairs).
 - Several features we first took as real are artefacts: fine "tool marks", chisel-like patches, axis drift,
   bends and mirror symmetry.
 
@@ -22,7 +22,7 @@ We give practical limits and a test sequence for anyone analysing these data.
 ## 1. Data
 | Set | Scanner | Objects | Repeats | Native files |
 |---|---|---|---|---|
-| Petrie-0525 | Keyence VL-500 | 20 predynastic jars, reference balls, 32 mm stand | 11 objects captured twice | part 3 (5 objects) |
+| Petrie-0525 | Keyence VL-500 | 20 Egyptian predynastic jars, reference balls, 32 mm stand | 11 objects captured twice | part 3 (5 objects) |
 | Petrie-1225 | Revopoint MetroX | 10 pieces, 25.4 mm reference ball | none | not used |
 | "UnchartedX" set (private owners; scanned by third parties) | structured light, reportedly GOM ATOS (about 20 µm class) | 5 vases | Vase-5 two processings | no |
 | npj 2025 (Maximus Energy) | not stated | ME1 to ME8 | | no |
@@ -37,12 +37,14 @@ We give practical limits and a test sequence for anyone analysing these data.
 - Native Keyence .vld2 project files: raw depth views, camera model and turntable transforms. Each raw view is
   registered to the fused mesh at sub-pixel level, and the raw-minus-fused residual is pooled round the object.
 
+**Definitions.** Each scan is aligned to a fitted axis and cut into horizontal slices (handles left out). In each slice the outer radius is sampled at 1440 angles and split into Fourier terms. *Oval* is twice the amplitude of the 2-per-turn term (peak-to-peak), after removing the off-centre (1-per-turn) term; the per-vessel value is the median over slices. *Out-of-round* is the peak-to-peak radius after removing the off-centre term only. *Whole-jar radius rms* is the rms difference of two aligned captures over all slices and angles after rotation matching. *Centre-line wander* is the peak-to-peak distance of the slice centres from a straight fitted axis. Repeat ranges are the range over the 11 repeat pairs (4 for the axis). Synthetic copies are perfect surfaces of revolution with each scan's own holes and scanner-like noise added (`analysis/findings_scanner_error.md`).
+
 ## 3. Results
 
 ### 3.1 Reference objects
-- Keyence 12 mm balls: oval 3 to 8 µm. The 32 mm stand: 1 to 14 µm.
+- Keyence 12.7 mm balls: oval 3 to 8 µm. The 32 mm turned stand the ball sits on (a second, larger reference): 1 to 14 µm.
 - Revopoint 25.4 mm ball: oval 2.4 to 7.4 µm, shape rms 0.8 µm.
-- A size-squared worst case at jar size stays well under 100 µm.
+- No larger reference object exists in these sets. If the scanner's oval grew with size squared from about 7.5 µm at 25 mm, it would be about 45 µm at 60 mm and 140 µm at 107 mm. The stand (2.5× the ball) shows no such growth, and the Petrie jars at those sizes measure 52 to 616 µm, 3 to 7 times more than even this worst case (`analysis/damage/findings_scale.md`).
 
 ### 3.2 Repeat captures (Keyence)
 - Whole-jar radius agrees to 35 to 97 µm rms.
@@ -59,19 +61,19 @@ We give practical limits and a test sequence for anyone analysing these data.
 
 ### 3.4 The bent axis is a scanner effect
 - The centre line wanders 20 to 70 µm on Keyence jars, against a 0 to 46 µm method floor.
-- Repeat captures point the bow in random directions (match +0.16, -0.25, -0.90, +0.22).
+- The bow's direction does not repeat between captures: the four repeat pairs give direction matches (cosine of the angle between bows) of +0.16, -0.25, -0.90 and +0.22, where +1 would be the same direction. Four pairs is a small sample.
 - The raw views carry the same bow as the fused mesh (difference 4 to 38 µm), so stitching didn't make it.
-- **Conclusion:** axis straightness below about 70 µm can't be measured on these scans.
+- **Conclusion:** the measured wander (20 to 70 µm) is no more than 1.5 times the synthetic floor and does not repeat, so on these scans a bend smaller than about 70 µm (the largest seen) cannot be told from the scanner's own.
 
 ### 3.5 Things that looked real and weren't
 - **Fine "tool marks" and chisel-like patches:** rendering and noise. They don't repeat.
-- **Axis drift of 1 to 4 mm** on UnchartedX vases: a tilted-axis fitting error. Dial gauges on the real vases agree there is no wobble.
+- **Axis drift of 1 to 4 mm** on UnchartedX vases: a tilted-axis fitting error. Owners' dial-gauge checks of the real vases were reported to show no wobble (secondary report; we have no gauge data).
 - **Bends:** see 3.4.
 - **Mirror symmetry in a residual map:** came from rotation matching that allowed a flip.
-- **Large ovals on Vase-2 and Vase-3:** axis-fit failures. The values are 18 to 48 µm once the scans are properly framed.
+- **Large ovals on Vase-2 and Vase-3** (312 to 1375 µm): failures of the standard axis set-up on these squat vases. Measured in a correct frame (Vase-2 in its own aligned scan frame, Vase-3 with the bowl set-up), the ovals are 18 to 48 µm (median 26) and 9 µm. Any grid made with the failed axis, including later re-uses of it, should not be used for these two vases.
 
 ### 3.6 Method checks
-- Fake bores with known offsets of 0.1 to 1 mm are recovered exactly by the wall-thickness method.
+- Fake bores with known offsets of 0.1, 0.25, 0.5 and 1 mm are recovered to within 3 µm by the wall-thickness method (`analysis/machine/fake_bore.txt`).
 - An outside oval does not leak into the offset.
 - Very large meshes can be shrunk (33 M to 2 M triangles) and stay within 0.5 to 1.6 µm median.
 
@@ -84,10 +86,11 @@ We give practical limits and a test sequence for anyone analysing these data.
 ## 4. Practical limits (summary table)
 | Quantity | Trust above | Notes |
 |---|---|---|
-| Oval, off-centre, handle-locked shape | about 40 µm | repeat to 10 to 30 µm |
+| Oval: scanner error at jar size | up to 6 to 15 µm | best machined vessels and reference balls (3.1, 3.7) |
+| Oval, off-centre, handle-locked shape: a real difference between captures or vessels | about 40 µm | single-capture oval sizes repeat to 10 to 30 µm, so smaller differences are not significant |
 | Local 5 to 10 mm lumps | about 100 µm | half doesn't repeat |
-| Fine marks, ripple | not usable | below 50 µm, view-step artefacts |
-| Axis straightness | not usable below about 70 µm | single-view scanner effect |
+| Fine marks, ripple (6 to 45° periods) | not usable | up to at least 60 µm, view-step artefacts |
+| Axis straightness | not usable below about 70 µm | largest wander seen; no more than the synthetic floor |
 | Bore offset (wall map) | about 0.1 mm | validated on fakes |
 
 ## 5. Recommended test sequence
@@ -98,7 +101,9 @@ We give practical limits and a test sequence for anyone analysing these data.
 5. Treat anything below the limits in section 4 as unmeasured.
 
 ## 6. Caveats
-- Only part 3 of the native Keyence files was examined.
+- Only part 3 of the native Keyence files (5 objects) was examined; they were the ones available, not a chosen subset.
+- Ranges are given without confidence intervals; with 11 repeat pairs (4 for the axis) they are indications, not tight limits.
+- No jar-size calibrated artefact (such as a CMM-measured cylinder) was scanned; the jar-size floor rests on the stand, the machined vessels and the worst-case scaling.
 - There are no Revopoint repeat captures.
 - Who scanned each "UnchartedX" vase, and with which scanner, is only known from secondary reports.
 
@@ -144,3 +149,6 @@ Sources in the code repository: `analysis/findings_scanner_error.md`, `analysis/
 - vld2-reader 0.1.0 (ours), https://pypi.org/project/vld2-reader/, for the native Keyence .vld2 files.
 - Analysis code, saved results and notes: C. J. Tyrie (2026), *stone-vessel-metrology*, Verax Antiquity, https://github.com/verax-antiquity/stone-vessel-metrology (MIT licence).
   Paths in `code font` below refer to that repository.
+
+## Version note
+Version 2 (draft): abstract made measure-specific (reference balls by scanner; oval, broad-feature and whole-radius repeatability separately); definitions added; worst-case size scaling given in numbers; axis bound explained; dial-gauge report marked as secondary; fake-bore recovery quantified; summary table split into scanner error and significant difference for the oval; caveats on sample size and calibration added; failed-axis grids for Vase-2 and Vase-3 flagged. Prompted by an outside review.
