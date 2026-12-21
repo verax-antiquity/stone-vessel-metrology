@@ -1,0 +1,31 @@
+Easy programming with marks closer where the outline bends (no fitting).
+Vase-5  12 discs: rms  573.7 um, max  1233 um
+Vase-5  16 discs: rms  368.2 um, max   870 um
+Vase-5  24 discs: rms  211.7 um, max   753 um
+Vase-5  32 discs: rms  160.2 um, max   609 um
+Vase-5  48 discs: rms   95.7 um, max   289 um
+
+Vase-3  12 discs: rms  848.3 um, max  3610 um
+Vase-3  16 discs: rms  518.0 um, max  2745 um
+Vase-3  24 discs: rms  310.8 um, max  1483 um
+Vase-3  32 discs: rms  233.6 um, max   828 um
+Vase-3  48 discs: rms  181.9 um, max   495 um
+
+Vase-2  12 discs: rms 1329.7 um, max  3202 um
+Vase-2  16 discs: rms  938.9 um, max  2228 um
+Vase-2  24 discs: rms  433.6 um, max  1648 um
+Vase-2  32 discs: rms  273.3 um, max  1107 um
+Vase-2  48 discs: rms  147.0 um, max   378 um
+
+Vase-1  12 discs: rms 1051.4 um, max  2300 um
+Vase-1  16 discs: rms  862.6 um, max  2351 um
+Vase-1  24 discs: rms  460.1 um, max  1181 um
+Vase-1  32 discs: rms  269.8 um, max   625 um
+Vase-1  48 discs: rms  156.9 um, max   427 um
+
+Vase    12 discs: rms 1418.2 um, max  2224 um
+Vase    16 discs: rms  824.3 um, max  1661 um
+Vase    24 discs: rms  404.1 um, max  1062 um
+Vase    32 discs: rms  268.8 um, max  1173 um
+Vase    48 discs: rms  155.5 um, max  1208 um
+

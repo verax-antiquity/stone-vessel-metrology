@@ -1,0 +1,5 @@
+Two-axis cam summing, whole PV001 outline incl. lip (master = arc length).
+ 8 inputs per axis (16 total): rms   53.3 um, max   245 | foot+body 52, neck 15, lip 73
+12 inputs per axis (24 total): rms   18.8 um, max    52 | foot+body 20, neck 12, lip 19
+16 inputs per axis (32 total): rms   18.2 um, max   156 | foot+body 19, neck 11, lip 16
+20 inputs per axis (40 total): rms   16.6 um, max   131 | foot+body 18, neck 13, lip 11

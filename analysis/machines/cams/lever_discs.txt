@@ -1,0 +1,5 @@
+Lever-ratio trick (tilted slides + sloped fulcrum guide), whole outline body + lip.
+tilted + sloped lever    6 discs: rms   31.3 um, max   162 um
+tilted + sloped lever    8 discs: rms   27.7 um, max   217 um
+tilted + sloped lever   10 discs: rms   19.2 um, max   143 um
+tilted + sloped lever   12 discs: rms   14.3 um, max    71 um

@@ -1,0 +1,3 @@
+Height axis = steady ramp + N cam steps (radius axis: 12 inputs from two_axis_fit).
+N= 8: rise 0.974 mm per mm of master; rms  24.1 um, max   129 um; largest step 17.5 mm
+N=12: rise 0.816 mm per mm of master; rms  18.0 um, max    62 um; largest step 9.2 mm

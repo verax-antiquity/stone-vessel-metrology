@@ -1,0 +1,25 @@
+   Vase      39.7 /   132
+   Vase-1   436.6 /  1078
+   Vase-2    24.1 /   130
+   Vase-3    25.0 /   106
+   Vase-5    17.7 /   156
+   Vase    shared  109.2/  326   leave-one-out  147.0/  655   plain series  402.7/  961
+   Vase-1  shared 41835.0/73479   leave-one-out  538.3/ 1476   plain series  738.1/ 2336
+   Vase-2  shared  373.8/  857   leave-one-out  224.1/  529   plain series  681.7/ 1290
+   Vase-3  shared  226.6/  510   leave-one-out  202.1/  515   plain series  977.7/ 1832
+   Vase-5  shared  102.1/  257   leave-one-out  121.7/  322   plain series  161.1/  408
+   Vase    shared  317.6/ 2408   leave-one-out  431.4/ 2382   plain series  412.8/ 1195
+   Vase-1  shared 38083.7/67010   leave-one-out 34309.6/62777   plain series 7627.9/21230
+   Vase-2  shared  233.1/  558   leave-one-out  293.3/  699   plain series 2160.7/ 4759
+   Vase-3  shared   86.4/  258   leave-one-out   94.0/  294   plain series   78.8/  233
+   Vase-5  shared  191.2/  572   leave-one-out  198.6/  591   plain series  145.9/  397
+   Vase    shared   96.1/  255   leave-one-out   89.8/  237   plain series  271.5/  577
+   Vase-1  shared 43722.2/75258   leave-one-out 44015.5/75921   plain series  478.6/ 1158
+   Vase-2  shared   72.2/  173   leave-one-out   64.9/  267   plain series  307.4/  702
+   Vase-3  shared   38.2/  240   leave-one-out   62.3/  274   plain series  129.6/  300
+   Vase-5  shared  247.4/  576   leave-one-out  198.6/  591   plain series  116.2/  300
+   Vase    shared  166.6/  646   leave-one-out  117.5/  285   plain series  985.9/ 3401
+   Vase-1  shared  519.6/ 1460   leave-one-out 38628.9/68021   plain series  471.7/ 1147
+   Vase-2  shared   38.2/  134   leave-one-out   36.2/  156   plain series  209.4/  428
+   Vase-3  shared   28.9/  104   leave-one-out   41.4/  184   plain series   45.5/  111
+   Vase-5  shared  191.3/  504   leave-one-out  254.9/  598   plain series   47.4/  174

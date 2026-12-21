@@ -1,0 +1,5 @@
+Handle lanes: handle spans master 70.3-101.3 mm; peak extra radius 9.62 mm.
+N= 6 handle discs: rms  38.3 um, max   104 um on the handle; off-handle leftover   43 um; largest 12.4 mm
+N= 8 handle discs: rms  21.8 um, max    66 um on the handle; off-handle leftover   34 um; largest 12.1 mm
+N=10 handle discs: rms  14.3 um, max    37 um on the handle; off-handle leftover   23 um; largest 4.1 mm
+N=12 handle discs: rms  11.2 um, max    36 um on the handle; off-handle leftover   23 um; largest 4.5 mm

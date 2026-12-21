@@ -1,0 +1,4 @@
+Vase-5 handle: stands out between z 68.2 and 125.1 mm, up to 7.85 mm beyond the body cut.
+4 H discs: rms  84.1 um, max   369 um over the handle band
+6 H discs: rms  40.0 um, max   200 um over the handle band
+8 H discs: rms  23.9 um, max    68 um over the handle band

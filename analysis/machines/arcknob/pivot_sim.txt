@@ -1,0 +1,5 @@
+P6b fixed-pivot arc-knob machine (4:1 board). Jar error rms/max um; errors on board pivots and arm lengths, mean of 10 builds.
+Vase    10 arms, hand-over 0.0 mm on the jar | board sd 0 mm: 68/353 | board sd 0.05 mm: 70/354 | board sd 0.1 mm: 77/360 | board sd 0.2 mm: 97/389
+Vase-2  8 arms, hand-over 0.0 mm on the jar | board sd 0 mm: 48/170 | board sd 0.05 mm: 51/186 | board sd 0.1 mm: 60/202 | board sd 0.2 mm: 84/241
+Vase-3  8 arms, hand-over 0.0 mm on the jar | board sd 0 mm: 58/259 | board sd 0.05 mm: 61/261 | board sd 0.1 mm: 68/264 | board sd 0.2 mm: 90/282
+Vase-5  8 arms, hand-over 0.2 mm on the jar | board sd 0 mm: 24/155 | board sd 0.05 mm: 29/162 | board sd 0.1 mm: 41/173 | board sd 0.2 mm: 70/211

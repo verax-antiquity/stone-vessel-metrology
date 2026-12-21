@@ -1,0 +1,65 @@
+== Vase
+   3 arcs: sharp  751.8/ 4127 (6 knobs) | 1 blend  514.6/ 2488 (7 knobs) | blend/join  459.9/ 2636 (8 knobs)
+   4 arcs: sharp  347.4/ 1871 (8 knobs) | 1 blend  204.8/ 1116 (9 knobs) | blend/join  197.9/ 1068 (11 knobs)
+   5 arcs: sharp  524.7/ 2132 (10 knobs) | 1 blend  187.3/ 1087 (11 knobs) | blend/join  179.1/ 1067 (14 knobs)
+   6 arcs: sharp  333.1/ 1797 (12 knobs) | 1 blend  158.2/ 1125 (13 knobs) | blend/join  157.8/ 1150 (17 knobs)
+   8 arcs: sharp  445.9/ 2349 (16 knobs) | 1 blend  120.0/  313 (17 knobs) | blend/join  113.2/  328 (23 knobs)
+  10 arcs: sharp  159.8/  633 (20 knobs) | 1 blend   57.2/  285 (21 knobs) | blend/join   39.2/  270 (29 knobs)
+  batten  4 points + 2 end slopes (10 knobs):  842.0/ 4340
+  batten  5 points + 2 end slopes (12 knobs):  718.2/ 4232
+  batten  6 points + 2 end slopes (14 knobs):  713.3/ 4257
+  batten  8 points + 2 end slopes (18 knobs):  726.0/ 4219
+  batten 10 points + 2 end slopes (22 knobs):  136.1/  514
+  batten 12 points + 2 end slopes (26 knobs):  102.0/  404
+== Vase-1
+   3 arcs: sharp 1133.5/ 4180 (6 knobs) | 1 blend  821.9/ 3538 (7 knobs) | blend/join  821.4/ 3553 (8 knobs)
+   4 arcs: sharp  816.9/ 3425 (8 knobs) | 1 blend  652.2/ 1869 (9 knobs) | blend/join  650.8/ 1869 (11 knobs)
+   5 arcs: sharp  777.7/ 1803 (10 knobs) | 1 blend  636.6/ 1870 (11 knobs) | blend/join  635.7/ 1870 (14 knobs)
+   6 arcs: sharp  781.8/ 2048 (12 knobs) | 1 blend  597.1/ 1863 (13 knobs) | blend/join  591.3/ 1864 (17 knobs)
+   8 arcs: sharp  687.6/ 1859 (16 knobs) | 1 blend  555.5/ 1885 (17 knobs) | blend/join  553.0/ 1884 (23 knobs)
+  10 arcs: sharp  579.3/ 1920 (20 knobs) | 1 blend  501.7/ 1189 (21 knobs) | blend/join  497.3/ 1190 (29 knobs)
+  batten  4 points + 2 end slopes (10 knobs):  891.2/ 2617
+  batten  5 points + 2 end slopes (12 knobs):  840.5/ 2247
+  batten  6 points + 2 end slopes (14 knobs):  708.1/ 1960
+  batten  8 points + 2 end slopes (18 knobs):  588.1/ 1748
+  batten 10 points + 2 end slopes (22 knobs):  540.6/ 1310
+  batten 12 points + 2 end slopes (26 knobs):  448.8/ 1273
+== Vase-2
+   3 arcs: sharp  812.3/ 2889 (6 knobs) | 1 blend  805.5/ 2936 (7 knobs) | blend/join  571.7/ 2749 (8 knobs)
+   4 arcs: sharp  557.5/ 2741 (8 knobs) | 1 blend  336.5/ 1631 (9 knobs) | blend/join  552.1/ 2662 (11 knobs)
+   5 arcs: sharp  556.4/ 2650 (10 knobs) | 1 blend  523.9/ 2626 (11 knobs) | blend/join  242.1/  588 (14 knobs)
+   6 arcs: sharp  647.1/ 2245 (12 knobs) | 1 blend  243.3/  712 (13 knobs) | blend/join  242.3/  587 (17 knobs)
+   8 arcs: sharp  561.1/ 2644 (16 knobs) | 1 blend   44.2/  194 (17 knobs) | blend/join   40.2/  224 (23 knobs)
+  10 arcs: sharp  139.2/  630 (20 knobs) | 1 blend   30.7/  129 (21 knobs) | blend/join   30.8/  130 (29 knobs)
+  batten  4 points + 2 end slopes (10 knobs): 1117.5/ 3130
+  batten  5 points + 2 end slopes (12 knobs):  576.5/ 2967
+  batten  6 points + 2 end slopes (14 knobs):  358.3/ 1460
+  batten  8 points + 2 end slopes (18 knobs):  210.3/ 1598
+  batten 10 points + 2 end slopes (22 knobs):  161.5/ 1250
+  batten 12 points + 2 end slopes (26 knobs):  161.6/ 1743
+== Vase-3
+   3 arcs: sharp  930.3/ 4246 (6 knobs) | 1 blend  539.4/ 1649 (7 knobs) | blend/join  464.2/ 1580 (8 knobs)
+   4 arcs: sharp  320.7/ 1406 (8 knobs) | 1 blend  246.0/ 1433 (9 knobs) | blend/join  226.8/ 1417 (11 knobs)
+   5 arcs: sharp  257.2/ 1310 (10 knobs) | 1 blend  102.4/  738 (11 knobs) | blend/join  221.0/ 1414 (14 knobs)
+   6 arcs: sharp  247.0/ 1392 (12 knobs) | 1 blend  127.7/  841 (13 knobs) | blend/join  168.6/ 1286 (17 knobs)
+   8 arcs: sharp  224.2/ 1431 (16 knobs) | 1 blend   52.7/  190 (17 knobs) | blend/join   37.8/  145 (23 knobs)
+  10 arcs: sharp  209.2/  922 (20 knobs) | 1 blend   31.9/  112 (21 knobs) | blend/join   23.6/   87 (29 knobs)
+  batten  4 points + 2 end slopes (10 knobs):  644.8/ 2136
+  batten  5 points + 2 end slopes (12 knobs):  618.7/ 2325
+  batten  6 points + 2 end slopes (14 knobs):  511.7/ 1848
+  batten  8 points + 2 end slopes (18 knobs):  133.3/  996
+  batten 10 points + 2 end slopes (22 knobs):   88.4/ 1022
+  batten 12 points + 2 end slopes (26 knobs):   83.8/ 1104
+== Vase-5
+   3 arcs: sharp  200.3/ 1067 (6 knobs) | 1 blend  133.7/  771 (7 knobs) | blend/join  117.4/  618 (8 knobs)
+   4 arcs: sharp  301.1/ 1499 (8 knobs) | 1 blend   69.1/  592 (9 knobs) | blend/join   68.5/  590 (11 knobs)
+   5 arcs: sharp  120.9/  622 (10 knobs) | 1 blend   43.1/  240 (11 knobs) | blend/join   44.1/  253 (14 knobs)
+   6 arcs: sharp   81.8/  557 (12 knobs) | 1 blend   30.1/  148 (13 knobs) | blend/join   30.0/  144 (17 knobs)
+   8 arcs: sharp   32.9/  103 (16 knobs) | 1 blend   23.6/  150 (17 knobs) | blend/join   19.5/  145 (23 knobs)
+  10 arcs: sharp   55.2/  330 (20 knobs) | 1 blend   19.2/  146 (21 knobs) | blend/join   18.3/  145 (29 knobs)
+  batten  4 points + 2 end slopes (10 knobs):  249.2/ 1308
+  batten  5 points + 2 end slopes (12 knobs):  184.3/  896
+  batten  6 points + 2 end slopes (14 knobs):   65.4/  208
+  batten  8 points + 2 end slopes (18 knobs):   42.4/  130
+  batten 10 points + 2 end slopes (22 knobs):   26.0/  118
+  batten 12 points + 2 end slopes (26 knobs):   22.1/   91

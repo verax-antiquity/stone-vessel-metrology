@@ -1,0 +1,24 @@
+Vase: outline length 136.0 mm, 681 points
+Share of the outline that is straight (radius > 500 mm): 5%
+K= 4 arcs (12 settings): rms 200.1 um  (rim 495, neck 121, body 105, foot 170) | joints: gap median  782 um, kink median 16.8 deg, max 37.5
+K= 6 arcs (18 settings): rms  86.6 um  (rim 108, neck 78, body 76, foot 133) | joints: gap median  416 um, kink median 16.7 deg, max 84.8
+K= 8 arcs (24 settings): rms  42.0 um  (rim 63, neck 43, body 15, foot 99) | joints: gap median  163 um, kink median 15.6 deg, max 70.0
+K=10 arcs (30 settings): rms  23.3 um  (rim 33, neck 38, body 13, foot 26) | joints: gap median   98 um, kink median  5.7 deg, max 60.3
+K=12 arcs (36 settings): rms  12.3 um  (rim 21, neck 8, body 7, foot 26) | joints: gap median   51 um, kink median  1.7 deg, max 42.8
+K=14 arcs (42 settings): rms   7.8 um  (rim 9, neck 8, body 7, foot 11) | joints: gap median   30 um, kink median  2.6 deg, max 32.2
+K=16 arcs (48 settings): rms   6.5 um  (rim 9, neck 8, body 4, foot 11) | joints: gap median   22 um, kink median  1.5 deg, max 32.2
+K=20 arcs (60 settings): rms   5.4 um  (rim 10, neck 4, body 3, foot 11) | joints: gap median   16 um, kink median  0.9 deg, max 32.2
+
+Settings for 12 arcs (from the foot to the rim): radius, pivot (r, z), height range, mm
+   R     3.26   pivot (   18.17,  -118.72)   z  -120.1 to  -117.4
+   R     7.67   pivot (   28.63,  -119.27)   z  -117.2 to  -114.2
+   R   128.38   pivot (  -79.21,   -36.21)   z  -114.0 to   -94.9
+   R    66.12   pivot (  -23.80,   -64.55)   z   -94.7 to   -73.2
+   R    64.56   pivot (  -22.09,   -63.56)   z   -73.0 to   -56.5
+   R   137.89   pivot (  -95.04,   -70.74)   z   -56.3 to   -36.4
+   R   121.67   pivot (  -76.96,   -74.77)   z   -36.2 to   -15.6
+   R    84.76   pivot (  102.90,    26.64)   z   -15.4 to    -8.6
+   R     1.43   pivot (   27.07,    -7.76)   z    -8.4 to    -6.5
+   R    10.87   pivot (   22.87,     3.80)   z    -6.4 to    -4.4
+   R     1.99   pivot (   28.76,    -2.73)   z    -4.3 to    -1.3
+   R    51.35   pivot (   24.98,   -52.36)   z    -1.3 to    -1.0

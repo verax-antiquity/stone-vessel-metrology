@@ -1,0 +1,20 @@
+Batten physics (pegs placed on the scan outline, more where it bends).
+
+(1) Real strip (elastica, sliding through pegs) vs ideal spline, rms/max um:
+  Vase    30 pegs: strip 18/88, spline 18/87 | 40 pegs: strip 9/43, spline 8/41
+  Vase-2  30 pegs: strip 33/152, spline 32/150 | 40 pegs: strip 19/135, spline 19/136
+  Vase-3  30 pegs: strip 25/93, spline 28/115 | 40 pegs: strip 19/106, spline 19/109
+  Vase-5  30 pegs: strip 40/224, spline 38/206 | 40 pegs: strip 26/118, spline 25/113
+  Vase-1  30 pegs: strip 132/512, spline 126/507 | 40 pegs: strip 57/212, spline 54/211
+
+(2) Peg placement error (40 pegs, strip), rms/max um, mean of 5 trials; full size and on a 4:1 pantograph (error / 4):
+  Vase    sd 20 um: 22/62 | sd 50 um: 54/151 | sd 100 um: 93/269   (pantograph: peg sd x4 for the same tool error)
+  Vase-5  sd 20 um: 32/142 | sd 50 um: 59/185 | sd 100 um: 100/278   (pantograph: peg sd x4 for the same tool error)
+  Vase-3  sd 20 um: 26/102 | sd 50 um: 54/149 | sd 100 um: 97/250   (pantograph: peg sd x4 for the same tool error)
+
+(3) Tightest bends and strip thickness (elastic limit: bronze 0.3%, seasoned wood 0.8%):
+  Vase    tightest radius  0.93 mm (z -1.7); max strip thickness: full size bronze 6 um, wood 15 um; 4:1 pantograph bronze 22 um, wood 59 um
+  Vase-1  tightest radius  0.95 mm (z 122.1); max strip thickness: full size bronze 6 um, wood 15 um; 4:1 pantograph bronze 23 um, wood 61 um
+  Vase-2  tightest radius  0.77 mm (z 73.8); max strip thickness: full size bronze 5 um, wood 12 um; 4:1 pantograph bronze 18 um, wood 49 um
+  Vase-3  tightest radius  0.49 mm (z 75.0); max strip thickness: full size bronze 3 um, wood 8 um; 4:1 pantograph bronze 12 um, wood 31 um
+  Vase-5  tightest radius  0.80 mm (z 125.8); max strip thickness: full size bronze 5 um, wood 13 um; 4:1 pantograph bronze 19 um, wood 51 um

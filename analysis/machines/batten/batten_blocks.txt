@@ -1,0 +1,8 @@
+Batten + corner blocks. Strip limit Rmin = tightest radius the strip may take (full-size mm). Pegs every 4 mm.
+Rmin 15 mm ~ 1 mm wood or 0.36 mm bronze strip on a 4:1 pantograph; 40 mm ~ 2.6 mm wood.
+
+Vase    Rmin  5:   20/ 161 um, 4 blocks | Rmin 10:   32/ 214 um, 4 blocks | Rmin 15:   54/ 328 um, 4 blocks | Rmin 25:   63/ 363 um, 5 blocks | Rmin 40:   69/ 394 um, 7 blocks
+Vase-1  Rmin  5:   40/ 120 um, 5 blocks | Rmin 10:   41/ 149 um, 25 blocks | Rmin 15:   29/ 161 um, 40 blocks | Rmin 25:   28/ 167 um, 51 blocks | Rmin 40:   29/ 172 um, 52 blocks
+Vase-2  Rmin  5:   22/ 120 um, 4 blocks | Rmin 10:   28/ 185 um, 6 blocks | Rmin 15:   37/ 287 um, 9 blocks | Rmin 25:   42/ 333 um, 31 blocks | Rmin 40:   43/ 356 um, 42 blocks
+Vase-3  Rmin  5:   27/ 125 um, 2 blocks | Rmin 10:   48/ 308 um, 6 blocks | Rmin 15:   41/ 325 um, 19 blocks | Rmin 25:   41/ 336 um, 39 blocks | Rmin 40:   71/ 388 um, 44 blocks
+Vase-5  Rmin  5:   30/ 188 um, 2 blocks | Rmin 10:   23/ 153 um, 3 blocks | Rmin 15:   20/  77 um, 13 blocks | Rmin 25:   21/  94 um, 32 blocks | Rmin 40:   18/  94 um, 60 blocks

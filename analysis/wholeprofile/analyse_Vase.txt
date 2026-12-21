@@ -1,0 +1,18 @@
+1. 31 outlines >= 40 deg from the handles, each fitted to a common outline (shift + tilt). Shape left, rms um:
+   rim   median    13   90%    17
+   neck  median    14   90%    21
+   body  median    15   90%    20
+   foot  median    60   90%   146
+   tilt per outline (deg): median |tilt| 1.17; share explained by one axis tilt (a once-per-turn pattern): 0.96
+2. Tightest concave curves (a round tool tip must be smaller than these):
+   z   -7.3 mm, r  25.7 mm: concave radius  0.32 mm
+   z -116.8 mm, r  21.4 mm: concave radius  0.88 mm
+3. Tool tip radius -> material a tracer cannot remove (worst place, um):
+   rho 0.5 mm: worst     50 um at z -8.1 r 25.7; area left 0.01 mm2
+   rho 1.0 mm: worst     50 um at z -118.1 r 21.3; area left 0.01 mm2
+   rho 2.0 mm: worst    250 um at z -7.2 r 26.0; area left 0.40 mm2
+   rho 3.0 mm: worst    632 um at z -7.4 r 26.4; area left 1.44 mm2
+   rho 5.0 mm: worst   1354 um at z -7.8 r 27.0; area left 4.86 mm2
+4. Outline through a handle: the handle stands out between z -47.7 and -30.3 mm (up to 9.3 mm).
+   Outside the handle band it matches the body outline to, rms um: rim 26, neck 20, body 25, foot 259
+   Handle angles (outline stands out > 5 mm): [5, 10, 15, 20, 25, 180, 185, 190, 195, 200, 205]

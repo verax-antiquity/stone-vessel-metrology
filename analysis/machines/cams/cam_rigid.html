@@ -1,0 +1,72 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Cam-summing machine, rigid version — PV001</title>
+<style>body{margin:0;font-family:system-ui,Segoe UI,sans-serif;background:#fbfaf7;color:#222}h1{font-size:20px;margin:14px 20px 2px}
+p.s{margin:0 20px 6px;color:#555;font-size:13px;max-width:1360px}#ctl{padding:6px 20px;font-size:13px}canvas{display:block;margin:0 20px;background:#fff;border:1px solid #ddd;border-radius:6px}
+#info{font-family:ui-monospace,monospace;font-size:13px;padding:6px 20px}</style></head><body>
+<h1>Cam-summing machine, rigid version — rack timing + stacked slides (no cord)</h1>
+<p class="s"><b>Timing:</b> the carriage is the master clock. Each disc has a small gear; beside the track, in that disc's own lane, a short rack strip is fixed at its height window. Each strip is half its gear's circumference (so the gears differ in size: a long window needs a big gear), and passing it turns the disc exactly half a turn; a detent holds it at both ends. <b>Summing:</b> eight slides are stacked like a compound slide. Each disc rides on the slide below and pushes the slide above (a subtracting disc is just set 180° round, so it starts fully out and falls back as it turns); a weight takes up the play. The top slide carries the tool, so the tool moves by the sum of all eight. Tolerances that keep it at ~24 µm: rack start within 0.05 mm, detents within 1–2°, disc offsets within 10 µm.</p>
+<div id="ctl"><button id="pp">Pause</button> <button id="rs">Restart</button> speed <input id="sp" type="range" min="0.2" max="3" step="0.1" value="1"></div>
+<canvas id="c" width="1350" height="720"></canvas><div id="info"></div>
+<script>
+const D = {"r0": 21.29501632868808, "ins": [{"a": 9.404030905167879, "z0": -118.05086885654265, "w": 21.436146167824454}, {"a": 1.6334847029305997, "z0": -117.76756256751851, "w": 7.580865588603186}, {"a": 5.661769015946458, "z0": -103.13778066684641, "w": 17.45740927179596}, {"a": 3.1277157705074194, "z0": -91.67669567929131, "w": 27.08135695680449}, {"a": 1.3394949165988659, "z0": -90.49888013965244, "w": 11.717483130483693}, {"a": -4.413418073023434, "z0": -63.77286831364926, "w": 39.8099077744798}, {"a": -0.5183082962368292, "z0": -47.55873919926558, "w": 17.88823160552383}, {"a": -16.613657770065302, "z0": -39.853915435093604, "w": 49.08243746473286}], "ol": [[21.152, -120.086], [21.267, -119.702], [21.384, -119.32], [21.462, -118.931], [21.39, -118.538], [21.308, -118.146], [21.249, -117.751], [21.247, -117.352], [21.314, -116.958], [21.424, -116.574], [21.572, -116.202], [21.752, -115.845], [21.957, -115.501], [22.175, -115.166], [22.396, -114.833], [22.617, -114.499], [22.838, -114.166], [23.06, -113.833], [23.288, -113.505], [23.528, -113.184], [23.771, -112.867], [24.013, -112.548], [24.25, -112.226], [24.485, -111.902], [24.718, -111.577], [24.949, -111.251], [25.179, -110.923], [25.409, -110.596], [25.64, -110.269], [25.87, -109.942], [26.1, -109.615], [26.328, -109.287], [26.553, -108.955], [26.775, -108.623], [26.999, -108.292], [27.228, -107.964], [27.456, -107.635], [27.681, -107.304], [27.904, -106.972], [28.127, -106.64], [28.347, -106.306], [28.565, -105.971], [28.781, -105.634], [28.996, -105.297], [29.208, -104.958], [29.421, -104.619], [29.636, -104.281], [29.848, -103.942], [30.06, -103.603], [30.27, -103.263], [30.479, -102.922], [30.686, -102.58], [30.888, -102.234], [31.09, -101.889], [31.293, -101.544], [31.5, -101.202], [31.704, -100.858], [31.903, -100.511], [32.1, -100.163], [32.297, -99.815], [32.493, -99.466], [32.691, -99.119], [32.894, -98.774], [33.096, -98.429], [33.292, -98.08], [33.482, -97.728], [33.668, -97.374], [33.853, -97.019], [34.037, -96.664], [34.221, -96.309], [34.408, -95.955], [34.595, -95.602], [34.778, -95.246], [34.958, -94.889], [35.134, -94.53], [35.312, -94.171], [35.489, -93.813], [35.665, -93.453], [35.836, -93.092], [36.006, -92.73], [36.174, -92.367], [36.341, -92.003], [36.507, -91.64], [36.671, -91.275], [36.832, -90.908], [36.991, -90.541], [37.147, -90.173], [37.301, -89.804], [37.453, -89.434], [37.601, -89.062], [37.747, -88.69], [37.891, -88.317], [38.034, -87.943], [38.175, -87.569], [38.315, -87.194], [38.452, -86.818], [38.586, -86.441], [38.719, -86.064], [38.85, -85.686], [38.978, -85.307], [39.103, -84.927], [39.226, -84.547], [39.345, -84.165], [39.462, -83.782], [39.577, -83.399], [39.689, -83.015], [39.799, -82.631], [39.907, -82.246], [40.012, -81.86], [40.116, -81.473], [40.218, -81.086], [40.317, -80.699], [40.413, -80.31], [40.505, -79.921], [40.594, -79.531], [40.682, -79.141], [40.767, -78.75], [40.851, -78.359], [40.932, -77.968], [41.014, -77.576], [41.091, -77.184], [41.167, -76.791], [41.24, -76.397], [41.311, -76.004], [41.38, -75.61], [41.447, -75.215], [41.513, -74.821], [41.577, -74.426], [41.638, -74.031], [41.698, -73.635], [41.756, -73.24], [41.811, -72.843], [41.864, -72.447], [41.914, -72.05], [41.961, -71.653], [42.007, -71.255], [42.051, -70.858], [42.095, -70.46], [42.137, -70.063], [42.178, -69.665], [42.216, -69.266], [42.25, -68.868], [42.283, -68.469], [42.313, -68.07], [42.341, -67.671], [42.367, -67.272], [42.391, -66.873], [42.412, -66.473], [42.428, -66.074], [42.443, -65.674], [42.456, -65.274], [42.466, -64.874], [42.474, -64.474], [42.477, -64.075], [42.478, -63.675], [42.476, -63.275], [42.474, -62.875], [42.467, -62.475], [42.457, -62.075], [42.445, -61.675], [42.43, -61.275], [42.412, -60.876], [42.392, -60.476], [42.369, -60.077], [42.345, -59.677], [42.319, -59.278], [42.294, -58.879], [42.267, -58.48], [42.238, -58.081], [42.206, -57.682], [42.174, -57.284], [42.139, -56.885], [42.103, -56.487], [42.066, -56.089], [42.026, -55.691], [41.985, -55.293], [41.943, -54.895], [41.899, -54.497], [41.853, -54.1], [41.805, -53.703], [41.753, -53.306], [41.698, -52.91], [41.642, -52.514], [41.585, -52.118], [41.528, -51.722], [41.473, -51.326], [41.42, -50.929], [41.365, -50.533], [41.308, -50.137], [41.248, -49.742], [41.185, -49.347], [41.121, -48.952], [41.058, -48.557], [40.994, -48.162], [40.929, -47.767], [40.862, -47.373], [40.791, -46.98], [40.716, -46.587], [40.641, -46.194], [40.568, -45.8], [40.496, -45.407], [40.423, -45.014], [40.347, -44.621], [40.27, -44.228], [40.194, -43.836], [40.117, -43.443], [40.038, -43.051], [39.958, -42.659], [39.879, -42.267], [39.798, -41.875], [39.716, -41.484], [39.633, -41.092], [39.551, -40.701], [39.465, -40.31], [39.379, -39.92], [39.291, -39.53], [39.2, -39.14], [39.108, -38.751], [39.011, -38.363], [38.912, -37.975], [38.809, -37.588], [38.704, -37.203], [38.595, -36.818], [38.483, -36.434], [38.367, -36.051], [38.247, -35.669], [38.12, -35.29], [37.991, -34.911], [37.86, -34.533], [37.729, -34.156], [37.596, -33.778], [37.463, -33.401], [37.33, -33.024], [37.196, -32.647], [37.06, -32.271], [36.92, -31.896], [36.777, -31.522], [36.632, -31.15], [36.486, -30.777], [36.338, -30.406], [36.189, -30.034], [36.04, -29.663], [35.89, -29.293], [35.739, -28.922], [35.588, -28.552], [35.437, -28.181], [35.284, -27.812], [35.13, -27.442], [34.975, -27.074], [34.816, -26.707], [34.655, -26.341], [34.493, -25.975], [34.329, -25.61], [34.165, -25.245], [34.001, -24.88], [33.836, -24.516], [33.671, -24.152], [33.505, -23.788], [33.337, -23.425], [33.169, -23.062], [32.999, -22.699], [32.828, -22.338], [32.656, -21.977], [32.483, -21.616], [32.309, -21.256], [32.134, -20.896], [31.957, -20.537], [31.779, -20.179], [31.599, -19.822], [31.417, -19.466], [31.234, -19.11], [31.051, -18.755], [30.864, -18.401], [30.674, -18.049], [30.483, -17.698], [30.293, -17.346], [30.106, -16.992], [29.921, -16.637], [29.736, -16.283], [29.549, -15.929], [29.363, -15.575], [29.176, -15.222], [28.987, -14.869], [28.799, -14.516], [28.611, -14.163], [28.424, -13.809], [28.236, -13.456], [28.049, -13.103], [27.863, -12.748], [27.677, -12.394], [27.49, -12.04], [27.305, -11.686], [27.12, -11.331], [26.937, -10.975], [26.757, -10.618], [26.579, -10.26], [26.405, -9.9], [26.236, -9.538], [26.071, -9.173]]};
+const IN = D.ins, OL = D.ol, N = IN.length, ZT = -9, ZB = Math.min(...OL.map(p => p[1]));
+const step = (z, d) => { const t = Math.min(1, Math.max(0, (z - d.z0) / d.w)); return 0.5 - 0.5 * Math.cos(Math.PI * t); };
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const k = 4.0, ox = 50, oy = 120 - ZT * k, X = r => ox + r * k, Y = z => oy - z * k;
+let z = ZB, run = true, last = performance.now(), cut = [];
+document.getElementById('pp').onclick = e => { run = !run; e.target.textContent = run ? 'Pause' : 'Play'; };
+document.getElementById('rs').onclick = () => { z = ZB; cut = []; };
+function frame(){
+  g.clearRect(0, 0, cv.width, cv.height); const zc = Math.min(z, ZT);
+  const S = IN.map(d => step(zc, d)), parts = IN.map((d, i) => d.a > 0 ? d.a * S[i] : -d.a * (1 - S[i])); let cum = [0]; parts.forEach(v => cum.push(cum[cum.length - 1] + v));
+  const NEG = IN.reduce((t, d) => t + (d.a < 0 ? -d.a : 0), 0), r = D.r0 - NEG + cum[N];
+  // ---- jar + carriage
+  g.fillStyle = '#ece8df'; g.strokeStyle = '#aaa'; g.beginPath(); g.moveTo(X(0), Y(OL[0][1])); OL.forEach(p => g.lineTo(X(p[0]), Y(p[1]))); g.lineTo(X(0), Y(OL[OL.length - 1][1])); g.closePath(); g.fill(); g.stroke();
+  g.strokeStyle = '#111'; g.lineWidth = 2.4; g.beginPath(); cut.forEach((p, j) => j ? g.lineTo(X(p[0]), Y(p[1])) : g.moveTo(X(p[0]), Y(p[1]))); g.stroke(); g.lineWidth = 1;
+  const rail = X(58), ty = Y(zc); g.fillStyle = '#d9d3c4'; g.fillRect(rail, Y(ZT + 4), 14, Y(ZB - 4) - Y(ZT + 4));
+  g.fillStyle = '#e8d3ad'; g.strokeStyle = '#6b4a2b'; g.fillRect(rail - 8, ty - 16, 30, 32); g.strokeRect(rail - 8, ty - 16, 30, 32);
+  g.fillStyle = '#a77b4f'; g.fillRect(X(r), ty - 4, rail - 8 - X(r), 8); g.fillStyle = '#b87333'; g.fillRect(X(r) - 4, ty - 7, 10, 14);
+  g.fillStyle = '#555'; g.font = '12px system-ui'; g.fillText('jar (half), carriage, tool', X(2), Y(ZB) + 24);
+  // ---- programme board: 8 lanes with rack strips
+  const lx0 = 340, ldx = 34; g.fillStyle = '#333'; g.font = 'bold 13px system-ui'; g.fillText('PROGRAMME BOARD (beside the track)', lx0 - 10, 36);
+  const ztop = Math.max(ZT + 4, ...IN.map(d => d.z0 + d.w + 2)); g.fillStyle = '#f3ece0'; g.fillRect(lx0 - 18, Y(ztop), ldx * N + 8, Y(ZB - 4) - Y(ztop));
+  IN.forEach((d, i) => {
+    const x = lx0 + i * ldx; g.strokeStyle = '#d6c7a8'; g.beginPath(); g.moveTo(x, Y(ZT + 4)); g.lineTo(x, Y(ZB - 4)); g.stroke();
+    const y1 = Y(d.z0 + d.w), y0 = Y(d.z0); g.fillStyle = d.a > 0 ? '#16a34a' : '#dc2626'; g.fillRect(x - 5, y1, 10, y0 - y1);
+    g.strokeStyle = '#fff'; for (let yy = y1 + 3; yy < y0; yy += 5){ g.beginPath(); g.moveTo(x - 5, yy); g.lineTo(x + 5, yy); g.stroke(); }
+    // pinion on carriage
+    const ang = Math.PI * S[i]; g.fillStyle = '#6b5330'; g.beginPath(); g.arc(x, ty, 9, 0, 7); g.fill();
+    g.strokeStyle = '#fff'; g.lineWidth = 2; g.beginPath(); g.moveTo(x, ty); g.lineTo(x + 8 * Math.cos(ang - Math.PI / 2), ty + 8 * Math.sin(ang - Math.PI / 2)); g.stroke(); g.lineWidth = 1;
+    g.fillStyle = '#333'; g.font = '11px system-ui'; g.fillText(i + 1, x - 3, Y(ZB - 4) + 14);
+  });
+  g.strokeStyle = 'rgba(0,0,0,.35)'; g.setLineDash([4, 3]); g.beginPath(); g.moveTo(rail + 22, ty); g.lineTo(lx0 + ldx * N, ty); g.stroke(); g.setLineDash([]);
+  g.fillStyle = '#555'; g.font = '11px system-ui'; g.fillText('gears ride on the carriage; strips are fixed', lx0 - 14, Y(ZB - 4) + 30); g.fillText('dotted line from each disc = its axle, carried by the layer below', 700, 700);
+  // ---- stacked slides
+  const sx = 720, sy0 = 590, sh = 54, sc = 7;
+  g.fillStyle = '#333'; g.font = 'bold 13px system-ui'; g.fillText('STACKED SLIDES (on the carriage): each layer adds its input', sx, 36);
+  g.fillStyle = '#8b8270'; g.fillRect(sx, sy0, 520, 20); g.fillStyle = '#fff'; g.font = '11px system-ui'; g.fillText('carriage base', sx + 8, sy0 + 14);
+  for (let i = 0; i < N; i++){
+    const y = sy0 - (i + 1) * sh, off = cum[i + 1] * sc, d = IN[i], add = d.a > 0;
+    g.fillStyle = i % 2 ? '#e8d3ad' : '#dcc39a'; g.strokeStyle = '#6b4a2b'; g.fillRect(sx + 20 + off, y + 6, 330, sh - 12); g.strokeRect(sx + 20 + off, y + 6, 330, sh - 12);
+    // disc: axle on the layer below (moves with cum[i]); the eccentric shifts the disc by this input's value and
+    // pushes a tab on this layer (left tab to add, right tab to subtract). Axle marked as a dot.
+    const base = sx + 20 + cum[i] * sc, tabx = sx + 20 + off - 8;
+    const axle = base - 8 - 14, dc = axle + parts[i] * sc;
+    g.fillStyle = add ? '#16a34a' : '#dc2626'; g.fillRect(tabx, y + 12, 8, sh - 24);
+    g.fillStyle = '#d6c39a'; g.strokeStyle = '#7d6b48'; g.beginPath(); g.arc(dc, y + sh / 2, 14, 0, 7); g.fill(); g.stroke();
+    g.fillStyle = '#333'; g.beginPath(); g.arc(axle, y + sh / 2, 3, 0, 7); g.fill();
+    g.strokeStyle = '#999'; g.setLineDash([2, 2]); g.beginPath(); g.moveTo(axle, y + sh / 2 + 3); g.lineTo(axle, y + sh + 6); g.stroke(); g.setLineDash([]);
+    g.fillStyle = '#333'; g.font = '11px system-ui';
+    g.fillText(`#${i + 1} ${add ? '+' : '−'}${Math.abs(d.a).toFixed(1)} → now ${parts[i] >= 0 ? '+' : ''}${parts[i].toFixed(2)}, total ${cum[i + 1] >= 0 ? '+' : ''}${cum[i + 1].toFixed(2)} mm`, sx + 30 + off, y + sh / 2 + 4);
+  }
+  const topx = sx + 20 + cum[N] * sc; g.fillStyle = '#b87333'; g.beginPath(); g.moveTo(topx + 160, sy0 - N * sh - 4); g.lineTo(topx + 150, sy0 - N * sh - 22); g.lineTo(topx + 170, sy0 - N * sh - 22); g.fill();
+  g.fillStyle = '#333'; g.fillText('top slide → tool', topx + 178, sy0 - N * sh - 10);
+  g.fillStyle = '#555'; g.fillText('weight pulls every layer toward its disc (no play)', sx, sy0 + 40);
+  let sr = OL[0]; for (const p of OL) if (Math.abs(p[1] - zc) < Math.abs(sr[1] - zc)) sr = p;
+  document.getElementById('info').textContent = `carriage z = ${zc.toFixed(1)} mm   sum of slides ${cum[N] >= 0 ? '+' : ''}${cum[N].toFixed(2)} mm   tool radius ${r.toFixed(2)} mm   scan radius ${sr[0].toFixed(2)} mm`;
+  return r;
+}
+function tick(now){ const dt = (now - last) / 1000; last = now;
+  if (run){ z += dt * 7 * +document.getElementById('sp').value; if (z > ZT + 6){ z = ZB; cut = []; } }
+  const r = frame(); cut.push([r, Math.min(z, ZT)]); requestAnimationFrame(tick); }
+requestAnimationFrame(tick);
+</script></body></html>

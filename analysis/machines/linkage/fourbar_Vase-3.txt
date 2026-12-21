@@ -1,0 +1,4 @@
+Four-bar linkage on Vase-3 (rms/max um, worst piece shown for max).
+1 linkage(s), 12 settings: rms 1084.8, max  5761
+2 linkage(s), 24 settings: rms  534.5, max  3008
+3 linkage(s), 36 settings: rms  111.9, max  1227

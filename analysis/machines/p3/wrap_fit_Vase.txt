@@ -1,0 +1,7 @@
+P3 wrapping-band fit to PV001 outline (136 mm, foot -> rim). G1 chain of arcs.
+N=12 G1 chain: rms  67.4 um, max  383.5 um, 4 side switches; band set-ups needed (monotone stretches) 7
+N=14 G1 chain: rms  18.7 um, max   94.9 um, 4 side switches; band set-ups needed (monotone stretches) 9
+N=16 G1 chain: rms  18.2 um, max   94.9 um, 4 side switches; band set-ups needed (monotone stretches) 9
+N=18 G1 chain: rms   8.1 um, max   43.4 um, 4 side switches; band set-ups needed (monotone stretches) 9
+N=20 G1 chain: rms   6.3 um, max   31.4 um, 4 side switches; band set-ups needed (monotone stretches) 9
+N=24 G1 chain: rms   5.7 um, max   31.5 um, 4 side switches; band set-ups needed (monotone stretches) 9

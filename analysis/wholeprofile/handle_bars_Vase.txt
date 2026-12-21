@@ -1,0 +1,14 @@
+Vase: handle leaves the body outline between z -55.0 and -25.2 mm, stands out 9.3 mm, outline 41.0 mm long
+  2 arcs: rms 965.2 um, worst  3518 um
+  3 arcs: rms 111.1 um, worst   392 um
+  4 arcs: rms  75.3 um, worst   294 um
+  5 arcs: rms  41.9 um, worst   173 um
+  6 arcs: rms  23.9 um, worst    65 um
+  7 arcs: rms  14.1 um, worst    50 um
+     bar   85.05  pivot ( -42.76,  -62.28)  z  -55.0 to  -49.2
+     bar    1.88  pivot (  43.13,  -49.37)  z  -49.0 to  -47.5
+     bar    8.28  pivot (  40.14,  -39.55)  z  -47.4 to  -40.8
+     bar    7.47  pivot (  41.06,  -39.00)  z  -40.6 to  -32.3
+     bar   18.37  pivot (  36.27,  -48.71)  z  -32.2 to  -30.4
+     bar    2.16  pivot (  37.94,  -28.17)  z  -30.4 to  -29.0
+     bar  134.27  pivot ( 157.06,   28.92)  z  -28.8 to  -25.2

@@ -1,0 +1,28 @@
+Full loss chain for the disc machine, settings -> stone (PV001, 8-disc fit below the lip).
+Cutting model: vertical runs at 72 angles (jar indexed 5 deg between runs), tool driven by the disc sum.
+Each loss is applied to every run; then three scores:
+  absorbable  = mean error over angles (steady; an operator re-tunes it away after a test cut), rms um
+  residual    = what is left after removing it (cannot be tuned away), rms um
+  ripple      = fingerprint ripple of the median-over-angles outline (compare PV001 2.8 um)
+  bump        = median over heights of max departure from an off-centre+oval fit round the jar (PV001 0.03 mm)
+Losses:
+  backlash b       : play in the follower; tool lags b/2 behind whenever radial motion reverses
+  give c           : frame/arm deflection c um per mm of cut depth; depth = 0.3 mm + rough-cut stock noise sd 0.1 mm
+  wear W           : tool shortens W um over the whole job (linear in run order); new runs cut proud
+  stick-slip s     : follower jumps, sd s um, correlated over 0.5 mm
+  heat T           : slow size drift, amplitude T um over the job (one cycle)
+  polish sigma     : afterwards, outline smoothed over sigma mm along height and 10 deg round
+machine / case                          steady um  left um  bump mm   (PV001 scan bump 0.03)
+P4 discs  realistic                        36.3     12.6    0.028
+P4 discs  rough                           133.6     51.3    0.101
+P5 batten realistic, creep 0 um            35.5     11.7    0.025
+P5 batten realistic, creep 20 um           34.2     11.2    0.024
+P5 batten realistic, creep 100 um          31.2     10.4    0.022
+P5 batten rough, creep 100 um             126.7     47.7    0.094
+P6b arc knobs realistic, hand-over 0 um     36.3     12.6    0.028
+P6b arc knobs realistic, hand-over 5 um     36.3     12.7    0.028
+P6b arc knobs realistic, hand-over 10 um     36.3     13.0    0.028
+P6b arc knobs realistic, hand-over 20 um     36.3     14.0    0.029
+P6b arc knobs realistic, hand-over 50 um     36.3     19.8    0.029
+P6b arc knobs rough, hand-over 20 um      133.6     51.6    0.101
+P6b realistic, hand-over 20 um + polish     44.5      9.8    0.013

@@ -1,0 +1,7 @@
+Summed timed cam inputs fitted to PV001 outline r(z) (foot -> rim). rms / max normal distance, um.
+round cam (half-turn) inputs 10: rms   68.1  max    627   (adding 5, subtracting 5)
+round cam (half-turn) inputs 14: rms   55.2  max    606   (adding 8, subtracting 6)
+round cam (half-turn) inputs 18: rms   53.5  max    559   (adding 9, subtracting 9)
+lever arc             inputs 10: rms  185.6  max    812   (adding 6, subtracting 4)
+lever arc             inputs 14: rms  167.9  max    917   (adding 8, subtracting 6)
+lever arc             inputs 18: rms  127.5  max    608   (adding 10, subtracting 8)

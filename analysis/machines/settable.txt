@@ -1,0 +1,49 @@
+
+vessel Vase:  M4b = M4 with radius bars instead of a template
+  arcs setting err um bar play um | arc fit  oval   oor profile (um)
+     5             20          10 |    12.4    26    37    18.2
+     5             50          20 |    12.4    26    37    38.1
+     5            100          20 |    12.4    26    37    74.6
+     5            200          50 |    12.4    26    37   147.6
+     6             50          20 |     9.7    26    37    79.6
+     4             50          20 |    30.0    26    37    41.6
+
+vessel UC5408A-lo:  M4b = M4 with radius bars instead of a template
+  arcs setting err um bar play um | arc fit  oval   oor profile (um)
+     5             20          10 |     2.6    26    37    29.2
+     5             50          20 |     2.6    26    37    73.2
+     5            100          20 |     2.6    26    37   147.6
+     5            200          50 |     2.6    26    37   295.1
+     6             50          20 |     2.5    26    37    37.3
+     4             50          20 |     3.0    26    37    74.3
+
+vessel Vase-5:  M4b = M4 with radius bars instead of a template
+  arcs setting err um bar play um | arc fit  oval   oor profile (um)
+     5             20          10 |    13.2    26    37    22.4
+     5             50          20 |    13.2    26    37    51.5
+     5            100          20 |    13.2    26    37   103.5
+     5            200          50 |    13.2    26    37   205.9
+     6             50          20 |    12.2    26    37   105.3
+     4             50          20 |    21.2    26    37    77.2
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    exec(open('docs/machines/settable.py').read().split('if __name__ == \'__main__\':\n    M4')[0]+open('docs/machines/settable.py').read().split('# ---- variant')[1].replace('if __name__ == \'__main__\' and len(sys.argv) > 1:','if True:'))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 44
+    : tangent-linked bars. Each new bar's pivot slides along the previous bar's line, so arcs always
+    ^
+SyntaxError: invalid syntax
+
+Tangent-linked bars (no steps; error only in bar lengths), profile error from the setting alone (um):
+  Vase         bar-length err   20 um | profile    1.5   after removing size/tilt    1.1
+  Vase         bar-length err   50 um | profile    3.7   after removing size/tilt    2.8
+  Vase         bar-length err  100 um | profile    7.4   after removing size/tilt    5.5
+  Vase         bar-length err  200 um | profile   14.8   after removing size/tilt   11.1
+  UC5408A-lo   bar-length err   20 um | profile    1.5   after removing size/tilt    0.6
+  UC5408A-lo   bar-length err   50 um | profile    3.7   after removing size/tilt    1.4
+  UC5408A-lo   bar-length err  100 um | profile    7.4   after removing size/tilt    2.8
+  UC5408A-lo   bar-length err  200 um | profile   14.9   after removing size/tilt    5.7
+  Vase-5       bar-length err   20 um | profile    0.6   after removing size/tilt    0.3
+  Vase-5       bar-length err   50 um | profile    1.5   after removing size/tilt    0.8
+  Vase-5       bar-length err  100 um | profile    2.9   after removing size/tilt    1.5
+  Vase-5       bar-length err  200 um | profile    5.9   after removing size/tilt    3.1

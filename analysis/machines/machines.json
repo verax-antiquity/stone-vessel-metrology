@@ -1,0 +1,62 @@
+{
+ "Vase|M1 turntable on a wooden peg, 36 marks, hand-held template": {
+  "oval": 392.04100739669394,
+  "oor": 929.5659926658004,
+  "prof": 61.40109485049848
+ },
+ "Vase|M2 + stone pivot in worn-in socket, 120 marks": {
+  "oval": 149.0287115211669,
+  "oor": 378.09976595888986,
+  "prof": 29.376322279667246
+ },
+ "Vase|M3 + 360-hole index plate, guided slide": {
+  "oval": 32.991620705323434,
+  "oor": 128.52991306627004,
+  "prof": 14.643460784150845
+ },
+ "Vase|M4 = M3 + rotary lap, 20 um grit": {
+  "oval": 26.225067151235777,
+  "oor": 36.78937040647412,
+  "prof": 15.489690909914886
+ },
+ "Vase|M5 = M3 + 1:5 pantograph template + lap, 5 um grit": {
+  "oval": 23.84246762748273,
+  "oor": 31.133165879857927,
+  "prof": 3.9960574712572874
+ },
+ "Vase|M5 with a better pivot (10 um oval)": {
+  "oval": 7.583289405723416,
+  "oor": 19.823418195699105,
+  "prof": 3.9399824525815657
+ },
+ "UC5408A-lo|M1 turntable on a wooden peg, 36 marks, hand-held template": {
+  "oval": 394.0495640281969,
+  "oor": 892.3928041738875,
+  "prof": 59.84994999052332
+ },
+ "UC5408A-lo|M2 + stone pivot in worn-in socket, 120 marks": {
+  "oval": 147.73760256654145,
+  "oor": 370.39096021399587,
+  "prof": 29.600268819758217
+ },
+ "UC5408A-lo|M3 + 360-hole index plate, guided slide": {
+  "oval": 32.12242719315543,
+  "oor": 118.70470541196987,
+  "prof": 14.703826564573331
+ },
+ "UC5408A-lo|M4 = M3 + rotary lap, 20 um grit": {
+  "oval": 26.22506715123322,
+  "oor": 36.789370406481225,
+  "prof": 14.638170292155749
+ },
+ "UC5408A-lo|M5 = M3 + 1:5 pantograph template + lap, 5 um grit": {
+  "oval": 23.842467627482545,
+  "oor": 31.133165879843716,
+  "prof": 3.370069072421945
+ },
+ "UC5408A-lo|M5 with a better pivot (10 um oval)": {
+  "oval": 7.583289405718169,
+  "oor": 19.823418195674236,
+  "prof": 3.3553370160038076
+ }
+}

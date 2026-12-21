@@ -1,0 +1,5 @@
+P6 steered-trolley arc-knob machine (4:1 board, wheelbase 40 mm). Jar error rms/max um, mean of 10 builds.
+Vase    (max steer 79 deg) | ideal: 60/285 | steer 0.1 deg, length 0.2 mm: 515/1243 | steer 0.25 deg, length 0.5 mm: 1287/2843 | + wheel slip 0.1%: 515/1243 | steer 0.5 deg, length 1 mm, slip 0.2%: 2639/5587
+Vase-2  (max steer 84 deg) | ideal: 44/194 | steer 0.1 deg, length 0.2 mm: 210/690 | steer 0.25 deg, length 0.5 mm: 507/1569 | + wheel slip 0.1%: 210/689 | steer 0.5 deg, length 1 mm, slip 0.2%: 1037/3180
+Vase-3  (max steer 88 deg) | ideal: 53/191 | steer 0.1 deg, length 0.2 mm: 169/513 | steer 0.25 deg, length 0.5 mm: 405/1096 | + wheel slip 0.1%: 169/513 | steer 0.5 deg, length 1 mm, slip 0.2%: 812/2170
+Vase-5  (max steer 82 deg) | ideal: 24/140 | steer 0.1 deg, length 0.2 mm: 366/881 | steer 0.25 deg, length 0.5 mm: 920/2061 | + wheel slip 0.1%: 366/880 | steer 0.5 deg, length 1 mm, slip 0.2%: 1856/4040

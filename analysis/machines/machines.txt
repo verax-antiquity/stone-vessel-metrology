@@ -1,0 +1,21 @@
+
+vessel profile: Vase
+  machine                                                      oval    oor  profile  (um)
+  M1 turntable on a wooden peg, 36 marks, hand-held template    392    930     61.4
+  M2 + stone pivot in worn-in socket, 120 marks                 149    378     29.4
+  M3 + 360-hole index plate, guided slide                        33    129     14.6
+  M4 = M3 + rotary lap, 20 um grit                               26     37     15.5
+  M5 = M3 + 1:5 pantograph template + lap, 5 um grit             24     31      4.0
+  M5 with a better pivot (10 um oval)                             8     20      3.9
+
+vessel profile: UC5408A-lo
+  machine                                                      oval    oor  profile  (um)
+  M1 turntable on a wooden peg, 36 marks, hand-held template    394    892     59.8
+  M2 + stone pivot in worn-in socket, 120 marks                 148    370     29.6
+  M3 + 360-hole index plate, guided slide                        32    119     14.7
+  M4 = M3 + rotary lap, 20 um grit                               26     37     14.6
+  M5 = M3 + 1:5 pantograph template + lap, 5 um grit             24     31      3.4
+  M5 with a better pivot (10 um oval)                             8     20      3.4
+
+Targets: UnchartedX oval 11-38 (median 14), oor 10-40, profile residual ~16-20 (scanner floor 6-15).
+         Petrie oval 70-900, oor 90-530 (handle dips are finishing, not modelled here).

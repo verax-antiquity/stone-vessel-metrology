@@ -1,0 +1,11 @@
+Lip with radius as the board and pegs setting height (PV001, above the neck).
+leg 1: r 25.65 -> 30.72 mm, z -7.64 -> -2.62, 39 pts
+   2 discs: rms 127.0 um, max   421 um
+   3 discs: rms  36.2 um, max   133 um
+   4 discs: rms  21.1 um, max    83 um
+   6 discs: rms   5.5 um, max    12 um
+leg 2: r 30.72 -> 24.04 mm, z -2.62 -> -1.00, 39 pts
+   2 discs: rms  45.1 um, max   157 um
+   3 discs: rms  18.4 um, max    83 um
+   4 discs: rms  15.2 um, max    82 um
+   6 discs: rms   9.5 um, max    54 um

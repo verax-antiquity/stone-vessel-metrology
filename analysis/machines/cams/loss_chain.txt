@@ -1,0 +1,34 @@
+Full loss chain for the disc machine, settings -> stone (PV001, 8-disc fit below the lip).
+Cutting model: vertical runs at 72 angles (jar indexed 5 deg between runs), tool driven by the disc sum.
+Each loss is applied to every run; then three scores:
+  absorbable  = mean error over angles (steady; an operator re-tunes it away after a test cut), rms um
+  residual    = what is left after removing it (cannot be tuned away), rms um
+  ripple      = fingerprint ripple of the median-over-angles outline (compare PV001 2.8 um)
+  bump        = median over heights of max departure from an off-centre+oval fit round the jar (PV001 0.03 mm)
+Losses:
+  backlash b       : play in the follower; tool lags b/2 behind whenever radial motion reverses
+  give c           : frame/arm deflection c um per mm of cut depth; depth = 0.3 mm + rough-cut stock noise sd 0.1 mm
+  wear W           : tool shortens W um over the whole job (linear in run order); new runs cut proud
+  stick-slip s     : follower jumps, sd s um, correlated over 0.5 mm
+  heat T           : slow size drift, amplitude T um over the job (one cycle)
+  polish sigma     : afterwards, outline smoothed over sigma mm along height and 10 deg round
+loss                        steady(tunable) um  left um  ripple um  bump mm     (PV001 scan: ripple 2.8, bump 0.03)
+none (disc fit only)              0.0        0.0      11.5     0.000
+backlash 5 um                     2.5        0.0      11.5     0.000
+backlash 20 um                    9.8        0.0      11.6     0.000
+backlash 50 um                   24.5        0.0      11.9     0.000
+frame give 5 um/mm depth          1.5        0.5      11.5     0.001
+frame give 20 um/mm depth         6.0        2.0      11.5     0.005
+frame give 50 um/mm depth        15.1        5.0      11.5     0.012
+tool wear 10 um per job           5.9        2.9      11.5     0.005
+tool wear 50 um per job          29.6       14.4      11.5     0.023
+tool wear 200 um per job        118.2       57.7      11.5     0.093
+follower stick-slip 2 um          0.2        2.0      11.5     0.005
+follower stick-slip 5 um          0.6        5.0      11.5     0.012
+follower stick-slip 10 um         1.1        9.9      11.6     0.025
+heat drift 5 um                   0.0        3.5      11.5     0.000
+heat drift 20 um                  0.0       14.1      11.5     0.000
+realistic mix                    36.2       12.6      11.7     0.028
+realistic mix + polish 1 mm      42.1        9.8       7.2     0.012
+rough mix                       133.4       51.3      12.1     0.101
+rough mix + polish 1 mm         134.5       44.0       7.4     0.048

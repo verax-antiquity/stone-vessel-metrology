@@ -1,0 +1,31 @@
+Easy programming: equal peg runs, disc = change in radius between marks h apart (no fitting).
+Vase-5  marks every 8 mm:  17 discs, rms  297.0 um, max  1611 um
+Vase-5  marks every 5 mm:  26 discs, rms  180.9 um, max  1153 um
+Vase-5  marks every 3 mm:  43 discs, rms   78.7 um, max   549 um
+Vase-5  marks every 2 mm:  64 discs, rms   37.1 um, max   260 um
+Vase-5  marks every 1 mm: 126 discs, rms   16.2 um, max   119 um
+
+Vase-3  marks every 8 mm:  11 discs, rms 1217.0 um, max  4603 um
+Vase-3  marks every 5 mm:  16 discs, rms  543.5 um, max  2740 um
+Vase-3  marks every 3 mm:  26 discs, rms  267.9 um, max  1868 um
+Vase-3  marks every 2 mm:  39 discs, rms  139.9 um, max  1331 um
+Vase-3  marks every 1 mm:  76 discs, rms   54.4 um, max   705 um
+
+Vase-2  marks every 8 mm:  11 discs, rms 1134.1 um, max  4048 um
+Vase-2  marks every 5 mm:  17 discs, rms  868.1 um, max  3437 um
+Vase-2  marks every 3 mm:  28 discs, rms  370.3 um, max  2133 um
+Vase-2  marks every 2 mm:  41 discs, rms  175.6 um, max  1588 um
+Vase-2  marks every 1 mm:  81 discs, rms   73.7 um, max   938 um
+
+Vase-1  marks every 8 mm:  20 discs, rms  578.9 um, max  1584 um
+Vase-1  marks every 5 mm:  30 discs, rms  356.0 um, max  1322 um
+Vase-1  marks every 3 mm:  50 discs, rms  164.3 um, max   685 um
+Vase-1  marks every 2 mm:  74 discs, rms   80.1 um, max   386 um
+Vase-1  marks every 1 mm: 146 discs, rms   30.0 um, max   274 um
+
+Vase    marks every 8 mm:  16 discs, rms 1289.1 um, max  6061 um
+Vase    marks every 5 mm:  25 discs, rms  747.5 um, max  3722 um
+Vase    marks every 3 mm:  41 discs, rms  377.0 um, max  2313 um
+Vase    marks every 2 mm:  61 discs, rms  314.5 um, max  3098 um
+Vase    marks every 1 mm: 121 discs, rms  327.4 um, max  3378 um
+

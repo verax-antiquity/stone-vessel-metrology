@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Simple vessel-making machines, animated</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f6f5f2;color:#222}
+header{padding:14px 20px 4px}h1{font-size:19px;margin:0 0 4px}p{margin:4px 0;font-size:14px;line-height:1.45;max-width:1000px}
+.tabs{display:flex;gap:6px;padding:8px 20px}.tabs button{padding:7px 12px;border:1px solid #bbb;background:#fff;border-radius:6px;cursor:pointer;font-size:14px}
+.tabs button.on{background:#2b4a6f;color:#fff;border-color:#2b4a6f}
+.ctl{padding:4px 20px;font-size:14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+canvas{display:block;margin:6px 20px;background:#fff;border:1px solid #ddd;border-radius:6px;max-width:calc(100% - 40px)}
+.note{padding:0 20px 16px}
+</style></head><body>
+<header><h1>Simple vessel-making machines, animated</h1>
+<p>Sketches of the machines in <code>DESIGNS.md</code>. The vessel profile is the real smoothed profile of the UnchartedX "Vase" (PV001). Not to scale where noted.</p></header>
+<div class="tabs"><button data-p="A" class="on">1. Template + turntable (M1–M4)</button><button data-p="B">2. Linked radius bars (M4b)</button><button data-p="C">3. Rotary lap (finishing)</button></div>
+<div class="ctl"><button id="play">Pause</button><label>Speed <input id="spd" type="range" min="0.2" max="4" step="0.1" value="1"></label>
+<span id="extra"></span><button id="reset">Restart</button></div>
+<canvas id="cv" width="1200" height="560"></canvas>
+<div class="note" id="note"></div>
+<script>
+const D={"z": [13.5, 14.722, 15.943, 17.165, 18.386, 19.608, 20.829, 22.051, 23.272, 24.494, 25.715, 26.937, 28.158, 29.38, 30.601, 31.823, 33.044, 34.266, 35.487, 36.709, 37.93, 39.152, 40.373, 41.595, 42.816, 44.038, 45.259, 46.481, 47.703, 48.924, 50.146, 51.367, 52.589, 53.81, 55.032, 56.253, 57.475, 58.696, 59.918, 61.139, 62.361, 63.582, 64.804, 66.025, 67.247, 68.468, 69.69, 70.911, 72.133, 73.354, 74.576, 75.797, 77.019, 78.241, 79.462, 80.684, 81.905, 83.127, 84.348, 85.57, 86.791, 88.013, 89.234, 90.456, 91.677, 92.899, 94.12, 95.342, 96.563, 97.785, 99.006, 100.228, 101.449, 102.671, 103.892, 105.114, 106.335, 107.557, 108.778, 110.0], "r": [27.595, 28.285, 28.967, 29.639, 30.298, 30.942, 31.572, 32.186, 32.785, 33.368, 33.934, 34.483, 35.015, 35.527, 36.021, 36.494, 36.946, 37.377, 37.785, 38.17, 38.532, 38.871, 39.189, 39.487, 39.768, 40.031, 40.28, 40.514, 40.737, 40.948, 41.15, 41.342, 41.523, 41.691, 41.844, 41.982, 42.104, 42.207, 42.29, 42.353, 42.393, 42.41, 42.404, 42.376, 42.327, 42.256, 42.163, 42.05, 41.916, 41.762, 41.588, 41.395, 41.18, 40.945, 40.687, 40.406, 40.1, 39.769, 39.412, 39.029, 38.617, 38.176, 37.708, 37.212, 36.69, 36.144, 35.574, 34.982, 34.368, 33.734, 33.08, 32.409, 31.72, 31.013, 30.289, 29.547, 28.787, 28.01, 27.214, 26.401], "arcs": [{"rc": -99.41495386662928, "zc": 87.14008601089958, "R": 146.81089452718567, "pts": [[27.557, 13.442], [27.834, 13.92], [28.107, 14.397], [28.379, 14.875], [28.648, 15.353], [28.915, 15.831], [29.179, 16.309], [29.441, 16.787], [29.701, 17.265], [29.958, 17.743], [30.214, 18.221], [30.467, 18.699], [30.717, 19.177], [30.966, 19.654], [31.212, 20.132], [31.456, 20.61], [31.698, 21.088], [31.938, 21.566], [32.175, 22.044], [32.41, 22.522], [32.644, 23.0], [32.875, 23.478], [33.104, 23.956], [33.33, 24.434], [33.555, 24.911], [33.778, 25.389], [33.998, 25.867], [34.217, 26.345], [34.433, 26.823], [34.647, 27.301]]}, {"rc": -39.19833082993128, "zc": 60.26224883272994, "R": 80.8680418339636, "pts": [[34.647, 27.301], [34.881, 27.83], [35.11, 28.358], [35.335, 28.887], [35.555, 29.416], [35.771, 29.944], [35.983, 30.473], [36.19, 31.002], [36.393, 31.53], [36.592, 32.059], [36.787, 32.588], [36.977, 33.116], [37.164, 33.645], [37.346, 34.174], [37.524, 34.702], [37.698, 35.231], [37.868, 35.76], [38.034, 36.288], [38.196, 36.817], [38.355, 37.346], [38.509, 37.874], [38.659, 38.403], [38.806, 38.932], [38.948, 39.46], [39.087, 39.989], [39.222, 40.517], [39.353, 41.046], [39.481, 41.575], [39.605, 42.103], [39.725, 42.632]]}, {"rc": -79.98570392044181, "zc": 69.37349777489496, "R": 122.66068067037361, "pts": [[39.725, 42.632], [39.834, 43.129], [39.942, 43.626], [40.048, 44.123], [40.151, 44.62], [40.253, 45.117], [40.352, 45.613], [40.449, 46.11], [40.544, 46.607], [40.637, 47.104], [40.727, 47.601], [40.816, 48.098], [40.902, 48.595], [40.987, 49.092], [41.069, 49.589], [41.149, 50.086], [41.227, 50.582], [41.303, 51.079], [41.377, 51.576], [41.449, 52.073], [41.519, 52.57], [41.586, 53.067], [41.652, 53.564], [41.715, 54.061], [41.777, 54.558], [41.836, 55.054], [41.894, 55.551], [41.949, 56.048], [42.002, 56.545], [42.054, 57.042]]}, {"rc": -27.303300255945743, "zc": 64.05018436751496, "R": 69.71001191631443, "pts": [[42.054, 57.042], [42.174, 58.359], [42.269, 59.676], [42.34, 60.993], [42.385, 62.31], [42.405, 63.627], [42.401, 64.944], [42.372, 66.261], [42.317, 67.578], [42.238, 68.895], [42.134, 70.212], [42.004, 71.529], [41.85, 72.846], [41.669, 74.163], [41.463, 75.48], [41.231, 76.797], [40.973, 78.114], [40.689, 79.431], [40.377, 80.748], [40.039, 82.065], [39.673, 83.382], [39.278, 84.699], [38.856, 86.016], [38.404, 87.333], [37.922, 88.65], [37.41, 89.967], [36.867, 91.284], [36.292, 92.601], [35.684, 93.918], [35.043, 95.235]]}, {"rc": -80.99568393294844, "zc": 37.1940764861551, "R": 129.74435704852775, "pts": [[35.043, 95.235], [34.787, 95.743], [34.529, 96.251], [34.267, 96.759], [34.003, 97.268], [33.736, 97.776], [33.467, 98.284], [33.194, 98.792], [32.918, 99.301], [32.64, 99.809], [32.358, 100.317], [32.074, 100.825], [31.786, 101.333], [31.496, 101.842], [31.202, 102.35], [30.905, 102.858], [30.606, 103.366], [30.303, 103.875], [29.997, 104.383], [29.687, 104.891], [29.375, 105.399], [29.059, 105.907], [28.74, 106.416], [28.418, 106.924], [28.092, 107.432], [27.763, 107.94], [27.431, 108.449], [27.095, 108.957], [26.756, 109.465], [26.414, 109.973]]}]};
+const cv=document.getElementById('cv'),g=cv.getContext('2d');let P='A',run=true,spd=1,t=0;
+const notes={
+A:'<b>Left, side view:</b> a follower pin rides on the profile template (right, grey). It is linked to the tool, so the tool traces the same curve on the jar as it is moved up and down. <b>Right, from above:</b> after each stroke the turntable is turned to the next hole of the index plate (peg shown in red). Each stroke cuts a flat facet; more stops give a rounder jar. At the stops where the tool would hit a handle, the guide is switched to <b>handle mode</b> (orange) and stands off, so the handles are left standing. Facet depth is exaggerated ×20.',
+B:'Instead of a template, the curve is drawn by radius bars. Each bar swings from a pivot peg (dots, left of the jar axis) and draws one arc. At a hand-over the next pivot sits on the line through the previous pivot and the joint (dashed), so the arcs always join smoothly. This is what makes the settings forgiving: an error of 0.1–0.2 mm in a setting moves the surface by only a few µm. A design is just this list of settings.',
+C:'After shaping, a long lap (brown) with fine grit is held at a fixed place and fed in slowly while the work turns. It grinds the high spots off. The pivot\'s own small two-per-turn wobble is copied into the work as a clean oval. Out-of-round shown ×300. Watch the bumps go and a small smooth oval remain: the same as the UnchartedX vases (oval 11–38 µm).'};
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');P=b.dataset.p;reset();});
+document.getElementById('play').onclick=e=>{run=!run;e.target.textContent=run?'Pause':'Play'};
+document.getElementById('spd').oninput=e=>spd=+e.target.value;
+document.getElementById('reset').onclick=()=>reset();
+const zmin=Math.min(...D.z),zmax=Math.max(...D.z),Rmax=Math.max(...D.r);
+function rAt(z){for(let i=1;i<D.z.length;i++)if(D.z[i]>=z){const f=(z-D.z[i-1])/(D.z[i]-D.z[i-1]);return D.r[i-1]+f*(D.r[i]-D.r[i-1]);}return D.r[D.r.length-1];}
+// ---------- A ----------
+let NS=36,stop=0,ring,HZ=[78,92];const N=720,HW=9*Math.PI/180,LUG=7;
+function extraA(){document.getElementById('extra').innerHTML='Stops per turn <select id="ns"><option>12</option><option selected>36</option><option>120</option></select>';document.getElementById('ns').value=NS;document.getElementById('ns').onchange=e=>{NS=+e.target.value;reset();};}
+function resetA(){ring=new Float64Array(N).fill(Rmax+4);stop=0;t=0;}
+function nearHandle(phi){const d=a=>Math.abs(((a+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI);const half=Math.asin(10/Rmax)+HW;return Math.min(d(phi),d(phi-Math.PI))<half;}
+function cutA(phi,reach){const half=Math.asin(10/Rmax);for(let i=0;i<N;i++){const th=2*Math.PI*i/N;let d=((th-phi+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI;if(Math.abs(d)<=half)ring[i]=Math.min(ring[i],reach/Math.cos(d));}}
+function drawA(dt){const per=2.2;t+=dt*spd;if(t>per){const phi=2*Math.PI*stop/NS;cutA(phi,nearHandle(phi)?Rmax+LUG:Rmax);stop++;t=0;if(stop>NS*1.05)resetA();}
+ const phi=2*Math.PI*(stop%NS)/NS,hm=nearHandle(phi);const u=t/per,zt=zmin+(zmax-zmin)*(0.5-0.5*Math.cos(2*Math.PI*u));
+ // side view
+ const s=4,ox=230,oy=520;const X=r=>ox+r*s,Y=z=>oy-(z-zmin)*s*0.9-10;
+ g.fillStyle='#e9e2d4';g.beginPath();g.moveTo(X(0),Y(D.z[0]));D.z.forEach((z,i)=>g.lineTo(X(D.r[i]),Y(z)));D.z.slice().reverse().forEach((z,i)=>g.lineTo(X(-D.r[D.r.length-1-i]),Y(z)));g.closePath();g.fill();g.strokeStyle='#8a7a5c';g.stroke();
+ g.fillStyle='#c9b98f';[[-1],[1]].forEach(([sg])=>{g.fillRect(sg>0?X(rAt(85)):X(-rAt(85))-LUG*s,Y(HZ[1]),LUG*s,(HZ[1]-HZ[0])*s*0.9);});
+ g.setLineDash([4,4]);g.strokeStyle='#999';g.beginPath();g.moveTo(X(0),Y(zmin)+10);g.lineTo(X(0),Y(zmax)-10);g.stroke();g.setLineDash([]);
+ const TX=95;g.strokeStyle='#666';g.lineWidth=3;g.beginPath();D.z.forEach((z,i)=>{const x=X(D.r[i])+TX;i?g.lineTo(x,Y(z)):g.moveTo(x,Y(z))});g.stroke();g.lineWidth=1;
+ g.fillStyle='#ddd';g.fillRect(X(Rmax)+TX+8,Y(zmax)-10,30,(zmax-zmin)*s*0.9+20);g.fillStyle='#444';g.fillText('template',X(Rmax)+TX+2,Y(zmax)-16);
+ const inl=zt>=HZ[0]&&zt<=HZ[1]&&hm;const rr=rAt(zt)+(inl?LUG:0);
+ g.strokeStyle=hm?'#e08a00':'#2b4a6f';g.lineWidth=4;g.beginPath();g.moveTo(X(rr),Y(zt));g.lineTo(X(rAt(zt))+TX,Y(zt));g.stroke();g.lineWidth=1;
+ g.fillStyle='#c0392b';g.beginPath();g.arc(X(rAt(zt))+TX,Y(zt),5,0,7);g.fill();g.fillStyle=hm?'#e08a00':'#2b4a6f';g.fillRect(X(rr),Y(zt)-6,10,12);
+ g.fillStyle='#222';g.font='14px system-ui';g.fillText('Side view: tool follows the template up and down',20,24);g.fillText(hm?'HANDLE MODE: guide stands off over the handle':'body mode',20,44);
+ // top view
+ const cx=880,cy=290,k=3.4,ex=20;g.fillStyle='#222';g.fillText('From above: stop '+(stop%NS+1)+' of '+NS+'  (facets ×20)',640,24);
+ g.strokeStyle='#bbb';g.beginPath();g.arc(cx,cy,(Rmax+14)*k,0,7);g.stroke();
+ for(let i=0;i<NS;i++){const a=2*Math.PI*i/NS-phi;const x=cx+(Rmax+11)*k*Math.cos(a),y=cy-(Rmax+11)*k*Math.sin(a);g.fillStyle=i==stop%NS?'#c0392b':'#999';g.beginPath();g.arc(x,y,i==stop%NS?5:2.2,0,7);g.fill();}
+ g.fillStyle='#e9e2d4';g.strokeStyle='#8a7a5c';g.beginPath();for(let i=0;i<=N;i++){const th=2*Math.PI*(i%N)/N,a=th-phi;let r=Math.min(ring[i%N],Rmax+4);const rd=Rmax*k+(r-Rmax)*k*ex/ (r>Rmax+3?ex/1:1);const R2=Rmax*k+(r-Rmax)*k*ex;g[i?'lineTo':'moveTo'](cx+Math.min(R2,(Rmax+4)*k)*Math.cos(a),cy-Math.min(R2,(Rmax+4)*k)*Math.sin(a));}g.fill();g.stroke();
+ [0,Math.PI].forEach(h=>{const a=h-phi;g.save();g.translate(cx,cy);g.rotate(-a);g.fillStyle='#c9b98f';g.fillRect(Rmax*k,-HW*Rmax*k,LUG*k*1.5,2*HW*Rmax*k);g.restore();});
+ g.fillStyle=hm?'#e08a00':'#2b4a6f';g.fillRect(cx+(Rmax+(hm?LUG*1.5:0))*k+2,cy-10*k,10,20*k);g.fillStyle='#222';g.fillText('tool',cx+(Rmax+(hm?LUG*1.5:0))*k+16,cy+4);
+}
+// ---------- B ----------
+let tb=0;function resetB(){tb=0;}
+function drawB(dt){tb+=dt*spd*0.12;const n=D.arcs.length;if(tb>n+0.6)tb=0;
+ const s=3.6,ox=470,oy=500;const X=r=>ox+r*s,Y=z=>oy-(z-zmin)*s*1.0;
+ g.fillStyle='#f1ece2';g.beginPath();g.moveTo(X(0),Y(D.z[0]));D.z.forEach((z,i)=>g.lineTo(X(D.r[i]),Y(z)));g.lineTo(X(0),Y(zmax));g.closePath();g.fill();
+ g.setLineDash([4,4]);g.strokeStyle='#999';g.beginPath();g.moveTo(X(0),Y(zmin)+10);g.lineTo(X(0),Y(zmax)-10);g.stroke();g.setLineDash([]);
+ g.fillStyle='#222';g.font='14px system-ui';g.fillText('Side view (half section). Jar axis dashed. Each bar draws one arc.',20,24);
+ const cur=Math.min(Math.floor(tb),n-1),f=Math.min(tb-cur,1);
+ D.arcs.forEach((a,i)=>{g.fillStyle=i==cur?'#c0392b':'#7a8ca3';g.beginPath();g.arc(X(a.rc),Y(a.zc),i==cur?6:4,0,7);g.fill();g.fillText('P'+(i+1),X(a.rc)-22,Y(a.zc)-6);
+  if(i<cur||(i==cur&&f>0)){const m=i<cur?a.pts.length:Math.max(1,Math.floor(f*a.pts.length));g.strokeStyle='#2b4a6f';g.lineWidth=3;g.beginPath();a.pts.slice(0,m).forEach((p,j)=>g[j?'lineTo':'moveTo'](X(p[0]),Y(p[1])));g.stroke();g.lineWidth=1;}
+  if(i>0&&i<=cur){const j=a.pts[0],pp=D.arcs[i-1];g.setLineDash([5,4]);g.strokeStyle='#b07';g.beginPath();g.moveTo(X(pp.rc),Y(pp.zc));g.lineTo(X(j[0]),Y(j[1]));g.stroke();g.setLineDash([]);}});
+ const a=D.arcs[cur],m=Math.max(0,Math.min(a.pts.length-1,Math.floor(f*a.pts.length))),p=a.pts[m];
+ g.strokeStyle='#c0392b';g.lineWidth=3;g.beginPath();g.moveTo(X(a.rc),Y(a.zc));g.lineTo(X(p[0]),Y(p[1]));g.stroke();g.lineWidth=1;g.fillStyle='#e08a00';g.beginPath();g.arc(X(p[0]),Y(p[1]),6,0,7);g.fill();
+ g.fillStyle='#222';g.fillText('Settings (mm)',900,60);D.arcs.forEach((a,i)=>{g.fillStyle=i==cur?'#c0392b':'#222';g.fillText('Bar '+(i+1)+': length '+a.R.toFixed(1)+', pivot '+a.rc.toFixed(1)+' / '+a.zc.toFixed(1),900,84+i*22);});
+ g.fillStyle='#555';g.fillText('Dashed: previous pivot, joint and',900,84+n*22+14);g.fillText('next pivot in one line = smooth joins',900,84+n*22+34);
+}
+// ---------- C ----------
+const NC=360;let dev,psi,level0,steps,hist;const PEG=26,GRIT=6;
+function resetC(){dev=new Float64Array(NC);for(let i=0;i<NC;i++){const th=2*Math.PI*i/NC;dev[i]=16*Math.cos(2*th+0.7)+35*Math.cos(9*th)+22*Math.cos(17*th+1)+25*Math.sin(5*th)+18*(Math.random()-0.5)+40;}psi=0;steps=0;hist=[];}
+function stats(){const X=[];let a=0,b=0,c0=0,c1=0,c2=0;for(let i=0;i<NC;i++){const th=2*Math.PI*i/NC;a+=dev[i]*Math.cos(2*th);b+=dev[i]*Math.sin(2*th);c0+=dev[i];c1+=dev[i]*Math.cos(th);c2+=dev[i]*Math.sin(th);}
+ const ov=2*Math.hypot(a,b)*2/NC;let mx=-1e9,mn=1e9;for(let i=0;i<NC;i++){const th=2*Math.PI*i/NC,r=dev[i]-c0/NC-2*(c1*Math.cos(th)+c2*Math.sin(th))/NC;mx=Math.max(mx,r);mn=Math.min(mn,r);}return [ov,mx-mn];}
+function drawC(dt){for(let k=0;k<Math.round(40*spd);k++){psi+=0.07;steps++;let lev=-1e9;for(let i=0;i<NC;i++){const th=2*Math.PI*i/NC;lev=Math.max(lev,dev[i]+PEG/2*Math.cos(2*th));}lev-=GRIT;
+  const c=((Math.round(-psi/(2*Math.PI)*NC)%NC)+NC)%NC;for(let j=-30;j<=30;j++){const i=(c+j+NC)%NC,th=2*Math.PI*i/NC;const e=dev[i]+PEG/2*Math.cos(2*th)+6*(Math.random()-0.5);if(e>lev)dev[i]-=Math.min(0.06,e-lev);}}
+ const [ov,oor]=stats();if(steps%200<40*spd)hist.push(oor);if(hist.length>300)hist.shift();
+ const cx=380,cy=290,R0=180,G=1.6;const rot=psi;g.fillStyle='#222';g.font='14px system-ui';g.fillText('From above: work turns, lap fixed at right (out-of-round ×300)',20,24);
+ let mean=0;for(let i=0;i<NC;i++)mean+=dev[i];mean/=NC;
+ g.fillStyle='#e9e2d4';g.strokeStyle='#8a7a5c';g.beginPath();for(let i=0;i<=NC;i++){const th=2*Math.PI*(i%NC)/NC,a=th+rot;const r=R0+(dev[i%NC]-mean)*G;g[i?'lineTo':'moveTo'](cx+r*Math.cos(a),cy-r*Math.sin(a));}g.fill();g.stroke();
+ g.strokeStyle='#ccc';g.beginPath();g.arc(cx,cy,R0,0,7);g.stroke();
+ g.fillStyle='#8b5a2b';g.fillRect(cx+R0+60*G/1.6+10,cy-110,22,220);g.fillStyle='#222';g.fillText('lap',cx+R0+110,cy-120);
+ g.fillText('Oval: '+ov.toFixed(0)+' µm   Out-of-round: '+oor.toFixed(0)+' µm',760,70);g.fillText('Pivot wobble set to '+PEG+' µm, grit '+GRIT+' µm',760,94);
+ g.strokeStyle='#2b4a6f';g.beginPath();hist.forEach((v,i)=>g[i?'lineTo':'moveTo'](760+i*1.3,440-v*1.2));g.stroke();g.strokeStyle='#999';g.strokeRect(760,200,400,250);g.fillText('out-of-round over time',760,195);
+ g.setLineDash([4,4]);g.strokeStyle='#c0392b';g.beginPath();g.moveTo(760,440-ov*1.2);g.lineTo(1160,440-ov*1.2);g.stroke();g.setLineDash([]);
+}
+function reset(){g.clearRect(0,0,cv.width,cv.height);document.getElementById('note').innerHTML='<p>'+notes[P]+'</p>';document.getElementById('extra').innerHTML='';if(P=='A'){resetA();extraA();}if(P=='B')resetB();if(P=='C')resetC();}
+let last=performance.now();function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;if(run){g.clearRect(0,0,cv.width,cv.height);if(P=='A')drawA(dt);if(P=='B')drawB(dt);if(P=='C')drawC(dt);}requestAnimationFrame(frame);}
+reset();requestAnimationFrame(frame);
+</script></body></html>

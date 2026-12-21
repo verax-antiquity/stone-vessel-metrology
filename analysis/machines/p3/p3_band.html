@@ -1,0 +1,75 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>P3 wrapping-band machine — PV001</title>
+<style>body{margin:0;font-family:system-ui,Segoe UI,sans-serif;background:#fbfaf7;color:#222}
+h1{font-size:20px;margin:14px 20px 2px}p.s{margin:0 20px 8px;color:#555;font-size:13px;max-width:1350px}
+#wrap{display:flex;gap:12px;padding:0 20px}canvas{background:#fff;border:1px solid #ddd;border-radius:6px}
+#ctl{padding:8px 20px;font-size:13px}button{font-size:13px;margin-right:6px}
+#info{font-family:ui-monospace,monospace;font-size:13px;padding:4px 20px;white-space:pre}
+.lg{font-size:12px;padding:4px 20px;color:#444}.lg span{display:inline-block;margin-right:16px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:6px;vertical-align:-2px;margin-right:4px}</style></head><body>
+<h1>Design P3 — wrapping-band machine, cutting PV001's outline</h1>
+<p class="s">A copper band is hooked at one end; the tool is on the other end. Swung with the band held tight, it wraps onto (or unwinds off) a row of pegs, and each peg it touches starts a new, tangent arc — no one touches a setting. 18 arcs fit the outline to 8 µm rms. Where the radius stops shrinking (or growing), or the bend changes direction, the band is re-hooked: 9 hook-ups per pass. The peg board stands just behind the jar, so the band never touches the stone; the tool reaches forward from the end of the band to the cutting plane (as P1's arm does). Left: whole board with all pegs. Right: close-up on the jar.</p>
+<div id="ctl"><button id="pp">Pause</button><button id="rs">Restart</button> speed <input id="sp" type="range" min="0.2" max="4" step="0.1" value="1"> <label><input type="checkbox" id="tr" checked> show cut so far</label></div>
+<div id="wrap"><canvas id="a" width="760" height="640"></canvas><canvas id="b" width="560" height="640"></canvas></div>
+<div id="info"></div>
+<div class="lg"><span><i class="sw" style="background:#2b6cb0"></i>peg row A (bends one way)</span><span><i class="sw" style="background:#d97706"></i>peg row B (bends the other way)</span><span><i class="sw" style="background:#c0392b"></i>band hook (anchor)</span><span><i class="sw" style="background:#b87333"></i>copper band</span><span><i class="sw" style="background:#111"></i>tool tip</span></div>
+<script>
+const D = {"J": [[21.1228, -120.0784, 1.0435], [21.354, -118.3458, 1.8328], [21.6722, -115.9969, 1.0395], [23.6271, -113.0528, 0.9297], [33.0549, -98.4877, 1.0629], [36.3611, -91.9587, 1.1412], [40.9756, -77.7723, 1.3715], [42.3284, -67.8582, 1.4989], [42.4208, -61.091, 1.6154], [41.5969, -52.1426, 1.7098], [39.282, -39.5024, 1.794], [37.5637, -33.6536, 1.919], [29.314, -15.4955, 2.0754], [25.7697, -8.487, 2.0026], [26.6476, -6.3834, 0.3483], [29.7366, -4.6375, 0.6806], [30.6944, -2.15, 1.7259], [29.6977, -1.2196, 3.0553], [24.0448, -1.0107, 3.154]], "R": [2.2731, -3.068, -32.1959, 130.3166, 93.5983, 64.9156, 78.5864, 58.1121, 95.2312, 152.5976, 48.8021, 127.652, -107.8037, -1.5486, 10.7269, 2.67, 1.1052, 57.2892], "L": [1.7942, 2.4337, 3.5358, 17.3629, 7.3202, 14.9511, 10.0127, 6.7716, 8.9896, 12.8542, 6.1, 19.9647, 7.8554, 2.5617, 3.5646, 2.7908, 1.4693, 5.6591], "C": [[19.158, -118.935], [24.317, -117.551], [49.431, -132.308], [-80.815, -35.115], [-48.731, -52.971], [-22.655, -64.919], [-36.055, -62.212], [-15.633, -63.683], [-52.716, -65.338], [-109.529, -73.287], [-8.309, -50.307], [-82.426, -77.214], [123.68, 36.627], [27.176, -7.839], [22.987, 3.699], [28.056, -2.562], [29.602, -2.321], [24.758, -58.295]], "st": [[0, 1, 1], [1, 3, -1], [3, 6, 1], [6, 8, 1], [8, 10, -1], [10, 12, -1], [12, 14, 1], [14, 17, 1], [17, 18, 1]], "ol": [[21.152, -120.086], [21.267, -119.702], [21.384, -119.32], [21.462, -118.931], [21.39, -118.538], [21.308, -118.146], [21.249, -117.751], [21.247, -117.352], [21.314, -116.958], [21.424, -116.574], [21.572, -116.202], [21.752, -115.845], [21.957, -115.501], [22.175, -115.166], [22.396, -114.833], [22.617, -114.499], [22.838, -114.166], [23.06, -113.833], [23.288, -113.505], [23.528, -113.184], [23.771, -112.867], [24.013, -112.548], [24.25, -112.226], [24.485, -111.902], [24.718, -111.577], [24.949, -111.251], [25.179, -110.923], [25.409, -110.596], [25.64, -110.269], [25.87, -109.942], [26.1, -109.615], [26.328, -109.287], [26.553, -108.955], [26.775, -108.623], [26.999, -108.292], [27.228, -107.964], [27.456, -107.635], [27.681, -107.304], [27.904, -106.972], [28.127, -106.64], [28.347, -106.306], [28.565, -105.971], [28.781, -105.634], [28.996, -105.297], [29.208, -104.958], [29.421, -104.619], [29.636, -104.281], [29.848, -103.942], [30.06, -103.603], [30.27, -103.263], [30.479, -102.922], [30.686, -102.58], [30.888, -102.234], [31.09, -101.889], [31.293, -101.544], [31.5, -101.202], [31.704, -100.858], [31.903, -100.511], [32.1, -100.163], [32.297, -99.815], [32.493, -99.466], [32.691, -99.119], [32.894, -98.774], [33.096, -98.429], [33.292, -98.08], [33.482, -97.728], [33.668, -97.374], [33.853, -97.019], [34.037, -96.664], [34.221, -96.309], [34.408, -95.955], [34.595, -95.602], [34.778, -95.246], [34.958, -94.889], [35.134, -94.53], [35.312, -94.171], [35.489, -93.813], [35.665, -93.453], [35.836, -93.092], [36.006, -92.73], [36.174, -92.367], [36.341, -92.003], [36.507, -91.64], [36.671, -91.275], [36.832, -90.908], [36.991, -90.541], [37.147, -90.173], [37.301, -89.804], [37.453, -89.434], [37.601, -89.062], [37.747, -88.69], [37.891, -88.317], [38.034, -87.943], [38.175, -87.569], [38.315, -87.194], [38.452, -86.818], [38.586, -86.441], [38.719, -86.064], [38.85, -85.686], [38.978, -85.307], [39.103, -84.927], [39.226, -84.547], [39.345, -84.165], [39.462, -83.782], [39.577, -83.399], [39.689, -83.015], [39.799, -82.631], [39.907, -82.246], [40.012, -81.86], [40.116, -81.473], [40.218, -81.086], [40.317, -80.699], [40.413, -80.31], [40.505, -79.921], [40.594, -79.531], [40.682, -79.141], [40.767, -78.75], [40.851, -78.359], [40.932, -77.968], [41.014, -77.576], [41.091, -77.184], [41.167, -76.791], [41.24, -76.397], [41.311, -76.004], [41.38, -75.61], [41.447, -75.215], [41.513, -74.821], [41.577, -74.426], [41.638, -74.031], [41.698, -73.635], [41.756, -73.24], [41.811, -72.843], [41.864, -72.447], [41.914, -72.05], [41.961, -71.653], [42.007, -71.255], [42.051, -70.858], [42.095, -70.46], [42.137, -70.063], [42.178, -69.665], [42.216, -69.266], [42.25, -68.868], [42.283, -68.469], [42.313, -68.07], [42.341, -67.671], [42.367, -67.272], [42.391, -66.873], [42.412, -66.473], [42.428, -66.074], [42.443, -65.674], [42.456, -65.274], [42.466, -64.874], [42.474, -64.474], [42.477, -64.075], [42.478, -63.675], [42.476, -63.275], [42.474, -62.875], [42.467, -62.475], [42.457, -62.075], [42.445, -61.675], [42.43, -61.275], [42.412, -60.876], [42.392, -60.476], [42.369, -60.077], [42.345, -59.677], [42.319, -59.278], [42.294, -58.879], [42.267, -58.48], [42.238, -58.081], [42.206, -57.682], [42.174, -57.284], [42.139, -56.885], [42.103, -56.487], [42.066, -56.089], [42.026, -55.691], [41.985, -55.293], [41.943, -54.895], [41.899, -54.497], [41.853, -54.1], [41.805, -53.703], [41.753, -53.306], [41.698, -52.91], [41.642, -52.514], [41.585, -52.118], [41.528, -51.722], [41.473, -51.326], [41.42, -50.929], [41.365, -50.533], [41.308, -50.137], [41.248, -49.742], [41.185, -49.347], [41.121, -48.952], [41.058, -48.557], [40.994, -48.162], [40.929, -47.767], [40.862, -47.373], [40.791, -46.98], [40.716, -46.587], [40.641, -46.194], [40.568, -45.8], [40.496, -45.407], [40.423, -45.014], [40.347, -44.621], [40.27, -44.228], [40.194, -43.836], [40.117, -43.443], [40.038, -43.051], [39.958, -42.659], [39.879, -42.267], [39.798, -41.875], [39.716, -41.484], [39.633, -41.092], [39.551, -40.701], [39.465, -40.31], [39.379, -39.92], [39.291, -39.53], [39.2, -39.14], [39.108, -38.751], [39.011, -38.363], [38.912, -37.975], [38.809, -37.588], [38.704, -37.203], [38.595, -36.818], [38.483, -36.434], [38.367, -36.051], [38.247, -35.669], [38.12, -35.29], [37.991, -34.911], [37.86, -34.533], [37.729, -34.156], [37.596, -33.778], [37.463, -33.401], [37.33, -33.024], [37.196, -32.647], [37.06, -32.271], [36.92, -31.896], [36.777, -31.522], [36.632, -31.15], [36.486, -30.777], [36.338, -30.406], [36.189, -30.034], [36.04, -29.663], [35.89, -29.293], [35.739, -28.922], [35.588, -28.552], [35.437, -28.181], [35.284, -27.812], [35.13, -27.442], [34.975, -27.074], [34.816, -26.707], [34.655, -26.341], [34.493, -25.975], [34.329, -25.61], [34.165, -25.245], [34.001, -24.88], [33.836, -24.516], [33.671, -24.152], [33.505, -23.788], [33.337, -23.425], [33.169, -23.062], [32.999, -22.699], [32.828, -22.338], [32.656, -21.977], [32.483, -21.616], [32.309, -21.256], [32.134, -20.896], [31.957, -20.537], [31.779, -20.179], [31.599, -19.822], [31.417, -19.466], [31.234, -19.11], [31.051, -18.755], [30.864, -18.401], [30.674, -18.049], [30.483, -17.698], [30.293, -17.346], [30.106, -16.992], [29.921, -16.637], [29.736, -16.283], [29.549, -15.929], [29.363, -15.575], [29.176, -15.222], [28.987, -14.869], [28.799, -14.516], [28.611, -14.163], [28.424, -13.809], [28.236, -13.456], [28.049, -13.103], [27.863, -12.748], [27.677, -12.394], [27.49, -12.04], [27.305, -11.686], [27.12, -11.331], [26.937, -10.975], [26.757, -10.618], [26.579, -10.26], [26.405, -9.9], [26.236, -9.538], [26.071, -9.173], [25.916, -8.804], [25.781, -8.428], [25.676, -8.042], [25.649, -7.644], [25.725, -7.253], [25.912, -6.901], [26.191, -6.617], [26.553, -6.448], [26.919, -6.288], [27.286, -6.127], [27.649, -5.959], [28.006, -5.779], [28.356, -5.586], [28.699, -5.38], [29.035, -5.163], [29.362, -4.933], [29.676, -4.686], [29.971, -4.415], [30.232, -4.113], [30.445, -3.775], [30.595, -3.404], [30.682, -3.014], [30.719, -2.616], [30.704, -2.217], [30.607, -1.831], [30.366, -1.516], [30.026, -1.308], [29.636, -1.224], [29.239, -1.178], [28.841, -1.141], [28.442, -1.115], [28.042, -1.092], [27.643, -1.075], [27.243, -1.061], [26.843, -1.047], [26.443, -1.037], [26.043, -1.027], [25.644, -1.02], [25.244, -1.012], [24.844, -1.007], [24.444, -1.003], [24.044, -1.001]]};
+const N = D.R.length, J = D.J, R = D.R, L = D.L, C = D.C, ST = D.st, OL = D.ol;
+const S = [0]; for (const l of L) S.push(S[S.length - 1] + l); const TOT = S[N];
+function pos(s){ let i = 0; while (i < N - 1 && s > S[i + 1]) i++; const u = s - S[i], k = 1 / R[i], [x, z, t] = J[i];
+  return {i, x: x + (Math.sin(t + k * u) - Math.sin(t)) / k, z: z - (Math.cos(t + k * u) - Math.cos(t)) / k}; }
+function stretch(i){ for (let q = 0; q < ST.length; q++) if (i >= ST[q][0] && i < ST[q][1]) return q; return 0; }
+function view(cv, x0, x1, z0, z1){ const w = cv.width, h = cv.height, sc = Math.min((w - 40) / (x1 - x0), (h - 40) / (z1 - z0));
+  const ox = (w - sc * (x1 - x0)) / 2, oy = (h - sc * (z1 - z0)) / 2; return {sc, X: x => ox + (x - x0) * sc, Y: z => h - oy - (z - z0) * sc}; }
+const ca = document.getElementById('a'), cb = document.getElementById('b'), ga = ca.getContext('2d'), gb = cb.getContext('2d');
+let xs = C.map(c => c[0]).concat(OL.map(p => p[0]), OL.map(p => -p[0])), zs = C.map(c => c[1]).concat(OL.map(p => p[1]));
+const VA = view(ca, Math.min(...xs) - 5, Math.max(...xs) + 5, Math.min(...zs) - 5, Math.max(...zs) + 5);
+const VB = view(cb, -5, 55, -125, 5);
+function draw(g, V, s, zoom){
+  const cv = g.canvas; g.clearRect(0, 0, cv.width, cv.height);
+  // peg board grid
+  g.strokeStyle = '#f1ebe0'; g.lineWidth = 1;
+  for (let x = -200; x <= 200; x += 10){ g.beginPath(); g.moveTo(V.X(x), 0); g.lineTo(V.X(x), cv.height); g.stroke(); }
+  for (let z = -300; z <= 200; z += 10){ g.beginPath(); g.moveTo(0, V.Y(z)); g.lineTo(cv.width, V.Y(z)); g.stroke(); }
+  // jar (both halves, outline) and axis
+  g.fillStyle = '#ece8df'; g.strokeStyle = '#999'; g.lineWidth = 1.2; g.beginPath();
+  OL.forEach((p, j) => j ? g.lineTo(V.X(p[0]), V.Y(p[1])) : g.moveTo(V.X(p[0]), V.Y(p[1])));
+  for (let j = OL.length - 1; j >= 0; j--) g.lineTo(V.X(-OL[j][0]), V.Y(OL[j][1])); g.closePath(); g.fill(); g.stroke();
+  g.setLineDash([5, 4]); g.beginPath(); g.moveTo(V.X(0), V.Y(-130)); g.lineTo(V.X(0), V.Y(8)); g.stroke(); g.setLineDash([]);
+  const p = pos(s), i = p.i, q = stretch(i), [a, b, dir] = ST[q];
+  // cut so far
+  if (document.getElementById('tr').checked){ g.strokeStyle = '#111'; g.lineWidth = zoom ? 2.4 : 1.8; g.beginPath();
+    for (let t = 0; t <= s; t += TOT / 1500){ const r = pos(t); t ? g.lineTo(V.X(r.x), V.Y(r.z)) : g.moveTo(V.X(r.x), V.Y(r.z)); } g.lineTo(V.X(p.x), V.Y(p.z)); g.stroke(); }
+  // pegs
+  for (let k = 0; k < N; k++){ const act = k >= a && k < b, cur = k === i;
+    g.fillStyle = R[k] > 0 ? '#2b6cb0' : '#d97706'; g.globalAlpha = act ? 1 : 0.35;
+    g.beginPath(); g.arc(V.X(C[k][0]), V.Y(C[k][1]), cur ? 6 : 4, 0, 7); g.fill(); g.globalAlpha = 1;
+    if (!zoom || Math.abs(R[k]) < 40){ g.fillStyle = '#555'; g.font = '10px system-ui'; g.fillText(k + 1, V.X(C[k][0]) + 6, V.Y(C[k][1]) - 5); } }
+  // band: through pegs of this stretch from the hook to the current peg, then to the tool
+  let chain = [];
+  if (dir > 0){ for (let k = a; k <= i; k++) chain.push(C[k]); }      // wrapping: hook at first peg
+  else { for (let k = b - 1; k >= i; k--) chain.push(C[k]); }         // unwinding: hook at last peg
+  g.strokeStyle = '#b87333'; g.lineWidth = zoom ? 3 : 2.5; g.beginPath();
+  chain.forEach((c, j) => j ? g.lineTo(V.X(c[0]), V.Y(c[1])) : g.moveTo(V.X(c[0]), V.Y(c[1]))); g.lineTo(V.X(p.x), V.Y(p.z)); g.stroke();
+  const hk = chain[0]; g.fillStyle = '#c0392b'; g.beginPath(); g.arc(V.X(hk[0]), V.Y(hk[1]), 7, 0, 7); g.fill();
+  g.strokeStyle = '#fff'; g.lineWidth = 2; g.beginPath(); g.arc(V.X(hk[0]), V.Y(hk[1]), 3, 0, 7); g.stroke();
+  // current arc, faint
+  g.strokeStyle = 'rgba(43,108,176,.25)'; g.lineWidth = 1; g.beginPath(); g.arc(V.X(C[i][0]), V.Y(C[i][1]), Math.abs(R[i]) * V.sc, 0, 7); g.stroke();
+  // tool
+  g.fillStyle = '#111'; g.beginPath(); g.arc(V.X(p.x), V.Y(p.z), zoom ? 5 : 4, 0, 7); g.fill();
+  g.fillStyle = '#333'; g.font = '13px system-ui'; g.fillText(zoom ? 'close-up on the jar' : 'whole peg board', 12, 20);
+  return {p, i, q, dir};
+}
+let s = 0, run = true, last = performance.now();
+document.getElementById('pp').onclick = e => { run = !run; e.target.textContent = run ? 'Pause' : 'Play'; };
+document.getElementById('rs').onclick = () => { s = 0; };
+function tick(now){ const dt = (now - last) / 1000; last = now;
+  if (run){ s += dt * 8 * +document.getElementById('sp').value; if (s > TOT + 4) s = 0; }
+  const ss = Math.min(s, TOT - 1e-6); draw(ga, VA, ss, false); const r = draw(gb, VB, ss, true);
+  const kind = r.dir > 0 ? 'wrapping onto pegs (radius shrinking)' : 'unwinding off pegs (radius growing)';
+  document.getElementById('info').textContent =
+    `arc ${r.i + 1} of ${N}   radius ${Math.abs(R[r.i]).toFixed(1)} mm   peg row ${R[r.i] > 0 ? 'A' : 'B'}   ` +
+    `hook-up ${r.q + 1} of ${ST.length}: ${kind}   height z = ${r.p.z.toFixed(1)} mm`;
+  requestAnimationFrame(tick); }
+requestAnimationFrame(tick);
+</script></body></html>

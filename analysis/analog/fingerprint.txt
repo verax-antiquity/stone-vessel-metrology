@@ -1,0 +1,186 @@
+Fingerprints. step = curvature step-likeness; ripple = um rms off a smooth fit (4 mm knots); period = strongest peak / median power, wavelengths 0.5-4 mm (noise ~5-10).
+
+Controls (PV001 shape, scanner noise 2 um):
+  smooth machine (cams, batten)        step 0.31  ripple   1.9  period 6.85
+  CNC G01 lines 1 mm                   step 0.43  ripple   3.0  period 18.57
+  CNC G01 lines 2 mm                   step 0.49  ripple   4.4  period 117.15
+  CNC scallops 0.5 mm stepover         step 0.31  ripple   2.8  period 255.47
+  hand facets 2-8 mm + light sanding   step 0.37  ripple  13.2  period 77.78
+
+Scans, median per group (n):
+  ArcSci-ref           n= 5  step 0.32  ripple  25.5  period 29.08
+  Handmade             n=36  step 0.36  ripple   9.7  period 32.65
+  Machined             n=41  step 0.33  ripple   3.5  period 27.16
+  Manchester           n=14  step 0.35  ripple  41.8  period 36.44
+  Manchester-forgery   n= 1  step 0.38  ripple  13.3  period 14.60
+  MaximusEnergy        n= 5  step 0.31  ripple   8.1  period 38.74
+  Petrie               n=49  step 0.32  ripple   8.4  period 39.92
+  Replica              n= 6  step 0.45  ripple  10.8  period 28.14
+  UnchartedX           n= 8  step 0.39  ripple  20.5  period 45.45
+
+Each scan:
+  Manchester           MAN-1028               step 0.20 ripple  47.0 period 44.14
+  Manchester           MAN-11078              step 0.44 ripple  58.3 period 38.19
+  Manchester-forgery   MAN-11087              step 0.38 ripple  13.3 period 14.60
+  Manchester           MAN-11337              step 0.21 ripple  30.1 period 92.32
+  Manchester           MAN-1626               step 0.40 ripple  11.6 period 17.34
+  Manchester           MAN-2436               step 0.39 ripple 234.8 period 65.64
+  Manchester           MAN-2700               step 0.35 ripple   7.8 period 43.99
+  Manchester           MAN-2788               step 0.21 ripple  90.9 period 7.29
+  Manchester           MAN-2801               step 0.28 ripple  17.0 period 13.38
+  Manchester           MAN-2823               step 0.35 ripple 131.2 period 34.69
+  Manchester           MAN-3083               step 0.37 ripple  36.6 period 54.54
+  Manchester           MAN-4523               step 0.32 ripple 163.2 period 108.25
+  Manchester           MAN-6775               step 0.67 ripple 129.4 period 8.10
+  Manchester           MAN-7254               step 0.35 ripple   7.4 period 29.43
+  Manchester           MAN-9514               step 0.28 ripple   5.4 period 31.64
+  MaximusEnergy        ME2                    step 0.27 ripple  18.1 period 38.74
+  MaximusEnergy        ME4                    step 0.31 ripple  10.7 period 124.02
+  MaximusEnergy        ME5                    step 0.43 ripple   8.1 period 33.68
+  MaximusEnergy        ME7                    step 0.33 ripple   6.6 period 37.97
+  MaximusEnergy        ME8                    step 0.31 ripple   8.1 period 77.10
+  Handmade             MR-A1                  step 0.98 ripple 209.1 period 15.63
+  Handmade             MR-A2                  step 0.34 ripple   4.9 period 63.56
+  Handmade             MR-E1                  step 0.37 ripple   9.5 period 28.05
+  Handmade             MR-E1-spray            step 0.60 ripple  47.7 period 35.00
+  Handmade             MR-E10                 step 0.26 ripple   9.6 period 57.53
+  Handmade             MR-E11                 step 0.31 ripple   4.3 period 24.94
+  Handmade             MR-E11-first           step 0.28 ripple   5.1 period 12.52
+  Handmade             MR-E12                 step 0.39 ripple  12.9 period 53.62
+  Handmade             MR-E12-first           step 0.40 ripple   6.1 period 12.46
+  Handmade             MR-E13                 step 0.36 ripple  13.8 period 64.57
+  Handmade             MR-E13-first           step 0.32 ripple   7.6 period 43.94
+  Handmade             MR-E14                 step 0.37 ripple  18.4 period 61.22
+  Handmade             MR-E14-12              step 0.26 ripple   8.5 period 49.25
+  Handmade             MR-E14-6               step 0.35 ripple   9.2 period 12.92
+  Handmade             MR-E15                 step 0.42 ripple  14.6 period 46.19
+  Handmade             MR-E15-first           step 0.26 ripple  10.1 period 42.46
+  Handmade             MR-E16                 step 0.36 ripple  15.3 period 58.20
+  Handmade             MR-E16-first           step 0.40 ripple  12.6 period 34.83
+  Handmade             MR-E17                 step 0.36 ripple   8.4 period 14.21
+  Handmade             MR-E18                 step 0.32 ripple   9.8 period 35.43
+  Handmade             MR-E19                 step 0.38 ripple   4.5 period 10.43
+  Handmade             MR-E2                  step 0.35 ripple   9.7 period 11.30
+  Handmade             MR-E3                  step 0.36 ripple  13.7 period 69.93
+  Handmade             MR-E4                  step 0.27 ripple   7.9 period 27.37
+  Handmade             MR-E5                  step 0.42 ripple   8.2 period 68.89
+  Handmade             MR-E6                  step 0.43 ripple  14.2 period 48.98
+  Handmade             MR-E7                  step 0.40 ripple   6.0 period 6.45
+  Handmade             MR-E8                  step 0.24 ripple   3.9 period 40.16
+  Handmade             MR-E9                  step 0.35 ripple  11.0 period 29.32
+  Machined             MR-M1                  step 0.29 ripple   2.7 period 21.03
+  Machined             MR-M1-no-spray         step 0.29 ripple   2.1 period 8.75
+  Machined             MR-M1-no-spray-1       step 0.29 ripple   2.2 period 16.17
+  Machined             MR-M1-no-spray-2       step 0.26 ripple   2.3 period 19.10
+  Machined             MR-M10                 step 0.32 ripple   2.1 period 79.83
+  Machined             MR-M11                 step 0.26 ripple   1.3 period 31.28
+  Machined             MR-M12                 step 0.27 ripple   4.7 period 31.58
+  Machined             MR-M14                 step 0.35 ripple   2.6 period 19.52
+  Machined             MR-M15                 step 0.48 ripple   2.4 period 42.98
+  Machined             MR-M16                 step 0.36 ripple   4.2 period 30.25
+  Handmade             MR-M17                 step 0.52 ripple  89.7 period 76.23
+  Machined             MR-M18                 step 0.25 ripple   2.8 period 47.08
+  Machined             MR-M19                 step 0.46 ripple   2.5 period 37.05
+  Machined             MR-M2                  step 0.41 ripple   3.3 period 19.33
+  Machined             MR-M2-no-spray         step 0.38 ripple   5.0 period 64.78
+  Machined             MR-M2-no-spray-1       step 0.61 ripple   9.0 period 29.06
+  Machined             MR-M2-no-spray-2       step 0.22 ripple   5.2 period 27.16
+  Machined             MR-M2-optical          step 0.34 ripple   3.5 period 42.29
+  Machined             MR-M20                 step 0.24 ripple   3.5 period 46.06
+  Handmade             MR-M21                 step 0.40 ripple   5.1 period 9.45
+  Machined             MR-M23                 step 0.57 ripple 436.7 period 15.41
+  Machined             MR-M23-base            step 0.25 ripple  80.7 period 12.36
+  Machined             MR-M24                 step 0.30 ripple   3.3 period 37.03
+  Machined             MR-M25                 step 0.26 ripple   5.1 period 65.13
+  Machined             MR-M26                 step 0.44 ripple   5.1 period 24.41
+  Machined             MR-M26-2               step 0.43 ripple   3.6 period 24.78
+  Machined             MR-M27                 step 0.34 ripple   8.2 period 41.64
+  Handmade             MR-M28                 step 0.27 ripple   6.9 period 4.53
+  Handmade             MR-M28-first           step 0.20 ripple   4.1 period 4.55
+  Machined             MR-M29                 step 0.30 ripple   6.7 period 8.65
+  Machined             MR-M3                  step 0.36 ripple  44.6 period 28.85
+  Machined             MR-M30                 step 0.33 ripple   3.3 period 9.08
+  Machined             MR-M31                 step 0.84 ripple  18.4 period 25.50
+  Machined             MR-M32                 step 0.41 ripple   1.8 period 15.49
+  Machined             MR-M33                 step 0.43 ripple   1.2 period 12.26
+  Machined             MR-M34                 step 0.44 ripple   5.5 period 185.01
+  Machined             MR-M35                 step 0.30 ripple   7.1 period 10.00
+  Machined             MR-M4                  step 0.25 ripple   2.1 period 15.51
+  Machined             MR-M5                  step 0.29 ripple  27.2 period 51.50
+  Machined             MR-M6                  step 0.25 ripple   2.6 period 101.07
+  Machined             MR-M7                  step 0.39 ripple  10.9 period 15.76
+  Machined             MR-M8                  step 0.45 ripple   3.0 period 10.86
+  Machined             MR-M8-1                step 0.37 ripple   2.8 period 38.26
+  Machined             MR-M8-first            step 0.32 ripple   2.7 period 27.98
+  Machined             MR-M9                  step 0.20 ripple   4.6 period 14.06
+  Handmade             MR-O1                  step 0.34 ripple  10.5 period 23.94
+  Handmade             MR-O2                  step 0.29 ripple  29.2 period 21.61
+  Handmade             MR-O3                  step 0.43 ripple  29.0 period 30.46
+  Replica              MR-R1                  step 0.44 ripple   5.2 period 15.65
+  Replica              MR-R2                  step 0.45 ripple  13.0 period 7.22
+  Replica              MR-R3                  step 0.55 ripple 144.6 period 36.84
+  Replica              MR-R4                  step 0.39 ripple  77.9 period 312.07
+  Replica              MR-R5                  step 0.30 ripple   7.7 period 61.30
+  Replica              MR-R6                  step 0.47 ripple   8.7 period 19.44
+  ArcSci-ref           RV1-s1                 step 0.32 ripple  11.0 period 29.08
+  ArcSci-ref           RV1-s2                 step 0.36 ripple  10.8 period 27.11
+  ArcSci-ref           RV2-s1                 step 0.34 ripple  25.5 period 33.52
+  ArcSci-ref           RV2-s2                 step 0.24 ripple  44.0 period 94.33
+  ArcSci-ref           RV3-s1                 step 0.27 ripple  34.8 period 26.64
+  Petrie               UC14996-hi-pub         step 0.38 ripple   4.6 period 10.33
+  Petrie               UC14996-lo-pub         step 0.37 ripple   7.2 period 62.52
+  Petrie               UC15581-l30B           step 0.44 ripple 307.7 period 19.34
+  Petrie               UC15581-loB            step 0.34 ripple 363.9 period 5.90
+  Petrie               UC15585-l30B           step 0.83 ripple 623.8 period 21.65
+  Petrie               UC15585-lo-30deg       step 0.32 ripple  18.7 period 43.23
+  Petrie               UC15585-lo-pub         step 0.60 ripple 282.9 period 41.24
+  Petrie               UC15585-loB            step 0.60 ripple 337.5 period 39.92
+  Petrie               UC15603-hi-pub         step 0.29 ripple   4.4 period 12.77
+  Petrie               UC15603-lo-pub         step 0.24 ripple   4.1 period 7.56
+  Petrie               UC15604-hi-pub         step 0.21 ripple  10.0 period 29.63
+  Petrie               UC15604-lo-pub         step 0.25 ripple   7.1 period 13.30
+  Petrie               UC15606-hi-pub         step 0.24 ripple   8.4 period 124.32
+  Petrie               UC15606-lo-pub         step 0.23 ripple   7.9 period 21.92
+  Petrie               UC15607-hi-30deg-pub   step 0.31 ripple   9.0 period 58.97
+  Petrie               UC15607-lo-30deg       step 0.42 ripple  10.4 period 289.31
+  Petrie               UC15607-lo-30deg-pub   step 0.36 ripple   9.4 period 125.43
+  Petrie               UC15626-hi-pub         step 0.23 ripple  13.2 period 74.62
+  Petrie               UC15626-lo-30deg       step 0.26 ripple   8.0 period 243.98
+  Petrie               UC15626-lo-pub         step 0.28 ripple   6.3 period 60.75
+  Petrie               UC15626-lo-pubF        step 0.28 ripple   6.6 period 61.64
+  Petrie               UC15629-hi             step 0.31 ripple   6.4 period 43.75
+  Petrie               UC15655-lo             step 0.29 ripple   6.8 period 87.05
+  Petrie               UC15658-lo             step 0.55 ripple  13.3 period 81.94
+  Petrie               UC15682                step 0.25 ripple   5.2 period 19.90
+  Petrie               UC15719-lo             step 0.43 ripple   4.6 period 137.52
+  Petrie               UC18648                step 0.25 ripple   6.4 period 13.99
+  Petrie               UC19201                step 0.24 ripple   8.1 period 18.16
+  Petrie               UC26282                step 0.47 ripple   4.0 period 20.86
+  Petrie               UC41211                step 0.27 ripple  14.2 period 14.61
+  Petrie               UC41211B               step 0.50 ripple  26.9 period 36.82
+  Petrie               UC41381                step 0.25 ripple   3.8 period 22.48
+  Petrie               UC4354-hi-pub          step 0.32 ripple   6.5 period 39.87
+  Petrie               UC4354-lo              step 0.22 ripple   8.3 period 113.39
+  Petrie               UC4354-lo-pub          step 0.28 ripple   7.2 period 38.89
+  Petrie               UC4356-hi              step 0.30 ripple   9.5 period 73.62
+  Petrie               UC4356-hi-pub          step 0.49 ripple  10.4 period 83.58
+  Petrie               UC4356-lo-30deg-pub    step 0.30 ripple   8.2 period 444.58
+  Petrie               UC4649-lo              step 0.30 ripple 154.8 period 5.79
+  Petrie               UC4978-lo              step 0.42 ripple   5.5 period 46.22
+  Petrie               UC5408A-hi-pub         step 0.44 ripple   8.6 period 161.23
+  Petrie               UC5408A-lo             step 0.37 ripple   8.6 period 33.56
+  Petrie               UC5408A-lo-pub         step 0.46 ripple   9.8 period 41.27
+  Petrie               UC5607-lo              step 0.36 ripple   8.0 period 145.16
+  Petrie               UC6192-lo              step 0.38 ripple   8.6 period 9.60
+  Petrie               UC6226-lo              step 0.45 ripple   6.7 period 58.40
+  Petrie               UC6347                 step 0.67 ripple  40.6 period 16.23
+  Petrie               UC7707                 step 0.34 ripple  19.0 period 16.91
+  Petrie               UC7708                 step 0.37 ripple  11.3 period 21.11
+  UnchartedX           Vase                   step 0.36 ripple   3.4 period 17.46
+  UnchartedX           Vase-1                 step 0.23 ripple  35.7 period 229.38
+  UnchartedX           Vase-2                 step 0.34 ripple  19.5 period 72.72
+  UnchartedX           Vase-2B                step 0.74 ripple 190.6 period 676.67
+  UnchartedX           Vase-3                 step 0.41 ripple  28.3 period 54.95
+  UnchartedX           Vase-3B                step 0.85 ripple  21.5 period 23.89
+  UnchartedX           Vase-5                 step 0.39 ripple   3.5 period 35.96
+  UnchartedX           vase-5-WM              step 0.39 ripple   5.6 period 17.54
