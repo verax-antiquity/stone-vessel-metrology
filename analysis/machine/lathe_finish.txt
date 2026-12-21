@@ -1,0 +1,51 @@
+jar                kind             %V1 %V2 %V3 %V4 | oval um (median) | deepest removal mm
+UC5408A-lo: real oval 637 um, real signs [1, 1, 1, 1]
+                   LATHE+VERT 0.02    0   0   0   0 |     15 | 0.02
+                   LATHE+VERT 0.05    3   3   0   3 |     25 | 0.05
+                   LATHE+VERT 0.1    53  47  27  37 |     41 | 0.1
+                   LATHE+VERT 0.2   100 100  93 100 |     84 | 0.2
+                   LATHE+VERT 0.4   100 100 100 100 |    168 | 0.4
+                   LATHE+VERT 1     100 100 100 100 |    415 | 1
+                   OVAL-CHUCK       100  47   0  43 |    199
+                   TWO-LOBE         100  43   0  33 |    136
+                   TWO-LOBE+tpl     100  53 100  63 |    423
+UC15607-lo-30deg: real oval 627 um, real signs [1, 1, 1, 1]
+                   LATHE+VERT 0.02    0   0   0   0 |     12 | 0.02
+                   LATHE+VERT 0.05   10  10   0   7 |     25 | 0.05
+                   LATHE+VERT 0.1    47  43  30  33 |     39 | 0.1
+                   LATHE+VERT 0.2   100 100  97 100 |     88 | 0.2
+                   LATHE+VERT 0.4   100 100 100 100 |    163 | 0.4
+                   LATHE+VERT 1     100 100 100 100 |    412 | 1
+                   OVAL-CHUCK       100  57   0  50 |    230
+                   TWO-LOBE         100  47   0  43 |    162
+                   TWO-LOBE+tpl     100  63 100  43 |    290
+UC4356-hi: real oval 1001 um, real signs [1, 1, 0, 1]
+                   LATHE+VERT 0.02    0   0   0   0 |     20 | 0.02
+                   LATHE+VERT 0.05    7   7   0   0 |     25 | 0.05
+                   LATHE+VERT 0.1    63  57  50  20 |     42 | 0.1
+                   LATHE+VERT 0.2   100 100 100 100 |     92 | 0.2
+                   LATHE+VERT 0.4   100 100 100 100 |    184 | 0.4
+                   LATHE+VERT 1     100 100 100 100 |    451 | 1
+                   OVAL-CHUCK       100  57   0  40 |    277
+                   TWO-LOBE         100  53   0  67 |    278
+                   TWO-LOBE+tpl     100  63 100  33 |    314
+UC6226-lo: real oval 602 um, real signs [1, 1, 0, 1]
+                   LATHE+VERT 0.02    0   0   0   0 |     15 | 0.02
+                   LATHE+VERT 0.05    3   3   0   3 |     21 | 0.05
+                   LATHE+VERT 0.1    77  73  47  40 |     45 | 0.1
+                   LATHE+VERT 0.2   100 100  97 100 |     85 | 0.2
+                   LATHE+VERT 0.4   100 100 100 100 |    164 | 0.4
+                   LATHE+VERT 1     100 100 100 100 |    413 | 1
+                   OVAL-CHUCK       100  60   0  50 |    210
+                   TWO-LOBE         100  60   0  53 |    204
+                   TWO-LOBE+tpl     100  63 100  37 |    297
+UC14996-lo-pub: real oval 118 um, real signs [1, 1, 1, 1]
+                   LATHE+VERT 0.02    0   0   0   0 |     15 | 0.02
+                   LATHE+VERT 0.05    3   3   0   0 |     18 | 0.05
+                   LATHE+VERT 0.1    30  23   7  20 |     36 | 0.1
+                   LATHE+VERT 0.2   100  93  97  93 |     73 | 0.2
+                   LATHE+VERT 0.4   100 100 100 100 |    144 | 0.4
+                   LATHE+VERT 1     100 100 100 100 |    360 | 1
+                   OVAL-CHUCK       100  57   0  50 |    242
+                   TWO-LOBE         100  50   0  37 |    158
+                   TWO-LOBE+tpl     100  57 100  33 |    251
