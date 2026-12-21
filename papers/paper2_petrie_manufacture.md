@@ -2,7 +2,7 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 2 (draft), December 2026. Part 2 of 3; cites paper 1 for scanner limits. [doi:10.5281/zenodo.25420455](https://doi.org/10.5281/zenodo.25420455)*
+*Preprint, version 2, December 2026. Part 2 of 3; cites paper 1 for scanner limits. [doi:10.5281/zenodo.25487627](https://doi.org/10.5281/zenodo.25487627) (all versions: [10.5281/zenodo.25420454](https://doi.org/10.5281/zenodo.25420454))*
 
 ## Abstract
 Two earlier studies of the same Petrie scans found that the jar outsides were not lathe-turned (Fomitchev-Zamilov 2025).
@@ -252,8 +252,8 @@ Sources in the code repository: `analysis/machine/findings_vertical.md`, `findin
 
 ## References and data credits
 
-- Tyrie, C. J. (2026). What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests. Preprint, part 1 of 3. Zenodo. [doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)
-- Tyrie, C. J. (2026). Two populations of stone vessels? Excavated Petrie jars against privately held "UnchartedX" vases. Preprint, part 3 of 3. Zenodo. [doi:10.5281/zenodo.25420458](https://doi.org/10.5281/zenodo.25420458)
+- Tyrie, C. J. (2026). What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests. Preprint, part 1 of 3. Zenodo. [doi:10.5281/zenodo.25420446](https://doi.org/10.5281/zenodo.25420446)
+- Tyrie, C. J. (2026). A shape comparison of excavated Egyptian predynastic jars (Petrie Museum) and privately held "UnchartedX" stone vases. Preprint, part 3 of 3. Zenodo. [doi:10.5281/zenodo.25420457](https://doi.org/10.5281/zenodo.25420457)
 
 **Data (licence requires attribution):**
 - ScanCivilization (2026). Petrie-0525: 3D scans of ancient Egyptian stone vessels from the Petrie Museum
@@ -290,7 +290,7 @@ Sources in the code repository: `analysis/machine/findings_vertical.md`, `findin
 - Analysis code, saved results and notes: C. J. Tyrie (2026), *stone-vessel-metrology*, Verax Antiquity, https://github.com/verax-antiquity/stone-vessel-metrology (MIT licence).
   Paths in `code font` below refer to that repository.
 
-Version 2 (draft): title and abstract narrowed ("vertical working", not "not lathed"); new fakes for lathe blanks
+Version 2: title and abstract narrowed ("vertical working", not "not lathed"); new fakes for lathe blanks
 finished by vertical passes and for oval lathes (4.2a); Keyence and Revopoint reported separately; denominators
 explained; oval, V1 to V4, steadiness and half-jar score defined; Zhang's measure distinguished; claims about bores,
 tool marks and UC41211 qualified.

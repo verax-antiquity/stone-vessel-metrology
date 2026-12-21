@@ -2,7 +2,7 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 2 (draft), December 2026. Part 1 of 3. [doi:10.5281/zenodo.25420447](https://doi.org/10.5281/zenodo.25420447)*
+*Preprint, version 2, December 2026. Part 1 of 3. [doi:10.5281/zenodo.25487633](https://doi.org/10.5281/zenodo.25487633) (all versions: [10.5281/zenodo.25420446](https://doi.org/10.5281/zenodo.25420446))*
 
 ## Abstract
 Public structured-light scans of Egyptian stone vessels (Petrie Museum UCL on Keyence VL-500 and Revopoint
@@ -112,8 +112,8 @@ Sources in the code repository: `analysis/findings_scanner_error.md`, `analysis/
 
 ## References and data credits
 
-- Tyrie, C. J. (2026). Worked vertically, not lathed: shape evidence from 3D scans of Petrie Museum predynastic stone jars. Preprint, part 2 of 3. Zenodo. [doi:10.5281/zenodo.25420455](https://doi.org/10.5281/zenodo.25420455)
-- Tyrie, C. J. (2026). Two populations of stone vessels? Excavated Petrie jars against privately held "UnchartedX" vases. Preprint, part 3 of 3. Zenodo. [doi:10.5281/zenodo.25420458](https://doi.org/10.5281/zenodo.25420458)
+- Tyrie, C. J. (2026). Vertical working on Egyptian predynastic stone jars: shape evidence from 3D scans of the Petrie Museum collection. Preprint, part 2 of 3. Zenodo. [doi:10.5281/zenodo.25420454](https://doi.org/10.5281/zenodo.25420454)
+- Tyrie, C. J. (2026). A shape comparison of excavated Egyptian predynastic jars (Petrie Museum) and privately held "UnchartedX" stone vases. Preprint, part 3 of 3. Zenodo. [doi:10.5281/zenodo.25420457](https://doi.org/10.5281/zenodo.25420457)
 
 **Data (licence requires attribution):**
 - ScanCivilization (2026). Petrie-0525: 3D scans of ancient Egyptian stone vessels from the Petrie Museum
@@ -151,4 +151,4 @@ Sources in the code repository: `analysis/findings_scanner_error.md`, `analysis/
   Paths in `code font` below refer to that repository.
 
 ## Version note
-Version 2 (draft): abstract made measure-specific (reference balls by scanner; oval, broad-feature and whole-radius repeatability separately); definitions added; worst-case size scaling given in numbers; axis bound explained; dial-gauge report marked as secondary; fake-bore recovery quantified; summary table split into scanner error and significant difference for the oval; caveats on sample size and calibration added; failed-axis grids for Vase-2 and Vase-3 flagged. Prompted by an outside review.
+Version 2: abstract made measure-specific (reference balls by scanner; oval, broad-feature and whole-radius repeatability separately); definitions added; worst-case size scaling given in numbers; axis bound explained; dial-gauge report marked as secondary; fake-bore recovery quantified; summary table split into scanner error and significant difference for the oval; caveats on sample size and calibration added; failed-axis grids for Vase-2 and Vase-3 flagged. Prompted by an outside review.
