@@ -2,7 +2,7 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Preprint, version 4 (draft), December 2026. Version 3: Part 3 of 3; cites papers 1 and 2. [doi:10.5281/zenodo.25487635](https://doi.org/10.5281/zenodo.25487635) (all versions: [10.5281/zenodo.25420457](https://doi.org/10.5281/zenodo.25420457))*
+*Preprint, version 4, December 2026. Part 3 of 3; cites papers 1 and 2. [doi:10.5281/zenodo.25510424](https://doi.org/10.5281/zenodo.25510424) (all versions: [10.5281/zenodo.25420457](https://doi.org/10.5281/zenodo.25420457))*
 
 > **Naming note.** "UnchartedX" is used here only as a label for the set of scans made public through Ben van Kerkwyk's UnchartedX channel. UnchartedX presented them, but did not scan them. Reported (not confirmed by us): the vases are privately owned, several from Adam Young's collection (Artifact Foundation). The 2023 granite vase was scanned by outside metrology specialists with a GOM ATOS structured-light scanner. We have not confirmed who scanned each vase, or with which scanner.
 
@@ -175,7 +175,7 @@ allegation, and our independent check of the √6/2 radius ladder. No result of 
 Version 3 (Dec 2026): title made a shape comparison; all groups re-measured on one set of defined measures
 (definitions table), with Vase-2 and Vase-3 on re-framed grids; Petrie split by scanner; ratios given per measure;
 upper-limit and small-sample caveats added; inferences labelled; a withdrawn claim of paper 4's earlier draft noted.
-Version 4 (draft, Dec 2026): adds the Manchester Museum's known modern forgery, calcite bowl 11087 (3.5).
+Version 4 (Dec 2026): adds the Manchester Museum's known modern forgery, calcite bowl 11087 (3.5).
 
 ## References and data credits
 
